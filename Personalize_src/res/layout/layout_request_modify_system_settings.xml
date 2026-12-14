@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp_24"
+        android:textColor="@color/dialog_title_text_color"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dp_24"
+        android:layout_marginBottom="@dimen/dp_8"
+        android:text="@string/dialog_title_request_write_system_settings_permission"
+        android:layout_marginHorizontal="@dimen/dp_24"
+        android:lineHeight="@dimen/m_32dp"
+        android:textFontWeight="700" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/sp_14"
+        android:textColor="@color/dialog_message_text_color"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/dp_12"
+        android:text="@string/dialog_content_request_write_system_settings_permission"
+        android:lineSpacingExtra="@dimen/dp_20"
+        android:layout_marginHorizontal="@dimen/dp_24"
+        android:lineHeight="@dimen/m_20dp"
+        android:textFontWeight="400" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="@dimen/dp_16">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp_14"
+            android:textColor="@color/dialog_negative_text_color"
+            android:gravity="center"
+            android:id="@id/dialog_negative_bt"
+            android:background="@drawable/ripple_dialog_text"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:text="@string/dialog_negative_text"
+            android:layout_weight="1.0"
+            android:layout_marginStart="@dimen/dp_16"
+            android:layout_marginEnd="@dimen/m_4dp"
+            android:paddingVertical="@dimen/dp_10"
+            android:lineHeight="@dimen/dp_20"
+            android:textFontWeight="700" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp_14"
+            android:textColor="@color/dialog_positive_text_color"
+            android:gravity="center"
+            android:id="@id/dialog_positive_bt"
+            android:background="@drawable/ripple_dialog_text"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:text="@string/dialog_positive_text"
+            android:layout_weight="1.0"
+            android:layout_marginStart="@dimen/m_4dp"
+            android:layout_marginEnd="@dimen/dp_16"
+            android:backgroundTint="@color/dialog_negative_text_color"
+            android:paddingVertical="@dimen/dp_10"
+            android:lineHeight="@dimen/dp_20"
+            android:textFontWeight="700" />
+    </LinearLayout>
+</LinearLayout>

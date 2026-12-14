@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/full_screen_container"
+    android:tag="layout/my_action_fix_layout_0"
+    android:clipChildren="false"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_gravity="center"
+        android:id="@id/ma_menu"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/m_88dp"
+        android:layout_marginBottom="@dimen/m_6dp"
+        android:overScrollMode="never"
+        android:layout_marginHorizontal="@dimen/m_16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+    <androidx.cardview.widget.CardView
+        android:id="@id/ma_content"
+        android:tag="binding_1"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/m_450dp"
+        android:layout_marginBottom="@dimen/m_6dp"
+        android:layout_marginHorizontal="@dimen/m_16dp"
+        app:cardBackgroundColor="@color/ma_card_view_bg_color"
+        app:cardCornerRadius="@dimen/my_action_bg_radius"
+        app:cardElevation="0.0dip"
+        app:layout_constraintBottom_toTopOf="@id/ma_menu"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@id/linearlayout"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/m_450dp">
+            <com.google.android.material.tabs.TabLayout
+                android:layout_gravity="bottom"
+                android:id="@id/top_tab"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/m_48dp"
+                android:layout_marginTop="@dimen/m_10dp"
+                android:layout_marginHorizontal="@dimen/m_16dp"
+                app:tabGravity="fill"
+                app:tabIndicator="@drawable/my_action_tab_indicator"
+                app:tabIndicatorColor="@color/sensi_primary"
+                app:tabIndicatorFullWidth="false"
+                app:tabIndicatorHeight="@dimen/m_3dp"
+                app:tabMinWidth="@dimen/m_120dp"
+                app:tabMode="fixed"
+                app:tabRippleColor="#11111111"
+                app:tabSelectedTextColor="@color/ma_tab_select"
+                app:tabTextAppearance="@style/MyActionTabText"
+                app:tabTextColor="@color/ma_tab_unselect"
+                app:tabUnboundedRipple="true" />
+            <com.google.android.material.divider.MaterialDivider
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:alpha="@dimen/my_action_divider_alpha"
+                android:layout_marginHorizontal="@dimen/m_16dp"
+                app:dividerColor="@color/ma_divider_color"
+                app:dividerThickness="@dimen/m_1dp" />
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@id/personalize_view_pager2"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:layout_marginBottom="@dimen/m_12dp" />
+        </LinearLayout>
+        <ViewStub
+            android:layout_gravity="end|bottom|center"
+            android:id="@id/more_bt_view_stub"
+            android:layout="@layout/layout_ma_more_bt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/m_16dp"
+            android:layout_marginEnd="@dimen/m_16dp" />
+        <include
+            android:id="@id/privacy_view"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            layout="@layout/layout_privacy_dialog" />
+    </androidx.cardview.widget.CardView>
+    <com.motorola.personalize.myaction.TouchPanel
+        android:id="@id/touch_panel"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toTopOf="@id/ma_content"
+        app:layout_constraintTop_toBottomOf="@id/ma_content"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

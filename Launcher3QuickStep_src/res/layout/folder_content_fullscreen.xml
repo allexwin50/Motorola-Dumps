@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <com.android.launcher3.folder.FolderPagedView
+        android:id="@id/folder_content"
+        android:background="@drawable/fullscreen_folder_content_bg"
+        android:clipToPadding="false"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        launcher:pageIndicator="@id/folder_page_indicator" />
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@id/page_indicator_container"
+        android:paddingLeft="@dimen/fullscreen_folder_padding"
+        android:paddingRight="@dimen/fullscreen_folder_padding"
+        android:clipChildren="false"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/fullscreen_page_indicator_height">
+        <com.android.launcher3.pageindicators.PageIndicatorDots
+            android:id="@id/folder_page_indicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12.0dip"
+            android:elevation="1.0dip" />
+    </LinearLayout>
+</merge>

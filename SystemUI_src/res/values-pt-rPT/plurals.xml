@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">Há %d dias</item>
+        <item quantity="one">Há %d dia</item>
+        <item quantity="many">%d days ago</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">Há %d min</item>
+        <item quantity="one">Há %d min</item>
+        <item quantity="many">%d min ago</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">Há %d anos</item>
+        <item quantity="one">Há %d ano</item>
+        <item quantity="many">%d yr ago</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Código PIN do SIM %1$s incorreto. Restam-lhe %2$d tentativas.</item>
+        <item quantity="one">Código PIN do SIM %1$s incorreto. Ainda tem %2$d tentativa antes de ter de introduzir o código PUK do cartão SIM para desbloquear o dispositivo.</item>
+    </plurals>
+</resources>

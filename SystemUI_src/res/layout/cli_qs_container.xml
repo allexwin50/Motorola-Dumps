@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.qs.CliQsContainer
+    android:id="@id/cli_qs_super"
+    android:background="@android:color/transparent"
+    android:focusable="false"
+    android:descendantFocusability="afterDescendants"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        layout="@layout/cli_qs_container_media" />
+    <ViewStub
+        android:layout_gravity="bottom"
+        android:id="@id/cli_qs_snippet_stub"
+        android:layout="@layout/cli_snippet"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/cli_snippet_height" />
+</com.motorola.systemui.cli.qs.CliQsContainer>

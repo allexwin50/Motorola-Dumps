@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Sẽj tyj ven ge</item>
+        <item>Ti rĩgnỹ ẽn kã ti kãmur pẽ ven</item>
+        <item>Ikonẽ tag ven tũgnĩ</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Óra ven, mĩnũto mré segũno</item>
+        <item>Óra mré mĩnũto to ke pẽ ven</item>
+        <item>Ikonẽ tag ven tũgnĩ</item>
+    </string-array>
+    <string-array name="hearing_device_input_routing_options">
+        <item>Nĩgrẽg ki vin kỹ mẽj fã mỹ ke</item>
+        <item>Smartphone tag ki vĩj fã</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>Ra tĩn ge tũ nĩ</item>
+        <item>Mutũ to kónhigo</item>
+        <item>"Ti mutũ tỹ ũn jé tỹ vĩrĩn ké "</item>
+        <item>Ne tũ</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>"Tỹ  ũ tũ"</item>
+        <item>Kihá</item>
+        <item>Ã jakãnh ra man ke</item>
+        <item>Pãgja ra pãnh ke</item>
+    </string-array>
+    <string-array name="tile_states_airplane">
+        <item>Vóg ge kórég</item>
+        <item>Krỹ ke kỹ nĩ</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_alarm">
+        <item>Kã sa tũ</item>
+        <item>Nhyn kỹ nĩ</item>
+        <item>Róm kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_battery">
+        <item>Vóg ge kórég</item>
+        <item>Krỹ ke kỹ nĩ</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_bt">
+        <item>Vóg ge kórég</item>
+        <item>Krỹ ke kỹ nĩ</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_cameratoggle">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa ser</item>
+    </string-array>
+    <string-array name="tile_states_cast">
+        <item>Vóg ge kórég</item>
+        <item>Krỹ ke kỹ nĩ</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_cell">
+        <item>Kã sa tũ</item>
+        <item>Nhyn kỹ nĩ</item>
+        <item>Róm kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_color_correction">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa</item>
+    </string-array>
+    <string-array name="tile_states_controls">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa ser</item>
+    </string-array>
+    <string-array name="tile_states_dark">
+        <item>Kã sa tũ</item>
+        <item>Nhyn kỹ nĩ</item>
+        <item>Róm kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_desktopeffects">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa</item>
+    </string-array>
+    <string-array name="tile_states_dnd">
+        <item>Vóg ge kórég</item>
+        <item>Krỹ ke kỹ nĩ</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_flashlight">
+        <item>Vóg ge kórég</item>
+        <item>Tỹ krỹ ke kỹ nĩ</item>
+        <item>Kã sa ser</item>
+    </string-array>
+    <string-array name="tile_states_font_scaling">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa ka nĩ</item>
+    </string-array>
+    <string-array name="tile_states_hearing_devices">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke</item>
+        <item>Kã saj ge</item>
+    </string-array>
+    <string-array name="tile_states_hotspot">
+        <item>Vóg ge kórég</item>
+        <item>Krỹ ke kỹ nĩ</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_internet">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa ser</item>
+    </string-array>
+    <string-array name="tile_states_inversion">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa ser</item>
+    </string-array>
+    <string-array name="tile_states_location">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa ser</item>
+    </string-array>
+    <string-array name="tile_states_mictoggle">
+        <item>Kã sa tũ</item>
+        <item>Nhyn kỹ nĩ</item>
+        <item>Róm kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_modes_dnd">
+        <item>Kã sa tũ</item>
+        <item>Krỹ ke ka nĩ</item>
+        <item>Kã sa</item>
+    </string-array>
+    <string-array name="tile_states_night">
+        <item>Vóg ge kórég</item>
+        <item>Krỹ ke kỹ nĩ</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_notes">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_onehanded">
+        <item>Kã sa tũ</item>
+        <item>Krỹ ke ka nĩ</item>
+        <item>Kã sa</item>
+    </string-array>
+    <string-array name="tile_states_qr_code_scanner">
+        <item>Kã sa tũ</item>
+        <item>Krỹ ke ka nĩ</item>
+        <item>Kã sa</item>
+    </string-array>
+    <string-array name="tile_states_record_issue">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa</item>
+    </string-array>
+    <string-array name="tile_states_reduce_brightness">
+        <item>Vóg ge Kórég</item>
+        <item>Krỹ ke kỹ nĩ</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_reverse">
+        <item>Kã sa tũ</item>
+        <item>Nhyn kỹ nĩ</item>
+        <item>Róm kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_rotation">
+        <item>Vóg kórég</item>
+        <item>Krỹ ke kỹ nĩ</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_saver">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa ser</item>
+    </string-array>
+    <string-array name="tile_states_screenrecord">
+        <item>Kã sa tũ</item>
+        <item>Tỹ krỹ ke ka sa</item>
+        <item>Kã sa ser</item>
+    </string-array>
+    <string-array name="tile_states_wallet">
+        <item>Kã sa tũ</item>
+        <item>Nhyn kỹ nĩ</item>
+        <item>Róm kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_wifi">
+        <item>Vóg ge kórég</item>
+        <item>Krỹ ke kỹ nĩ</item>
+        <item>Kã sa kỹ nĩ</item>
+    </string-array>
+    <string-array name="tile_states_work">
+        <item>Kã sa tũ</item>
+        <item>Nhyn kỹ nĩ</item>
+        <item>Róm kỹ nĩ</item>
+    </string-array>
+    <string-array name="wifitrackerlib_wifi_status">
+        <item></item>
+        <item>Jãvãnh nĩ…</item>
+        <item>Ki rã nĩ…</item>
+        <item>Kinhrãg sór nĩ…</item>
+        <item>IP ẽn jãvãnh nĩ…</item>
+        <item>Ki rã kỹ nĩ</item>
+        <item>Kren kỹ sa</item>
+        <item>Ki kunũnh nĩ…</item>
+        <item>Ki kunũnh ka nĩ</item>
+        <item>Vãnh kren</item>
+        <item>Nĩfénh ka nĩ</item>
+        <item>Ver ki rãj ke kórég ẽn tỹ ki rã kamẽg nĩ</item>
+    </string-array>
+</resources>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/left_arrow"
+        android:layout_width="@dimen/trackpad_guide_tip_arrow_width"
+        android:layout_height="@dimen/trackpad_guide_tip_arrow_height" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/content"
+        android:background="@drawable/trackpad_guide_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="@dimen/trackpad_guide_content_max_width"
+        android:paddingStart="@dimen/trackpad_guide_padding_start"
+        android:paddingEnd="@dimen/trackpad_guide_padding_end"
+        android:paddingVertical="@dimen/trackpad_guide_padding_vertical">
+        <TextView
+            android:textSize="@dimen/trackpad_guide_main_text_size"
+            android:textColor="@color/trackpad_guide_text_color"
+            android:id="@id/text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="@dimen/trackpad_guide_text_max_width"
+            android:text="@string/trackpad_guide_main_text" />
+        <ImageView
+            android:id="@id/close"
+            android:layout_width="@dimen/trackpad_guide_close_width"
+            android:layout_height="@dimen/trackpad_guide_close_height"
+            android:src="@drawable/ic_trackpad_tip_close"
+            android:layout_marginStart="@dimen/trackpad_guide_close_padding_start" />
+    </LinearLayout>
+    <ImageView
+        android:id="@id/arrow"
+        android:layout_width="@dimen/trackpad_guide_tip_arrow_width"
+        android:layout_height="@dimen/trackpad_guide_tip_arrow_height" />
+</merge>

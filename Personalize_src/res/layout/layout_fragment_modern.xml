@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:theme="@style/Theme.MaterialComponents.DayNight"
+    android:layout_gravity="center"
+    android:id="@id/root_card_view"
+    android:tag="layout/layout_fragment_modern_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_marginHorizontal="@dimen/m_4dp"
+    app:cardBackgroundColor="@color/transparent"
+    app:cardCornerRadius="@dimen/m_25dp"
+    app:cardElevation="0.0dip"
+    app:cardUseCompatPadding="false"
+    app:contentPadding="@dimen/m_1dp"
+    app:strokeColor="@color/lock_screen_mode_card_stroke_color"
+    app:strokeWidth="@dimen/m_1dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/bg_wallpaper_image_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="centerCrop" />
+    <com.motorola.personalize.app.lockscreen.view.clockface.ModernClockFaceView
+        android:id="@id/ls_clock_face_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        app:mcf_plugin_mode="false" />
+    <com.motorola.personalize.app.lockscreen.view.LockScreenToolBar
+        android:id="@id/ls_tool_bar"
+        android:visibility="gone"
+        android:fitsSystemWindows="true"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.google.android.material.imageview.ShapeableImageView
+        android:layout_gravity="bottom|center"
+        android:id="@id/clock_face_edit_bt"
+        android:background="#4d333333"
+        android:layout_width="@dimen/m_64dp"
+        android:layout_height="@dimen/m_64dp"
+        android:layout_marginBottom="@dimen/m_156dp"
+        android:src="@drawable/ic_ls_edit"
+        app:contentPadding="@dimen/m_12dp"
+        app:shapeAppearance="@style/CircleShapeImageViewStyle" />
+</com.google.android.material.card.MaterialCardView>

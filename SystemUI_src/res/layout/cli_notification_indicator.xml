@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.statusbar.phone.CliNotificationIndicator
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:contentDescription="@string/cli_snippet_notification_indicator_desc"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_gravity="center"
+        android:id="@id/notification_indicator_list"
+        android:layoutAnimation="@anim/cli_notification_indicator_in"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/cli_notification_indicator_content_horizontal_padding"
+        android:paddingEnd="@dimen/cli_notification_indicator_content_horizontal_padding"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    <TextView
+        android:textColor="@color/cli_notification_indicator_text_color_light"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@id/swipe_up_hint"
+        android:paddingTop="@dimen/cli_notification_indicator_hint_vertical_padding"
+        android:paddingBottom="@dimen/cli_notification_indicator_hint_vertical_padding"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/cli_notification_indicator_min_height"
+        android:text="@string/cli_notification_indicator_swipe_up"
+        android:maxLines="1"
+        android:shadowColor="#de000000"
+        android:paddingStart="@dimen/cli_notification_indicator_hint_horizontal_padding"
+        android:paddingEnd="@dimen/cli_notification_indicator_hint_horizontal_padding" />
+    <TextView
+        android:textColor="@color/cli_notification_indicator_text_color_light"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@id/no_content_hint"
+        android:padding="@dimen/cli_notification_indicator_hint_vertical_padding"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/cli_notification_indicator_min_height"
+        android:text="@string/cli_notification_indicator_nothing_to_see"
+        android:maxLines="1"
+        android:shadowColor="#de000000" />
+</com.android.systemui.statusbar.phone.CliNotificationIndicator>

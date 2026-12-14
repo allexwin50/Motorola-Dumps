@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="108.0dip"
+    android:width="108.0dip"
+    android:viewportWidth="108.0"
+    android:viewportHeight="108.0"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <path
+        android:fillColor="@drawable/$ic_launcher_moto_app_launcher_foreground__0"
+        android:pathData="M71,70H67V45H71V70Z" />
+    <path
+        android:fillColor="@drawable/$ic_launcher_moto_app_launcher_foreground__1"
+        android:pathData="M41,70H37V45H41V70Z" />
+    <path
+        android:fillColor="@drawable/$ic_launcher_moto_app_launcher_foreground__2"
+        android:pathData="M51.71,39.11L52.83,38.31C53.53,37.81 54.47,37.81 55.17,38.31L74.33,52.12L76.67,48.88L57.51,35.06C55.41,33.55 52.59,33.55 50.49,35.06L48.99,36.15L51.71,39.11Z" />
+    <path
+        android:fillColor="@drawable/$ic_launcher_moto_app_launcher_foreground__3"
+        android:pathData="M57.51,35.06C55.41,33.55 52.59,33.55 50.49,35.06L31.33,48.88L33.67,52.12L53.93,37.53C55.94,36.08 58.63,36.02 60.69,37.36L57.51,35.06Z" />
+    <path
+        android:fillColor="@drawable/$ic_launcher_moto_app_launcher_foreground__4"
+        android:pathData="M54,53C57.87,53 61,56.13 61,60V62H57V60C57,58.34 55.66,57 54,57C52.34,57 51,58.34 51,60V72C51,73.1 50.1,74 49,74H40C38.34,74 37,72.66 37,71V70H47V60C47,56.13 50.13,53 54,53Z" />
+    <path
+        android:fillColor="@drawable/$ic_launcher_moto_app_launcher_foreground__5"
+        android:pathData="M61,70V60C61,56.13 57.87,53 54,53C51.77,53 49.78,54.04 48.5,55.67C51.5,53 57,55.67 57,60V72C57,73.1 57.9,74 59,74H68C69.66,74 71,72.66 71,71V70H61Z" />
+</vector>

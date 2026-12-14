@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+        android:id="@id/theme_preview_icon_wallpaper"
+        android:layout_width="@dimen/m_88dp"
+        android:layout_height="@dimen/m_98dp"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toStartOf="@id/wrapped_icon1"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/themePreviewIconWallpaper" />
+    <include
+        android:id="@id/wrapped_icon1"
+        android:layout_width="@dimen/m_44dp"
+        android:layout_height="@dimen/m_44dp"
+        android:layout_marginStart="@dimen/m_12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/theme_preview_icon_wallpaper"
+        app:layout_constraintTop_toTopOf="parent"
+        layout="@layout/themes_theme_preview_icon_wrapped_icon" />
+    <include
+        android:id="@id/wrapped_icon2"
+        android:layout_width="@dimen/m_44dp"
+        android:layout_height="@dimen/m_44dp"
+        android:layout_marginTop="@dimen/m_8dp"
+        android:layout_marginStart="@dimen/m_12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/theme_preview_icon_wallpaper"
+        app:layout_constraintTop_toBottomOf="@id/wrapped_icon1"
+        layout="@layout/themes_theme_preview_icon_wrapped_icon" />
+</androidx.constraintlayout.widget.ConstraintLayout>

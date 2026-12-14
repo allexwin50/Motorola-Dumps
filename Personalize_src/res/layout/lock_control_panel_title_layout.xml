@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:id="@id/cp_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/m_12dp"
+        android:layout_alignParentStart="true"
+        style="@style/ls_panel_title" />
+    <ImageView
+        android:id="@id/cp_close"
+        android:padding="@dimen/m_8dp"
+        android:layout_width="@dimen/m_40dp"
+        android:layout_height="@dimen/m_40dp"
+        android:src="@drawable/ic_close"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/m_8dp"
+        android:layout_alignParentEnd="true" />
+</merge>

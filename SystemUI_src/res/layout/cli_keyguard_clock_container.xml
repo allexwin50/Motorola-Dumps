@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.keyguard.CliKeyguardClockContainer
+    android:id="@id/cli_keyguard_clock_container"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        layout="@layout/cli_keyguard_clock_switch" />
+    <FrameLayout
+        android:id="@id/clock_face"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</com.motorola.systemui.cli.keyguard.CliKeyguardClockContainer>

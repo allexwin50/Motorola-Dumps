@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/full_screen_container"
+    android:tag="layout-land/my_action_fix_layout_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/menu_arch"
+        android:layout_width="@dimen/m_88dp"
+        android:layout_height="1.0dip"
+        android:layout_centerVertical="true"
+        android:layout_marginEnd="@dimen/m_6dp"
+        android:layout_alignParentEnd="true" />
+    <com.motorola.personalize.myaction.view.ShadowBackground
+        android:layout_width="@dimen/m_100dp"
+        android:layout_height="fill_parent"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginVertical="@dimen/m_10dp" />
+    <androidx.cardview.widget.CardView
+        android:id="@id/menu_area"
+        android:layout_width="@dimen/m_88dp"
+        android:layout_height="fill_parent"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginHorizontal="@dimen/m_6dp"
+        android:layout_marginVertical="@dimen/m_16dp"
+        app:cardBackgroundColor="@color/ma_card_view_bg_color"
+        app:cardCornerRadius="@dimen/my_action_bg_radius"
+        app:cardElevation="0.0dip">
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:id="@id/ma_menu"
+            android:background="@color/ma_card_view_bg_color"
+            android:fadingEdgeLength="@dimen/m_16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:overScrollMode="never"
+            android:requiresFadingEdge="vertical"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </androidx.cardview.widget.CardView>
+    <com.motorola.personalize.myaction.view.ShadowBackground
+        android:layout_width="@dimen/m_392dp"
+        android:layout_height="fill_parent"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/menu_arch"
+        android:layout_marginVertical="@dimen/m_10dp" />
+    <androidx.cardview.widget.CardView
+        android:id="@id/ma_content"
+        android:layout_width="@dimen/m_380dp"
+        android:layout_height="fill_parent"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/menu_area"
+        android:layout_marginVertical="@dimen/m_16dp"
+        app:cardBackgroundColor="@color/ma_card_view_bg_color"
+        app:cardCornerRadius="@dimen/my_action_bg_radius"
+        app:cardElevation="0.0dip">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <androidx.cardview.widget.CardView
+                android:paddingTop="@dimen/m_10dp"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/m_58dp"
+                app:cardBackgroundColor="#00000000"
+                app:cardCornerRadius="0.0dip"
+                app:cardElevation="0.0dip">
+                <com.google.android.material.tabs.TabLayout
+                    android:layout_gravity="bottom"
+                    android:id="@id/top_tab"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/m_48dp"
+                    app:tabGravity="center"
+                    app:tabIndicator="@drawable/my_action_tab_indicator"
+                    app:tabIndicatorColor="@color/sensi_primary"
+                    app:tabIndicatorFullWidth="false"
+                    app:tabIndicatorHeight="@dimen/m_3dp"
+                    app:tabMinWidth="@dimen/m_120dp"
+                    app:tabMode="scrollable"
+                    app:tabSelectedTextColor="@color/ma_tab_select"
+                    app:tabTextAppearance="@style/MyActionTabText"
+                    app:tabTextColor="@color/ma_tab_unselect"
+                    app:tabUnboundedRipple="true" />
+            </androidx.cardview.widget.CardView>
+            <View
+                android:background="@color/ma_divider_color"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/m_1dp"
+                android:alpha="@dimen/my_action_divider_alpha"
+                android:layout_marginHorizontal="@dimen/m_16dp" />
+            <androidx.viewpager2.widget.ViewPager2
+                android:id="@id/personalize_view_pager2"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+        </LinearLayout>
+        <ImageView
+            android:layout_gravity="end|bottom|center"
+            android:id="@id/my_action_more_blur_bg"
+            android:layout_width="@dimen/m_60dp"
+            android:layout_height="@dimen/m_60dp"
+            android:layout_marginBottom="@dimen/m_4dp"
+            android:src="@mipmap/more_shadow"
+            android:scaleType="fitXY"
+            android:layout_marginEnd="@dimen/m_8dp" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:layout_gravity="end|bottom|center"
+            android:id="@id/my_action_more_button"
+            android:visibility="gone"
+            android:layout_width="@dimen/m_44dp"
+            android:layout_height="@dimen/m_44dp"
+            android:layout_marginBottom="@dimen/m_16dp"
+            android:layout_marginEnd="@dimen/m_16dp"
+            app:backgroundTint="@color/ma_fab_bg"
+            app:borderWidth="0.0dip"
+            app:elevation="0.0dip"
+            app:fabCustomSize="@dimen/m_44dp" />
+    </androidx.cardview.widget.CardView>
+    <com.motorola.personalize.myaction.TouchPanel
+        android:id="@id/touch_panel"
+        android:background="#00ffff00"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_toStartOf="@id/ma_content"
+        android:layout_alignParentStart="true" />
+</RelativeLayout>

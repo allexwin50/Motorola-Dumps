@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:id="@id/root_view"
+    android:background="@color/home_settings_bg"
+    android:fitsSystemWindows="true"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <ScrollView
+            android:id="@id/recycler_view_layout"
+            android:background="@drawable/icon_size_bg"
+            android:scrollbars="none"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/icon_size_recyclerview_height"
+            android:fillViewport="true"
+            android:layout_marginStart="@dimen/icon_personalize_recycerview_margin_start"
+            android:layout_marginEnd="@dimen/icon_personalize_recycerview_margin_start">
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/recycler_view"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+        </ScrollView>
+        <RelativeLayout
+            android:orientation="vertical"
+            android:id="@id/content"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <TextView
+                android:textAppearance="?android:textAppearanceMedium"
+                android:textSize="@dimen/icon_personalized_preview_size"
+                android:textColor="@color/icon_personalized_preview_text"
+                android:gravity="center_vertical"
+                android:id="@id/preview"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24.0dip"
+                android:text="@string/icon_personalized_preview"
+                android:fontFamily="Rookery-Stacked"
+                android:paddingStart="@dimen/icon_personalized_preview_padding_start"
+                android:textFontWeight="700" />
+            <RelativeLayout
+                android:orientation="horizontal"
+                android:id="@id/seekbar_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22.0dip"
+                android:layout_below="@id/preview">
+                <ImageView
+                    android:id="@id/minus"
+                    android:layout_width="@dimen/icon_personalized_seekbar_minus_width"
+                    android:layout_height="@dimen/icon_personalized_seekbar_minus_height"
+                    android:src="@drawable/icon_size_minus_bg"
+                    android:scaleType="center"
+                    android:layout_alignParentBottom="true"
+                    android:contentDescription="@string/icon_personalize_decrease_size"
+                    android:layout_marginStart="@dimen/icon_personalized_seekbar_minus_margin_start"
+                    android:layout_marginEnd="@dimen/icon_personalized_seekbar_minus_margin_end"
+                    android:layout_alignParentStart="true" />
+                <com.android.launcher3.IconPersonalizedSeekbar
+                    android:id="@id/seekbar"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/icon_personalized_seekbar_hieght"
+                    android:max="4"
+                    android:progress="2"
+                    android:minHeight="@dimen/icon_personalized_seekbar_hieght"
+                    android:layout_alignParentBottom="true"
+                    android:layout_toStartOf="@id/plus"
+                    android:layout_toEndOf="@id/minus"
+                    app:sliderColor="@color/icon_size_slider_color_selected"
+                    app:sliderRadius="@dimen/icon_personalized_slider_radius_size" />
+                <ImageView
+                    android:id="@id/plus"
+                    android:layout_width="@dimen/icon_personalized_seekbar_minus_width"
+                    android:layout_height="@dimen/icon_personalized_seekbar_minus_height"
+                    android:src="@drawable/icon_size_plus_bg"
+                    android:scaleType="center"
+                    android:layout_alignParentBottom="true"
+                    android:contentDescription="@string/icon_personalize_inscrease_size"
+                    android:layout_marginStart="@dimen/icon_personalized_seekbar_minus_margin_end"
+                    android:layout_marginEnd="@dimen/icon_personalized_seekbar_minus_margin_start"
+                    android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <ImageView
+                android:id="@id/hint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="132.0dip"
+                android:layout_marginBottom="@dimen/icon_size_hint_margin_bottom"
+                android:src="@drawable/ic_icon_size_hint"
+                android:scaleType="center"
+                android:layout_below="@id/seekbar_layout"
+                android:layout_marginStart="@dimen/icon_size_hint_margin_start" />
+            <TextView
+                android:textSize="@dimen/icon_personalized_des"
+                android:textColor="@color/icon_personalized_label_des_color"
+                android:gravity="center_vertical"
+                android:id="@id/des"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:text="@string/icon_personalized_label_des"
+                android:layout_below="@id/hint"
+                android:layout_marginStart="@dimen/icon_personalized_des_margin_start"
+                android:layout_marginEnd="@dimen/icon_personalized_des_margin_start" />
+        </RelativeLayout>
+    </LinearLayout>
+</ScrollView>

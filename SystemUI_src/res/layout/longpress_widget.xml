@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/space_widget_container_height"
+    android:layout_marginBottom="@dimen/margin_xsmall"
+    android:layout_marginHorizontal="@dimen/new_logo_height"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:orientation="horizontal"
+        android:id="@id/lp_top_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/keyguard_indication_y_translation"
+        android:layout_marginTop="@dimen/margin_small"
+        android:layout_marginHorizontal="@dimen/margin_large">
+        <LinearLayout
+            android:id="@id/top_middle_container"
+            android:background="@drawable/longpress_bg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true">
+            <TextView
+                android:textSize="@dimen/text_size_small"
+                android:textStyle="bold"
+                android:textColor="@color/text_color_white"
+                android:gravity="center"
+                android:layout_gravity="center"
+                android:id="@id/tv_zapp_name"
+                android:paddingTop="@dimen/margin_xxsmall"
+                android:paddingBottom="@dimen/margin_xxsmall"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingStart="@dimen/old_logo_height"
+                android:paddingEnd="@dimen/old_logo_height" />
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/lp_top_layout">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/rv_longpress"
+            android:padding="@dimen/margin_xsmall"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

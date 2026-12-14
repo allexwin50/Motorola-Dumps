@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    android:shape="rectangle"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:androidprv="http://schemas.android.com/apk/prv/res/android">
+    <corners
+        android:radius="@dimen/volume_dialog_floating_slider_background_corner_radius" />
+    <solid
+        android:color="@color/materialColorSurface" />
+</shape>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    android:divider="@color/sensi_surface"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference
+        android:layout="@layout/layout_settings_head"
+        android:selectable="false" />
+    <Preference
+        android:icon="@drawable/ic_font_preview_google"
+        android:title="@string/font_preview_text_google"
+        app:allowDividerBelow="true" />
+    <Preference
+        android:icon="@drawable/ic_font_preview_motoai"
+        android:title="@string/font_preview_text_moto_ai" />
+    <Preference
+        android:icon="@drawable/ic_font_preview_foldable_display"
+        android:title="@string/font_preview_text_foldable_display"
+        app:allowDividerBelow="true" />
+    <Preference
+        android:icon="@drawable/ic_font_preview_wifi"
+        android:title="@string/font_preview_text_network" />
+    <Preference
+        android:icon="@drawable/ic_font_preview_connected_devices"
+        android:title="@string/font_preview_text_connected_devices" />
+    <Preference
+        android:icon="@drawable/ic_font_preview_apps"
+        android:title="@string/font_preview_text_apps" />
+    <Preference
+        android:icon="@drawable/ic_font_preview_notification"
+        android:title="@string/font_preview_text_notifications" />
+    <Preference
+        android:icon="@drawable/ic_font_preview_sound"
+        android:title="@string/font_preview_text_sound_vibration" />
+</PreferenceScreen>

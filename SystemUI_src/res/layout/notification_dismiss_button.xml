@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.statusbar.notification.row.NotificationDismissButton
+    android:layout_gravity="end|center|top"
+    android:id="@id/dismiss_button"
+    android:background="@drawable/dismiss_button_bg"
+    android:padding="@dimen/notification_dismiss_button_padding"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:src="@drawable/notification_dismiss_button_icon"
+    android:scaleType="fitCenter"
+    android:tint="@color/notification_dismiss_button_icon_state_tint"
+    android:contentDescription="@string/notification_dismiss_button_text"
+    android:importantForAccessibility="no"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="?android:selectableItemBackground"
+    android:layout_width="fill_parent"
+    android:layout_height="72.0dip"
+    android:paddingHorizontal="8.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/private_space_icon"
+        android:layout_width="24.0dip"
+        android:layout_height="24.0dip"
+        android:src="@drawable/ic_private_profile_app_badge"
+        android:layout_centerVertical="true" />
+    <TextView
+        android:textSize="16.0dip"
+        android:textColor="?android:colorAccent"
+        android:id="@id/private_space_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/private_space_label"
+        android:layout_centerVertical="true"
+        android:paddingStart="8.0dip"
+        android:layout_toEndOf="@id/private_space_icon" />
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference
+        android:persistent="true"
+        android:layout="@layout/layout_custom_switch_prefs"
+        android:title="@string/discovery_setting_search"
+        android:key="pref_dis_enable_branch"
+        android:widgetLayout="@layout/discovery_switch_preference"
+        android:defaultValue="false"
+        app:iconSpaceReserved="false" />
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.wm.shell.common.split.MotoDividerBarMenuView
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/moto_divider_bar_menu_padding"
+    android:visibility="invisible"
+    android:clipToPadding="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:minWidth="@dimen/moto_divider_bar_menu_width"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@id/moto_divider_bar_menu_actions_section"
+        android:background="@drawable/moto_divider_bar_menu_bg"
+        android:clipChildren="true"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:divider="@drawable/moto_divider_bar_menu_gap"
+        android:showDividers="middle"
+        android:elevation="@dimen/moto_divider_bar_menu_elevation"
+        android:clipToOutline="true" />
+</com.motorola.wm.shell.common.split.MotoDividerBarMenuView>

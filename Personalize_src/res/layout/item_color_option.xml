@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:maxWidth="@dimen/item_maxWidth"
+    android:layoutDirection="ltr"
+    style="@style/shadowStyle"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:id="@id/card_view"
+        android:focusable="false"
+        android:clickable="false"
+        android:layout_width="@dimen/item_icon_size"
+        android:layout_height="@dimen/item_icon_size"
+        android:layout_marginBottom="@dimen/icon_margin_text_10"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="@dimen/half_feature_option_padding"
+        app:cardCornerRadius="@dimen/m_12dp"
+        app:cardElevation="0.0dip">
+        <RelativeLayout
+            android:id="@id/pantone_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/dp_76">
+            <LinearLayout
+                android:gravity="center"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/item_icon_size"
+                android:layout_alignParentTop="true">
+                <ImageView
+                    android:id="@id/color_icon"
+                    android:focusable="false"
+                    android:clickable="false"
+                    android:layout_width="@dimen/color_option_select_icon_size"
+                    android:layout_height="@dimen/color_option_select_icon_size" />
+            </LinearLayout>
+            <LinearLayout
+                android:gravity="center"
+                android:background="@color/bc_100"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/dp_20"
+                android:layout_alignParentBottom="true">
+                <ImageView
+                    android:id="@id/pantone_icon"
+                    android:focusable="false"
+                    android:clickable="false"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/card_view"
+        android:layout_centerHorizontal="true">
+        <ImageView
+            android:id="@id/delete_icon"
+            android:visibility="invisible"
+            android:layout_width="24.0dip"
+            android:layout_height="24.0dip"
+            android:src="@drawable/ic_delete_color"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true" />
+        <TextView
+            android:ellipsize="end"
+            android:gravity="center"
+            android:id="@id/color_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="2"
+            android:includeFontPadding="false"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            style="@style/option_item_title" />
+    </RelativeLayout>
+</RelativeLayout>

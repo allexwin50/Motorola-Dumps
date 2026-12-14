@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_label_entries">
+        <item>Safu 2</item>
+        <item>Safu 1</item>
+        <item>Usionyeshe</item>
+    </string-array>
+</resources>

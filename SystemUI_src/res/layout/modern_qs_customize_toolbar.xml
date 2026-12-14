@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Toolbar
+    android:id="@android:id/action_bar"
+    android:background="@drawable/modern_qs_customizer_toolbar"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:navigationContentDescription="@android:string/activity_embedding_divider_drag_handle_description"
+    style="@style/PrcQSCustomizeToolbar"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

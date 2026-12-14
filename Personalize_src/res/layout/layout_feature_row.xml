@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:tag="layout/layout_feature_row_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include
+        android:id="@id/feature_item_1"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_default="percent"
+        app:layout_constraintWidth_percent="0.25"
+        layout="@layout/layout_feature" />
+    <include
+        android:id="@id/feature_item_2"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/feature_item_1"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_default="percent"
+        app:layout_constraintWidth_percent="0.25"
+        layout="@layout/layout_feature" />
+    <include
+        android:id="@id/feature_item_3"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/feature_item_2"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_default="percent"
+        app:layout_constraintWidth_percent="0.25"
+        layout="@layout/layout_feature" />
+    <include
+        android:id="@id/feature_item_4"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toEndOf="@id/feature_item_3"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_default="percent"
+        app:layout_constraintWidth_percent="0.25"
+        layout="@layout/layout_feature" />
+</androidx.constraintlayout.widget.ConstraintLayout>

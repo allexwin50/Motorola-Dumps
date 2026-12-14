@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:orientation="horizontal"
+    android:id="@id/theme_card_bottom_bar"
+    android:tag="layout/themes_theme_card_bottom_bar_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/m_12dp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@id/apply_wrapper"
+        android:layout_width="0.0dip"
+        android:layout_height="@dimen/m_48dp"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true">
+        <CheckBox
+            android:id="@id/apply"
+            android:duplicateParentState="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:contentDescription="@string/apply"
+            style="@style/Widget.AppCompat.CompoundButton.CheckBox" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/delete"
+        android:background="?android:actionBarItemBackground"
+        android:padding="@dimen/m_8dp"
+        android:layout_width="@dimen/m_40dp"
+        android:layout_height="@dimen/m_40dp"
+        android:src="@drawable/themes_ic_delete2"
+        android:tint="@color/sensi_on_surface_variant"
+        android:layout_centerVertical="true"
+        android:layout_toStartOf="@id/apply_wrapper" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/edit"
+        android:background="?android:actionBarItemBackground"
+        android:padding="@dimen/m_8dp"
+        android:layout_width="@dimen/m_40dp"
+        android:layout_height="@dimen/m_40dp"
+        android:src="@drawable/themes_ic_edit2"
+        android:tint="@color/sensi_on_surface_variant"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/m_8dp"
+        android:layout_toStartOf="@id/delete" />
+    <TextView
+        android:textSize="@dimen/m_16sp"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:id="@id/name"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:lines="1"
+        android:includeFontPadding="false"
+        android:drawablePadding="@dimen/m_20dp"
+        android:layout_centerVertical="true"
+        android:textDirection="locale"
+        android:layout_marginStart="@dimen/m_8dp"
+        android:layout_toStartOf="@id/edit"
+        android:layout_alignParentStart="true" />
+</RelativeLayout>

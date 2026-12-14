@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="24.0dip"
+    android:width="24.0dip"
+    android:viewportWidth="30.0"
+    android:viewportHeight="30.0"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <path
+        android:fillColor="@drawable/$zz_moto_recording_foreground_icon__0"
+        android:pathData="M1.25 8.125C1.25 6.74429 2.36929 5.625 3.75 5.625H20C21.3807 5.625 22.5 6.74429 22.5 8.125V10.6817L26.8809 8.15934C27.7085 7.68287 28.7407 8.27541 28.7499 9.22713V20.7727C28.7407 21.7244 27.7085 22.3169 26.8809 21.8405L22.5 19.3181V21.875C22.5 23.2557 21.3807 24.375 20 24.375H3.75C2.36929 24.375 1.25 23.2557 1.25 21.875V8.125ZM11.875 18.75C13.946 18.75 15.625 17.0711 15.625 15C15.625 12.9289 13.946 11.25 11.875 11.25C9.8039 11.25 8.12497 12.9289 8.12497 15C8.12497 17.0711 9.8039 18.75 11.875 18.75Z"
+        android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textAppearance="?android:textAppearanceListItem"
+        android:textSize="24.0sp"
+        android:gravity="start"
+        android:id="@id/battery_saver_dialog_title"
+        android:paddingTop="24.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12.0dip"
+        android:text="@string/zz_moto_battery_saver_dialog_title"
+        android:fontFamily="Rookery-new"
+        android:paddingHorizontal="24.0dip"
+        android:lineHeight="32.0sp"
+        android:textFontWeight="700" />
+    <TextView
+        android:textAppearance="?android:textAppearanceSmall"
+        android:textColor="?android:textColorSecondary"
+        android:id="@id/battery_saver_dialog_severe_summary"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12.0dip"
+        android:text="@string/zz_moto_battery_saver_dialog_severe_summary"
+        android:textAlignment="viewStart"
+        android:paddingHorizontal="24.0dip" />
+    <ScrollView
+        android:id="@id/battery_saver_dialog"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0">
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@id/select_container"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="12.0dip">
+                    <RadioButton
+                        android:gravity="center"
+                        android:id="@id/rb_standard"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="12.0dip"
+                        android:paddingVertical="12.0dip">
+                        <TextView
+                            android:textAppearance="?android:textAppearanceListItem"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/zz_moto_battery_saver_standard_mode"
+                            android:maxLines="2"
+                            android:textFontWeight="700" />
+                        <TextView
+                            android:textAppearance="?android:textAppearanceSmall"
+                            android:textColor="?android:textColorSecondary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/zz_moto_battery_saver_standard_mode_summary"
+                            android:textAlignment="viewStart" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:paddingHorizontal="12.0dip">
+                    <RadioButton
+                        android:gravity="center"
+                        android:id="@id/rb_extreme"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+                    <LinearLayout
+                        android:orientation="vertical"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingHorizontal="12.0dip"
+                        android:paddingVertical="12.0dip">
+                        <TextView
+                            android:textAppearance="?android:textAppearanceListItem"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/zz_moto_battery_saver_extreme_mode"
+                            android:maxLines="2"
+                            android:textFontWeight="700" />
+                        <TextView
+                            android:textAppearance="?android:textAppearanceSmall"
+                            android:textColor="?android:textColorSecondary"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/zz_moto_battery_saver_extreme_mode_summary"
+                            android:textAlignment="viewStart" />
+                    </LinearLayout>
+                </LinearLayout>
+                <TextView
+                    android:textAppearance="?android:textAppearanceSmall"
+                    android:textColor="@color/zz_moto_battery_saver_btn_color"
+                    android:id="@id/more_options"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/zz_moto_battery_saver_more_options"
+                    android:layout_marginStart="56.0dip"
+                    android:layout_marginVertical="10.0dip"
+                    android:textFontWeight="700" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="20.0dip"
+        android:paddingVertical="16.0dip">
+        <TextView
+            android:gravity="center"
+            android:id="@android:id/button2"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cancel"
+            android:layout_weight="1.0"
+            style="@style/battery_saver_cancel_btn_style" />
+        <Space
+            android:layout_width="8.0dip"
+            android:layout_height="fill_parent"
+            android:layout_weight="0.0" />
+        <TextView
+            android:gravity="center"
+            android:id="@android:id/button1"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/battery_saver_confirmation_ok"
+            android:singleLine="true"
+            android:layout_weight="1.0"
+            style="@style/battery_saver_turn_on_btn_style" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:paddingTop="@dimen/m_8dp"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/m_24dp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textSize="@dimen/m_16sp"
+        android:textColor="@color/themes_theme_name_prompt_dialog_message_color"
+        android:id="@id/message"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/themes_theme_name_prompt_msg"
+        android:paddingVertical="@dimen/m_11dp" />
+    <EditText
+        android:textSize="@dimen/m_16sp"
+        android:id="@id/name"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/themes_theme_name_hint" />
+</LinearLayout>

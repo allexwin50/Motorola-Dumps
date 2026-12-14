@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.snippet.RightIconContainer
+    android:gravity="center"
+    android:id="@id/cli_snippet_right_container"
+    android:background="@drawable/cli_snippet_content_bg"
+    android:visibility="gone"
+    android:layout_width="@dimen/cli_snippet_content_height"
+    android:layout_height="@dimen/cli_snippet_content_height"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <ImageView
+            android:id="@id/chip_icon_highlight"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:src="@drawable/ic_cli_chip_highlight_circle" />
+        <com.motorola.systemui.cli.notification.CliNotificationIconView
+            android:layout_gravity="center"
+            android:id="@id/cli_snippet_right_icon"
+            android:layout_width="@dimen/cli_snippet_right_icon_size"
+            android:layout_height="@dimen/cli_snippet_right_icon_size" />
+    </FrameLayout>
+</com.motorola.systemui.cli.snippet.RightIconContainer>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">Prieš %d d.</item>
+        <item quantity="one">Prieš %d d.</item>
+        <item quantity="few">Prieš %d d.</item>
+        <item quantity="many">Prieš %d d.</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">Prieš %d min.</item>
+        <item quantity="one">Prieš %d min.</item>
+        <item quantity="few">Prieš %d min.</item>
+        <item quantity="many">Prieš %d min.</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">Prieš %d m.</item>
+        <item quantity="one">Prieš %d m.</item>
+        <item quantity="few">Prieš %d m.</item>
+        <item quantity="many">Prieš %d m.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Klaidingas SIM kortelės %1$s PIN kodas, liko %2$d bandymai.</item>
+        <item quantity="one">Klaidingas SIM kortelės %1$s PIN kodas, jums yra likę %2$d bandymų; juos išnaudoję savo įrenginį atrakinsite tik įvedę SIM kortelės PUK kodą.</item>
+        <item quantity="few">Klaidingas SIM kortelės %1$s PIN kodas, liko %2$d bandymai.</item>
+        <item quantity="many">Klaidingas SIM kortelės %1$s PIN kodas, liko %2$d bandymai.</item>
+    </plurals>
+</resources>

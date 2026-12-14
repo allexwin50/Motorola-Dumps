@@ -1,0 +1,2094 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    android:sharedUserId="android.uid.systemui"
+    android:compileSdkVersion="37"
+    android:compileSdkVersionCodename="17"
+    coreApp="true"
+    package="com.android.systemui"
+    platformBuildVersionCode="37"
+    platformBuildVersionName="17"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <protected-broadcast
+        android:name="motorola.camera.intent.action.STILL_IMAGE_PREVIEW_SECURE" />
+    <uses-permission
+        android:name="com.motorola.felicaremotelock.DCM_REMOTELOCK" />
+    <uses-permission
+        android:name="com.motorola.permission.POINTER_CONTROL" />
+    <uses-permission
+        android:name="com.fujitsu.permission.ACCESS_PEDOMETER" />
+    <permission
+        android:name="com.motorola.permission.TAKE_SCREENSHOT"
+        android:protectionLevel="signatureOrSystem" />
+    <uses-permission
+        android:name="com.fujitsu.mobile_phone.OneTouchBuzzer.permission.BUZZER_PRF" />
+    <permission
+        android:name="com.motorola.permission.READ_MOTODPMS_PROVIDER"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="com.motorola.permission.READ_MOTODPMS_PROVIDER" />
+    <uses-permission
+        android:name="com.motorola.permission.READ_MOTO_SECURE_VAULT_PROVIDER" />
+    <!-- Este app poderá acessar seu local exato com os Serviços de localização enquanto estiver sendo usado. Os Serviços de localização do dispositivo precisam estar ativados para que o app possa acessar o local. Isso pode aumentar o uso da bateria. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <protected-broadcast
+        android:name="com.motorola.internal.intent.action.SIM_LOCK_SKIPPED" />
+    <!-- Permite que o app controle a câmera da Motorola -->
+    <uses-permission
+        android:name="com.motorola.camera.permission.CONTROL_CAMERA" />
+    <uses-permission
+        android:name="com.fcnt.mobile_phone.privacymodesettings_provider.read" />
+    <!-- Permite que o app inicie logo que o sistema concluir a inicialização. Isso pode tornar a inicialização do telefone mais lenta e permitir que o app deixe o telefone mais lento por estar sempre em execução. -->
+    <uses-permission
+        android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Permite que o app leia o conteúdo do armazenamento compartilhado. -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE" />
+    <uses-permission
+        android:name="android.permission.READ_WALLPAPER_INTERNAL" />
+    <!-- Permissão para interagir com aplicativos de Experiências Motorola -->
+    <uses-permission
+        android:name="com.motorola.permission.BIND_EXPERIENCE" />
+    <uses-permission
+        android:name="com.motorola.permission.livewallpaper3.BIND_CUSTOMIZE_SERVICE" />
+    <uses-permission
+        android:name="com.motorola.permission.depthwallpaper.BIND_DEPTH_WALLPAPER" />
+    <uses-permission
+        android:name="android.permission.STORAGE_INTERNAL" />
+    <uses-permission
+        android:name="android.permission.WRITE_MEDIA_STORAGE" />
+    <uses-permission
+        android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+    <!-- Permite que o app impeça o telefone de entrar no modo ocioso. -->
+    <uses-permission
+        android:name="android.permission.WAKE_LOCK" />
+    <uses-permission
+        android:name="android.permission.INJECT_EVENTS" />
+    <uses-permission
+        android:name="android.permission.MODIFY_TOUCH_MODE_STATE" />
+    <uses-permission
+        android:name="android.permission.DUMP" />
+    <!-- Permite que o app modifique os dados das configurações do sistema. Apps maliciosos podem corromper a configuração do seu sistema. -->
+    <uses-permission
+        android:name="android.permission.WRITE_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.READ_DEVICE_CONFIG" />
+    <uses-permission
+        android:name="android.permission.STATUS_BAR_SERVICE" />
+    <uses-permission
+        android:name="android.permission.STATUS_BAR" />
+    <!-- Permite que o app expanda ou recolha a barra de status. -->
+    <uses-permission
+        android:name="android.permission.EXPAND_STATUS_BAR" />
+    <uses-permission
+        android:name="android.permission.REMOTE_AUDIO_PLAYBACK" />
+    <uses-permission
+        android:name="android.permission.MANAGE_USERS" />
+    <uses-permission
+        android:name="android.permission.READ_PROFILE" />
+    <!-- Permite que o app leia dados sobre seus contatos armazenados no smartphone. Os apps também terão acesso às contas no smartphone que criaram contatos. Isso pode incluir contas criadas pelos apps que você instalou. Essa permissão autoriza os apps a salvarem os dados dos seus contatos, e apps maliciosos podem compartilhar esses dados sem seu conhecimento. -->
+    <uses-permission
+        android:name="android.permission.READ_CONTACTS" />
+    <uses-permission
+        android:name="android.permission.CONFIGURE_WIFI_DISPLAY" />
+    <uses-permission
+        android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.GET_APP_OPS_STATS" />
+    <uses-permission
+        android:name="android.permission.USE_RESERVED_DISK" />
+    <uses-permission
+        android:name="android.permission.MANAGE_CONTENT_SUGGESTIONS" />
+    <!-- Permite que o app acesse a configuração do Bluetooth no telefone, além de fazer e aceitar conexões com dispositivos pareados. -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH" />
+    <!-- Permite que um app configure o telefone Bluetooth local, descubra e faça pareamento com dispositivos remotos. -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADMIN" />
+    <!-- Permite que o app seja anunciado em dispositivos Bluetooth por perto -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_ADVERTISE"
+        android:usesPermissionFlags="neverForLocation" />
+    <!-- Permite que o app se conecte a dispositivos Bluetooth pareados -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_CONNECT"
+        android:usesPermissionFlags="neverForLocation" />
+    <!-- Permite que o app descubra e se pareie a dispositivos Bluetooth por perto -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_SCAN"
+        android:usesPermissionFlags="neverForLocation" />
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_PRIVILEGED" />
+    <!-- Permite que o app acesse informações sobre conexões de rede, tal como as redes existentes e as conectadas. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Permite que o app altere o estado de conectividade de rede. -->
+    <uses-permission
+        android:name="android.permission.CHANGE_NETWORK_STATE" />
+    <uses-permission
+        android:name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
+    <uses-permission
+        android:name="android.permission.READ_PRECISE_PHONE_STATE" />
+    <!-- Permite que o app acesse informações sobre redes Wi-Fi, como a ativação do Wi-Fi e o nome dos dispositivos Wi-Fi conectados. -->
+    <uses-permission
+        android:name="android.permission.ACCESS_WIFI_STATE" />
+    <!-- Permite que o app conecte e desconecte dos pontos de acesso Wi-Fi e faça alterações nas configurações do dispositivo para redes Wi-Fi. -->
+    <uses-permission
+        android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission
+        android:name="android.permission.OVERRIDE_WIFI_CONFIG" />
+    <uses-permission
+        android:name="android.permission.MANAGE_NETWORK_POLICY" />
+    <uses-permission
+        android:name="android.permission.OBSERVE_NETWORK_POLICY" />
+    <uses-permission
+        android:name="android.permission.NETWORK_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.TETHER_PRIVILEGED" />
+    <uses-permission
+        android:name="android.permission.READ_NETWORK_USAGE_HISTORY" />
+    <uses-permission
+        android:name="android.permission.REQUEST_NETWORK_SCORES" />
+    <uses-permission
+        android:name="android.permission.CONTROL_VPN" />
+    <uses-permission
+        android:name="android.permission.PEERS_MAC_ADDRESS" />
+    <uses-permission
+        android:name="android.permission.READ_WIFI_CREDENTIAL" />
+    <uses-permission
+        android:name="android.permission.LOCATION_HARDWARE" />
+    <uses-permission
+        android:name="android.permission.NETWORK_FACTORY" />
+    <uses-permission
+        android:name="android.permission.SATELLITE_COMMUNICATION" />
+    <!-- Permite que o app crie soquetes de rede e utilize protocolos de rede personalizados. O navegador e outros apps fornecem meios de enviar dados para a internet, por isso esta permissão não é necessária para enviar os dados. -->
+    <uses-permission
+        android:name="android.permission.INTERNET" />
+    <uses-permission
+        android:name="android.permission.MANAGE_USB" />
+    <uses-permission
+        android:name="android.permission.CONTROL_DISPLAY_BRIGHTNESS" />
+    <uses-permission
+        android:name="android.permission.DEVICE_POWER" />
+    <uses-permission
+        android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS" />
+    <uses-permission
+        android:name="android.permission.MASTER_CLEAR" />
+    <!-- Permite que o app controle a vibração. -->
+    <uses-permission
+        android:name="android.permission.VIBRATE" />
+    <uses-permission
+        android:name="android.permission.VIBRATE_SYSTEM_CONSTANTS" />
+    <uses-permission
+        android:name="android.permission.MANAGE_SENSOR_PRIVACY" />
+    <uses-permission
+        android:name="android.permission.OBSERVE_SENSOR_PRIVACY" />
+    <uses-permission
+        android:name="android.permission.ACCESS_AMBIENT_CONTEXT_EVENT" />
+    <uses-permission
+        android:name="android.permission.REAL_GET_TASKS" />
+    <uses-permission
+        android:name="android.permission.GET_DETAILED_TASKS" />
+    <!-- Permite que o app mova tarefas para o primeiro e o segundo plano, sem sua intervenção. -->
+    <uses-permission
+        android:name="android.permission.REORDER_TASKS" />
+    <uses-permission
+        android:name="android.permission.REMOVE_TASKS" />
+    <uses-permission
+        android:name="android.permission.STOP_APP_SWITCHES" />
+    <uses-permission
+        android:name="android.permission.SET_SCREEN_COMPATIBILITY" />
+    <uses-permission
+        android:name="android.permission.START_ANY_ACTIVITY" />
+    <uses-permission
+        android:name="android.permission.START_ACTIVITIES_FROM_BACKGROUND" />
+    <uses-permission
+        android:name="android.permission.INTERACT_ACROSS_USERS" />
+    <uses-permission
+        android:name="android.permission.INTERACT_ACROSS_USERS_FULL" />
+    <uses-permission
+        android:name="android.permission.GET_TOP_ACTIVITY_INFO" />
+    <uses-permission
+        android:name="android.permission.MANAGE_ACTIVITY_TASKS" />
+    <uses-permission
+        android:name="android.permission.START_ACTIVITY_AS_CALLER" />
+    <uses-permission
+        android:name="android.permission.START_TASKS_FROM_RECENTS" />
+    <uses-permission
+        android:name="android.permission.GET_INTENT_SENDER_INTENT" />
+    <uses-permission
+        android:name="android.permission.BROADCAST_CLOSE_SYSTEM_DIALOGS" />
+    <uses-permission
+        android:name="android.permission.INTERNAL_SYSTEM_WINDOW" />
+    <!-- Este app pode se sobrepor visualmente a outros apps ou a outras partes da tela. Isso pode interferir no uso normal do app e alterar a forma como os outros apps são exibidos. -->
+    <uses-permission
+        android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+    <uses-permission
+        android:name="android.permission.READ_FRAME_BUFFER" />
+    <uses-permission
+        android:name="android.permission.MANAGE_APP_TOKENS" />
+    <uses-permission
+        android:name="android.permission.REGISTER_WINDOW_MANAGER_LISTENERS" />
+    <uses-permission
+        android:name="android.permission.SET_ORIENTATION" />
+    <!-- Permite que o app desative o bloqueio de teclas e qualquer segurança por senha associada. Por exemplo, o telefone desativa o bloqueio de teclas ao receber uma chamada e o reativa quando a chamada é finalizada. -->
+    <uses-permission
+        android:name="android.permission.DISABLE_KEYGUARD" />
+    <uses-permission
+        android:name="android.permission.MONITOR_INPUT" />
+    <uses-permission
+        android:name="android.permission.ALLOW_SLIPPERY_TOUCHES" />
+    <uses-permission
+        android:name="android.permission.INPUT_CONSUMER" />
+    <uses-permission
+        android:name="android.permission.CONTROL_DEVICE_STATE" />
+    <uses-permission
+        android:name="android.permission.READ_DREAM_STATE" />
+    <uses-permission
+        android:name="android.permission.WRITE_DREAM_STATE" />
+    <!-- Permite que o app defina um alarme em um app despertador instalado. Alguns apps despertador podem não implementar este recurso. -->
+    <uses-permission
+        android:name="com.android.alarm.permission.SET_ALARM" />
+    <uses-permission
+        android:name="android.permission.WRITE_EMBEDDED_SUBSCRIPTIONS" />
+    <uses-permission
+        android:name="android.permission.CONTROL_KEYGUARD" />
+    <uses-permission
+        android:name="android.permission.MODIFY_PHONE_STATE" />
+    <!-- Permite que o app obtenha a lista de contas conhecidas pelo telefone. Isso pode incluir todas as contas criadas pelos apps instalados. -->
+    <uses-permission
+        android:name="android.permission.GET_ACCOUNTS" />
+    <uses-permission
+        android:name="android.permission.MANAGE_ACCOUNTS" />
+    <uses-permission
+        android:name="android.permission.BIND_DEVICE_ADMIN" />
+    <uses-permission
+        android:name="android.permission.CHANGE_COMPONENT_ENABLED_STATE" />
+    <uses-permission
+        android:name="android.permission.MEDIA_CONTENT_CONTROL" />
+    <uses-permission
+        android:name="android.permission.ACCESS_KEYGUARD_SECURE_STORAGE" />
+    <uses-permission
+        android:name="android.permission.TRUST_LISTENER" />
+    <uses-permission
+        android:name="android.permission.USE_BIOMETRIC_INTERNAL" />
+    <!-- Permite que o app use hardware de impressão digital para autenticação. -->
+    <uses-permission
+        android:name="android.permission.USE_FINGERPRINT" />
+    <uses-permission
+        android:name="android.permission.RESET_FINGERPRINT_LOCKOUT" />
+    <uses-permission
+        android:name="android.permission.MANAGE_BIOMETRIC" />
+    <uses-permission
+        android:name="android.permission.MANAGE_SECURE_LOCK_DEVICE" />
+    <uses-permission
+        android:name="android.permission.MANAGE_SLICE_PERMISSIONS" />
+    <uses-permission
+        android:name="android.permission.CONTROL_KEYGUARD_SECURE_NOTIFICATIONS" />
+    <uses-permission
+        android:name="android.permission.GET_RUNTIME_PERMISSIONS" />
+    <uses-permission
+        android:name="android.permission.READ_SEARCH_INDEXABLES" />
+    <!-- Permite que o app defina o plano de fundo do sistema. -->
+    <uses-permission
+        android:name="android.permission.SET_WALLPAPER" />
+    <uses-permission
+        android:name="android.permission.SET_WALLPAPER_DIM_AMOUNT" />
+    <uses-permission
+        android:name="android.permission.CONFIGURE_WIFI_DISPLAY" />
+    <!-- Enquanto está sendo usado, este app pode tirar fotos e gravar vídeos usando a câmera. -->
+    <uses-permission
+        android:name="android.permission.CAMERA" />
+    <!-- Esse app do sistema ou com privilégios pode enviar um sinal para o subsistema da câmera a fim de aquecer um dispositivo de câmera e melhorar o desempenho, entre outros benefícios -->
+    <uses-permission
+        android:name="android.permission.WARM_UP_CAMERA" />
+    <!-- Esse app pode receber callbacks quando um dispositivo de câmera é aberto (por qualquer app) ou fechado. -->
+    <uses-permission
+        android:name="android.permission.CAMERA_OPEN_CLOSE_LISTENER" />
+    <uses-permission
+        android:name="android.permission.MANAGE_MEDIA_PROJECTION" />
+    <!-- Permite que o app use serviços em primeiro plano. -->
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- Permite que o app use serviços em primeiro plano com o tipo "systemExempted" -->
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_SYSTEM_EXEMPTED" />
+    <!-- Permite que o app use serviços em primeiro plano com o tipo "microphone" -->
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <!-- Enquanto está sendo usado, este app pode gravar áudio usando o microfone. -->
+    <uses-permission
+        android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission
+        android:name="android.permission.CAPTURE_AUDIO_OUTPUT" />
+    <!-- Este app pode programar ações como alarmes e lembretes para notificar você em um momento de sua escolha. -->
+    <uses-permission
+        android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission
+        android:name="android.permission.RECORD_SENSITIVE_CONTENT" />
+    <uses-permission
+        android:name="com.motorola.permission.ASR_PRIVILEGED_PERMISSION_FOR_AUDIO" />
+    <uses-permission
+        android:name="android.permission.CAPTURE_VOICE_COMMUNICATION_OUTPUT" />
+    <!-- Permite que o app use serviços em primeiro plano com o tipo "specialUse" -->
+    <uses-permission
+        android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission
+        android:name="android.permission.ACCESS_VOICE_INTERACTION_SERVICE" />
+    <uses-permission
+        android:name="android.permission.CHANGE_DEVICE_IDLE_TEMP_WHITELIST" />
+    <uses-permission
+        android:name="android.permission.BROADCAST_OPTION_INTERACTIVE" />
+    <uses-permission
+        android:name="android.permission.TABLET_MODE" />
+    <permission
+        android:name="com.android.systemui.permission.SELF"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="com.android.systemui.permission.SELF" />
+    <permission
+        android:name="com.android.systemui.permission.PLUGIN"
+        android:protectionLevel="signature" />
+    <permission
+        android:name="com.android.systemui.permission.FLAGS"
+        android:protectionLevel="signature" />
+    <permission
+        android:name="android.permission.CUSTOMIZE_SYSTEM_UI"
+        android:protectionLevel="privileged|signature" />
+    <permission
+        android:name="com.motorola.permission.PAKS_BIND_PERMISSION"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="android.permission.BIND_QUICK_SETTINGS_TILE" />
+    <uses-permission
+        android:name="android.permission.BIND_QUICK_ACCESS_WALLET_SERVICE" />
+    <uses-permission
+        android:name="android.permission.BIND_CONTROLS" />
+    <uses-permission
+        android:name="android.permission.PACKAGE_USAGE_STATS" />
+    <uses-permission
+        android:name="android.permission.MODIFY_DAY_NIGHT_MODE" />
+    <uses-permission
+        android:name="android.permission.UPDATE_APP_OPS_STATS" />
+    <uses-permission
+        android:name="android.permission.BATTERY_STATS" />
+    <!-- Permitir que os apps definam os proprietários de perfis e de dispositivos. -->
+    <uses-permission
+        android:name="android.permission.MANAGE_PROFILE_AND_DEVICE_OWNERS" />
+    <uses-permission
+        android:name="android.permission.QUERY_ADMIN_POLICY" />
+    <permission
+        android:name="com.motorola.permission.SIM_PIN_UNLOCK"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="com.motorola.permission.SIM_PIN_UNLOCK" />
+    <uses-permission
+        android:name="android.permission.RECEIVE_EMERGENCY_BROADCAST" />
+    <permission
+        android:name="com.motorola.permission.CB_ENABLE"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="com.motorola.permission.CB_ENABLE" />
+    <protected-broadcast
+        android:name="com.android.cellbroadcastreceiver.CB_AREA_INFO_RECEIVED" />
+    <protected-broadcast
+        android:name="com.motorola.cellbroadcastreceiver.CB_INFO_ON_SYSTEMUI" />
+    <uses-permission
+        android:name="android.permission.RECEIVE_MEDIA_RESOURCE_USAGE" />
+    <uses-permission
+        android:name="android.permission.MANAGE_NOTIFICATIONS" />
+    <uses-permission
+        android:name="android.permission.GET_RUNTIME_PERMISSIONS" />
+    <!-- Permite que o app mostre notificações -->
+    <uses-permission
+        android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission
+        android:name="android.permission.RECEIVE_SENSITIVE_NOTIFICATIONS" />
+    <uses-permission
+        android:name="android.permission.MANAGE_ROLE_HOLDERS" />
+    <uses-permission
+        android:name="android.permission.OBSERVE_ROLE_HOLDERS" />
+    <uses-permission
+        android:name="android.permission.ACCESS_VR_MANAGER" />
+    <uses-permission
+        android:name="android.permission.SUBSTITUTE_NOTIFICATION_APP_NAME" />
+    <uses-permission
+        android:name="android.permission.RESET_SHORTCUT_MANAGER_THROTTLING" />
+    <uses-permission
+        android:name="android.permission.ACCESS_SHORTCUTS" />
+    <uses-permission
+        android:name="android.permission.START_WIDGET_PICKER_ACTIVITY" />
+    <uses-permission
+        android:name="android.permission.MODIFY_THEME_OVERLAY" />
+    <uses-permission
+        android:name="android.permission.SET_THEME_OVERLAY_CONTROLLER_READY" />
+    <uses-permission
+        android:name="android.permission.MODIFY_ACCESSIBILITY_DATA" />
+    <uses-permission
+        android:name="android.permission.MANAGE_ACCESSIBILITY" />
+    <uses-permission
+        android:name="android.permission.ACT_AS_PACKAGE_FOR_ACCESSIBILITY" />
+    <permission
+        android:name="com.android.systemui.permission.LAUNCH_ACCESSIBILITY_SHORTCUT_CHOOSER_DIALOG"
+        android:protectionLevel="privileged|signature" />
+    <uses-permission
+        android:name="com.android.systemui.permission.LAUNCH_ACCESSIBILITY_SHORTCUT_CHOOSER_DIALOG" />
+    <uses-permission
+        android:name="android.permission.CHANGE_ACCESSIBILITY_VOLUME" />
+    <uses-permission
+        android:name="android.permission.MODIFY_DEFAULT_AUDIO_EFFECTS" />
+    <!-- Permite que o app modifique configurações de áudio globais como volume e alto-falantes de saída. -->
+    <uses-permission
+        android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.MODIFY_AUDIO_SETTINGS_PRIVILEGED" />
+    <uses-permission
+        android:name="android.permission.BIND_RESOLVER_RANKER_SERVICE" />
+    <uses-permission
+        android:name="android.permission.ACCESS_INSTANT_APPS" />
+    <uses-permission
+        android:name="android.permission.CONTROL_REMOTE_APP_TRANSITION_ANIMATIONS" />
+    <uses-permission
+        android:name="android.permission.CHANGE_OVERLAY_PACKAGES" />
+    <uses-permission
+        android:name="android.permission.WATCH_APPOPS" />
+    <uses-permission
+        android:name="android.permission.OBSERVE_GRANT_REVOKE_PERMISSIONS" />
+    <uses-permission
+        android:name="android.permission.MODIFY_AUDIO_ROUTING" />
+    <uses-permission
+        android:name="android.permission.QUERY_AUDIO_STATE" />
+    <uses-permission
+        android:name="android.car.permission.CONTROL_CAR_CLIMATE" />
+    <uses-permission
+        android:name="android.car.permission.CAR_CONTROL_AUDIO_VOLUME" />
+    <uses-permission
+        android:name="android.permission.READ_PROJECTION_STATE" />
+    <uses-permission
+        android:name="android.permission.MANAGE_DEBUGGING" />
+    <uses-permission
+        android:name="android.permission.HIDE_NON_SYSTEM_OVERLAY_WINDOWS" />
+    <uses-permission
+        android:name="android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS" />
+    <!-- Permite que um app veja todos os pacotes instalados. -->
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES" />
+    <uses-permission
+        android:name="android.permission.QUERY_ADVANCED_PROTECTION_MODE" />
+    <queries>
+        <intent>
+            <action
+                android:name="android.intent.action.CREATE_NOTE" />
+        </intent>
+        <intent>
+            <action
+                android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+        <package
+            android:name="com.verizon.mips.services" />
+        <intent>
+            <action
+                android:name="com.motorola.plugin.action.PLUGIN_DISCOVERY" />
+        </intent>
+        <intent>
+            <action
+                android:name="com.android.setupwizard.action.PARTNER_CUSTOMIZATION" />
+        </intent>
+        <intent>
+            <action
+                android:name="com.google.android.setupcompat.restore.restoreprogress.RESTORE_PROGRESS_SERVICE_ACTION" />
+        </intent>
+        <package
+            android:name="com.glance.lockscreenM" />
+        <package
+            android:name="com.glance.lockscreenFc" />
+        <intent>
+            <action
+                android:name="com.motorola.intent.action.AppActionService" />
+        </intent>
+        <package
+            android:name="com.motorola.actioncore" />
+        <package
+            android:name="com.fcnt.actioncore" />
+    </queries>
+    <uses-permission
+        android:name="android.permission.SET_ACTIVITY_WATCHER" />
+    <!-- Permite que o aplicativo acesse o início da atividade. -->
+    <uses-permission
+        android:name="com.motorola.permission.SET_ACTIVITY_WATCHER" />
+    <uses-permission
+        android:name="android.permission.ACCESS_SURFACE_FLINGER" />
+    <uses-permission
+        android:name="android.permission.MODIFY_SETTINGS_OVERRIDEABLE_BY_RESTORE" />
+    <uses-permission
+        android:name="android.permission.ADD_TRUSTED_DISPLAY" />
+    <uses-permission
+        android:name="android.permission.MANAGE_SMARTSPACE" />
+    <uses-permission
+        android:name="android.permission.READ_PEOPLE_DATA" />
+    <uses-permission
+        android:name="android.permission.BIND_APPWIDGET" />
+    <uses-permission
+        android:name="android.permission.READ_CLIPBOARD_IN_BACKGROUND" />
+    <uses-permission
+        android:name="android.permission.SET_CLIP_SOURCE" />
+    <uses-permission
+        android:name="android.permission.CHANGE_CONFIGURATION" />
+    <uses-permission
+        android:name="android.permission.SUPPRESS_CLIPBOARD_ACCESS_NOTIFICATION" />
+    <uses-permission
+        android:name="android.permission.SET_SYSTEM_AUDIO_CAPTION" />
+    <uses-permission
+        android:name="android.permission.LOG_COMPAT_CHANGE" />
+    <uses-permission
+        android:name="android.permission.READ_COMPAT_CHANGE_CONFIG" />
+    <uses-permission
+        android:name="android.permission.READ_DEVICE_CONFIG" />
+    <uses-permission
+        android:name="android.permission.READ_SAFETY_CENTER_STATUS" />
+    <uses-permission
+        android:name="android.permission.SET_UNRESTRICTED_KEEP_CLEAR_AREAS" />
+    <uses-permission
+        android:name="android.permission.MONITOR_KEYBOARD_BACKLIGHT" />
+    <uses-permission
+        android:name="android.permission.MONITOR_STICKY_MODIFIER_STATE" />
+    <uses-permission
+        android:name="android.permission.MANAGE_KEY_GESTURES" />
+    <uses-permission
+        android:name="android.permission.READ_SYSTEM_GRAMMATICAL_GENDER" />
+    <uses-permission
+        android:name="android.permission.MANAGE_DISPLAYS" />
+    <uses-permission
+        android:name="android.permission.OVERRIDE_SYSTEM_KEY_BEHAVIOR_IN_FOCUSED_WINDOW" />
+    <uses-permission
+        android:name="android.permission.MANAGE_DEFAULT_APPLICATIONS" />
+    <uses-permission
+        android:name="android.permission.SET_UNRESTRICTED_GESTURE_EXCLUSION" />
+    <uses-permission
+        android:name="android.permission.BIND_MOTION_CUES_SERVICE" />
+    <uses-permission
+        android:name="android.permission.REQUEST_LOCATION_BUTTON_PERMISSIONS" />
+    <uses-permission
+        android:name="android.permission.EXECUTE_APP_FUNCTIONS_SYSTEM" />
+    <uses-permission
+        android:name="android.permission.PERSONAL_CONTEXT_RECEIVE_INSIGHTS" />
+    <protected-broadcast
+        android:name="com.android.settingslib.action.REGISTER_SLICE_RECEIVER" />
+    <protected-broadcast
+        android:name="com.android.settingslib.action.UNREGISTER_SLICE_RECEIVER" />
+    <protected-broadcast
+        android:name="com.android.settings.flashlight.action.FLASHLIGHT_CHANGED" />
+    <protected-broadcast
+        android:name="com.android.systemui.action.LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG" />
+    <protected-broadcast
+        android:name="com.android.systemui.STARTED" />
+    <permission
+        android:name="com.fcnt.mobile_phone.gatherevent.permission.GATHER_EVENT"
+        android:protectionLevel="preinstalled|privileged|signature" />
+    <protected-broadcast
+        android:name="com.fcnt.mobile_phone.intent.action.GATHER_EVENT" />
+    <uses-permission
+        android:name="com.motorola.desktop.permission.ACCESS_FOCUSED_WINDOW" />
+    <!-- Permite que o aplicativo seja vinculado ao serviço do Editor de captura de tela -->
+    <uses-permission
+        android:name="com.motorola.screenshoteditor.permission.BIND_SERVICE" />
+    <!-- Permite que o app acesse os arquivos de captura de tela -->
+    <uses-permission
+        android:name="com.motorola.permission.ACCESS_SCREENSHOT" />
+    <uses-permission
+        android:name="android.permission.REBOOT" />
+    <!-- Permite que o app acesse os arquivos do Moto Gamer -->
+    <uses-permission
+        android:name="com.motorola.gamemode.permission.LAUNCH_GAMEMODE" />
+    <uses-permission
+        android:name="com.motorola.commandcenter.permission.READ_DATA" />
+    <!-- Permite ao aplicativo modificar config. sistema Motorola -->
+    <uses-permission
+        android:name="com.motorola.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission
+        android:name="com.motorola.launcher3.permission.OVERVIEW_STATUS_CHANGE" />
+    <uses-permission
+        android:name="com.motorola.freeform.permission.CHECK_IN_REPORT" />
+    <!-- Permitir que um app controle o bloqueio de resposta ao toque. -->
+    <uses-permission
+        android:name="com.motorola.permission.MANAGE_GRIP_SUPPRESSION" />
+    <!-- Permite acesso de leitura ao provedor de conteúdo do app para Bordas interativas/Botão interativo -->
+    <uses-permission
+        android:name="com.motorola.edgeassistant.provider.permission.READ_MODE" />
+    <!-- Permite acesso de gravação ao provedor de conteúdo do app para Bordas interativas/Botão interativo -->
+    <uses-permission
+        android:name="com.motorola.edgeassistant.provider.permission.WRITE_MODE" />
+    <uses-permission
+        android:name="android.permission.SET_WALLPAPER_COMPONENT" />
+    <!-- Permite que os aplicativos do sistema acessem o provedor de check-in. -->
+    <uses-permission
+        android:name="com.motorola.permission.ACCESS_CHECKIN" />
+    <!-- Allows app to access the Motorola desktop service -->
+    <uses-permission
+        android:name="com.motorola.permission.ACCESS_DESKTOP" />
+    <permission
+        android:name="motorola.permission.MOTOROLA_COMPONENT_SAFE"
+        android:protectionLevel="privileged|signature" />
+    <uses-permission
+        android:name="motorola.permission.MOTOROLA_COMPONENT_SAFE" />
+    <!-- Acessar o serviço Moto Bateria -->
+    <uses-permission
+        android:name="com.motorola.permission.MOTO_BATTERY_CARE_PERMISSION" />
+    <!-- Permite que o app se vincule ao módulo de transmissão celular para encaminhar mensagens de transmissão celular assim que elas forem recebidas. Alertas de transmissão celular são recebidos em alguns locais para avisar sobre situações de emergência. Apps maliciosos podem interferir no desempenho ou funcionamento do dispositivo quando uma transmissão celular de emergência é recebida. -->
+    <uses-permission
+        android:name="android.permission.BIND_CELL_BROADCAST_SERVICE" />
+    <uses-permission
+        android:name="com.android.cellbroadcastservice.FULL_ACCESS_CELL_BROADCAST_HISTORY" />
+    <!-- Permite que o app mostre ou oculte o indicador de impressão digital -->
+    <uses-permission
+        android:name="com.motorola.permission.ACCESS_FOD" />
+    <!-- Permitir que os apps Moto usem a Active Stylus -->
+    <uses-permission
+        android:name="com.motorola.permission.USE_ACTIVE_STYLUS" />
+    <!-- Permite acesso ao hardware da stylus -->
+    <uses-permission
+        android:name="com.motorola.permission.ACCESS_STYLUS_HW" />
+    <uses-permission
+        android:name="android.permission.MANAGE_APP_PREDICTIONS" />
+    <uses-permission
+        android:name="com.motorola.mobiledesktop.MEDIA_OUTPUT_ROUTE_CONTROL" />
+    <!-- Ler os dados das configurações do Moto Spaces -->
+    <uses-permission
+        android:name="com.motorola.permission.READ_SPACES_PROVIDER" />
+    <!-- Ler os dados das configurações do Moto Om -->
+    <uses-permission
+        android:name="com.motorola.permission.READ_MOTO_OM_PROVIDER" />
+    <uses-permission
+        android:name="com.motorola.permission.READ_TENT_MODE_SETTINGS" />
+    <uses-permission
+        android:name="com.motorola.permission.READ_DESK_MODE_SETTINGS" />
+    <!-- Permite que o app acesse a tela externa -->
+    <uses-permission
+        android:name="com.motorola.hardware.ACCESS_CLI" />
+    <uses-permission
+        android:name="com.motorola.settings.tether.PERMISSION_CHECKBOX_DIALOG_PROVIDER" />
+    <uses-permission
+        android:name="com.motorola.permission.START_AUDIO_GROUNDING" />
+    <uses-permission
+        android:name="com.motorola.deviceguard.permission.ACCELERATE_BROADCAST" />
+    <!-- Allow apps to perform advanced customization of notifications. -->
+    <uses-permission
+        android:name="com.motorola.permission.NOTIFICATION_CUSTOMIZATION" />
+    <uses-permission
+        android:name="com.motorola.permission.LAPTOP_PANEL_BROADCAST" />
+    <uses-permission
+        android:name="com.android.permissioncontroller.permission.MANAGE_ROLES_FROM_CONTROLLER" />
+    <!-- Permite que o app acesse as configurações e os atalhos na tela inicial. -->
+    <uses-permission
+        android:name="com.motorola.launcher3.permission.ACCESS_LAUNCHER_DATA" />
+    <protected-broadcast
+        android:name="motorola.camera.intent.action.STILL_IMAGE_PREVIEW_SECURE" />
+    <protected-broadcast
+        android:name="com.motorola.internal.intent.action.SIM_LOCK_SKIPPED" />
+    <protected-broadcast
+        android:name="com.android.cellbroadcastreceiver.CB_AREA_INFO_RECEIVED" />
+    <protected-broadcast
+        android:name="com.motorola.cellbroadcastreceiver.CB_INFO_ON_SYSTEMUI" />
+    <protected-broadcast
+        android:name="com.android.settingslib.action.REGISTER_SLICE_RECEIVER" />
+    <protected-broadcast
+        android:name="com.android.settingslib.action.UNREGISTER_SLICE_RECEIVER" />
+    <protected-broadcast
+        android:name="com.android.settings.flashlight.action.FLASHLIGHT_CHANGED" />
+    <protected-broadcast
+        android:name="com.android.systemui.action.LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG" />
+    <protected-broadcast
+        android:name="com.android.systemui.STARTED" />
+    <protected-broadcast
+        android:name="com.fcnt.mobile_phone.intent.action.GATHER_EVENT" />
+    <protected-broadcast
+        android:name="motorola.camera.intent.action.STILL_IMAGE_PREVIEW_SECURE" />
+    <protected-broadcast
+        android:name="com.motorola.internal.intent.action.SIM_LOCK_SKIPPED" />
+    <protected-broadcast
+        android:name="com.android.cellbroadcastreceiver.CB_AREA_INFO_RECEIVED" />
+    <protected-broadcast
+        android:name="com.motorola.cellbroadcastreceiver.CB_INFO_ON_SYSTEMUI" />
+    <protected-broadcast
+        android:name="com.android.settingslib.action.REGISTER_SLICE_RECEIVER" />
+    <protected-broadcast
+        android:name="com.android.settingslib.action.UNREGISTER_SLICE_RECEIVER" />
+    <protected-broadcast
+        android:name="com.android.settings.flashlight.action.FLASHLIGHT_CHANGED" />
+    <protected-broadcast
+        android:name="com.android.systemui.action.LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG" />
+    <protected-broadcast
+        android:name="com.android.systemui.STARTED" />
+    <protected-broadcast
+        android:name="com.fcnt.mobile_phone.intent.action.GATHER_EVENT" />
+    <uses-permission
+        android:name="com.verizon.mips.services.COMPONENT_STATUS" />
+    <uses-permission
+        android:name="android.permission.MANAGE_SERIAL_PORTS" />
+    <!-- Allows application ready for insert content into MyScreen -->
+    <uses-permission
+        android:name="com.motorola.myscreen.permission.ACCESS_MYSCREEN" />
+    <uses-permission
+        android:name="com.motorola.launcher3.permission.DYNAMIC_ICON" />
+    <uses-permission
+        android:name="android.permission.CAPTURE_BLACKOUT_CONTENT" />
+    <uses-permission
+        android:name="android.permission.ROTATE_SURFACE_FLINGER" />
+    <uses-permission
+        android:name="android.permission.WAKEUP_SURFACE_FLINGER" />
+    <uses-permission
+        android:name="android.permission.SUBSCRIBE_TO_KEYGUARD_LOCKED_STATE" />
+    <uses-permission
+        android:name="android.permission.UPDATE_DOMAIN_VERIFICATION_USER_SELECTION" />
+    <uses-permission
+        android:name="android.permission.START_FOREGROUND_SERVICES_FROM_BACKGROUND" />
+    <uses-permission
+        android:name="android.permission.CONTROL_UI_TRACING" />
+    <uses-permission
+        android:name="com.glance.READ" />
+    <uses-permission
+        android:name="com.glance.spaceapp.lockscreen.spaceprovider.READ" />
+    <uses-permission
+        android:name="com.glance.WRITE" />
+    <uses-permission
+        android:name="com.glance.spaceapp.lockscreen.spaceprovider.WRITE" />
+    <permission
+        android:name="com.glancebridgesdk.provider.READ_PERMISSION"
+        android:protectionLevel="privileged|signature" />
+    <permission
+        android:name="com.glancebridgesdk.provider.WRITE_PERMISSION"
+        android:protectionLevel="privileged|signature" />
+    <permission
+        android:name="com.space.glancebridgesdk.provider.READ_PERMISSION_SPACES"
+        android:protectionLevel="privileged|signature" />
+    <permission
+        android:name="com.space.glancebridgesdk.provider.WRITE_PERMISSION_SPACES"
+        android:protectionLevel="privileged|signature" />
+    <permission
+        android:name="com.android.systemui.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="com.android.systemui.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+    <uses-permission
+        android:name="QUERY_ALL_PACKAGES" />
+    <application
+        android:theme="@style/Theme.SystemUI"
+        android:label="@string/app_label"
+        android:icon="@drawable/android17_patch_adaptive"
+        android:name="com.android.systemui.application.impl.SystemUIApplicationImpl"
+        android:allowClearUserData="false"
+        android:persistent="true"
+        android:process="com.android.systemui"
+        android:backupAgent="com.android.systemui.backup.BackupHelper"
+        android:killAfterRestore="false"
+        android:hardwareAccelerated="true"
+        android:supportsRtl="true"
+        android:extractNativeLibs="true"
+        android:defaultToDeviceProtectedStorage="true"
+        android:directBootAware="true"
+        android:appComponentFactory=".PhoneSystemUIAppComponentFactory"
+        android:usesNonSdkApi="true"
+        android:enableOnBackInvokedCallback="true">
+        <meta-data
+            android:name="com.google.android.backup.api_key"
+            android:value="AEdPqrEAAAAIWTZsUG100coeb3xbEoTWKd3ZL3R79JshRDZfYQ" />
+        <uses-library
+            android:name="moto-settings"
+            android:required="true" />
+        <uses-library
+            android:name="moto-telephony" />
+        <uses-library
+            android:name="moto-core_services"
+            android:required="true" />
+        <uses-library
+            android:name="moto-checkin"
+            android:required="true" />
+        <uses-library
+            android:name="moto-active-stylus" />
+        <service
+            android:name="com.android.systemui.SystemUIService"
+            android:exported="true" />
+        <service
+            android:name="com.android.systemui.wallet.controller.WalletContextualLocationsService"
+            android:exported="true" />
+        <service
+            android:name="com.android.systemui.dump.SystemUIAuxiliaryDumpService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false" />
+        <service
+            android:name="com.android.systemui.SystemUISecondaryUserService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false" />
+        <service
+            android:name="com.android.systemui.screenshot.ScreenshotInputService"
+            android:permission="com.motorola.permission.TAKE_SCREENSHOT"
+            android:exported="true"
+            android:process=":screenshot" />
+        <service
+            android:name="com.android.systemui.screenshot.TakeScreenshotService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"
+            android:process=":screenshot"
+            android:foregroundServiceType="specialUse">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="screenshot" />
+        </service>
+        <receiver
+            android:name="com.android.systemui.screenshot.ScreenshotServiceErrorReceiver"
+            android:exported="false"
+            android:process=":screenshot">
+            <intent-filter>
+                <action
+                    android:name="com.android.systemui.screenshot.SHOW_ERROR" />
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="com.motorola.freeform.OverviewStateReceiver"
+            android:permission="com.motorola.launcher3.permission.OVERVIEW_STATUS_CHANGE"
+            android:exported="true"
+            android:authorities="com.motorola.freeform.OverviewStateReceiver"
+            android:singleUser="true">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.launcher3.notify.OVERVIEW_STATUS_CHANGE" />
+            </intent-filter>
+        </provider>
+        <activity
+            android:theme="@style/LongScreenshotActivity"
+            android:label="@string/screenshot_scroll_label"
+            android:name="com.android.systemui.screenshot.scroll.LongScreenshotActivity"
+            android:exported="false"
+            android:process=":screenshot"
+            android:finishOnTaskLaunch="true" />
+        <service
+            android:name="com.android.systemui.screenshot.proxy.ScreenshotProxyService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false" />
+        <service
+            android:name="com.android.systemui.screenshot.ScreenshotCrossProfileService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false" />
+        <activity
+            android:theme="@style/AppClipsTrampolineActivity"
+            android:label="@string/screenshot_preview_description"
+            android:name="com.android.systemui.screenshot.appclips.AppClipsTrampolineActivity"
+            android:permission="android.permission.LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE"
+            android:exported="true">
+            <intent-filter
+                android:priority="1">
+                <action
+                    android:name="android.intent.action.LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/AppClipsActivity"
+            android:label="@string/screenshot_preview_description"
+            android:name="com.android.systemui.screenshot.appclips.AppClipsActivity"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"
+            android:process=":appclips.screenshot"
+            android:excludeFromRecents="true"
+            android:noHistory="true" />
+        <activity
+            android:theme="@style/Theme.AppCompat.NoActionBar"
+            android:name="com.android.systemui.touchpad.tutorial.ui.view.TouchpadTutorialActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:showForAllUsers="true">
+            <intent-filter>
+                <action
+                    android:name="com.android.systemui.action.TOUCHPAD_TUTORIAL" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.AppCompat.NoActionBar"
+            android:name="com.android.systemui.inputdevice.tutorial.ui.view.KeyboardTouchpadTutorialActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:showForAllUsers="true">
+            <intent-filter>
+                <action
+                    android:name="com.android.systemui.action.TOUCHPAD_KEYBOARD_TUTORIAL" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <service
+            android:name="com.android.systemui.screenshot.appclips.AppClipsScreenshotHelperService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"
+            android:singleUser="true" />
+        <service
+            android:name="com.android.systemui.screenshot.appclips.AppClipsService"
+            android:permission="android.permission.LAUNCH_CAPTURE_CONTENT_ACTIVITY_FOR_NOTE"
+            android:exported="true"
+            android:singleUser="true" />
+        <activity
+            android:theme="@style/ScreenCapture.PostRecord"
+            android:name="com.android.systemui.screencapture.record.smallscreen.ui.SmallScreenPostRecordingActivity"
+            android:exported="false"
+            android:taskAffinity="com.android.systemui.screencapture"
+            android:windowSoftInputMode="adjustResize"
+            android:showForAllUsers="true" />
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:name="com.android.systemui.screencapture.record.largescreen.ui.DirectoryPickerActivity"
+            android:exported="false"
+            android:showForAllUsers="true" />
+        <receiver
+            android:name="com.android.systemui.screenrecord.service.ActivityStartingReceiver"
+            android:exported="false" />
+        <service
+            android:name="com.android.systemui.screenrecord.service.ScreenRecordingService"
+            android:exported="false"
+            android:foregroundServiceType="microphone|systemExempted" />
+        <service
+            android:name="com.android.systemui.screenrecord.RecordingService"
+            android:permission="com.motorola.permission.TAKE_SCREENSHOT"
+            android:enabled="@android:bool/config_volume_down_to_enter_silent"
+            android:exported="true"
+            android:foregroundServiceType="systemExempted" />
+        <service
+            android:name="com.android.systemui.recordissue.IssueRecordingService"
+            android:foregroundServiceType="systemExempted" />
+        <service
+            android:name="com.android.systemui.recordissue.IssueRecordingServiceLegacy"
+            android:foregroundServiceType="systemExempted" />
+        <activity
+            android:theme="@style/ScreenRecord"
+            android:name="com.motorola.screenshot.gifmaker.GifMakerPrivacyDialog"
+            android:taskAffinity="systemui.gifmaker"
+            android:excludeFromRecents="true"
+            android:noHistory="true" />
+        <receiver
+            android:name="com.android.systemui.SysuiRestartReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action
+                    android:name="com.android.systemui.action.RESTART" />
+                <data
+                    android:scheme="package" />
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.android.systemui.wallpapers.ImageWallpaper"
+            android:permission="android.permission.BIND_WALLPAPER"
+            android:exported="true"
+            android:singleUser="true" />
+        <activity
+            android:theme="@style/StatusBarSettings"
+            android:label="@string/panel_view_setting_title"
+            android:name="com.motorola.systemui.prc.settings.PanelViewSettingActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:process=":quicksettingsstyle">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.MAIN" />
+                <action
+                    android:name="com.android.settings.action.EXTRA_SETTINGS" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.motorola.settings.category.launcher_and_keyguard" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/panel_view_setting_summary" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="-2" />
+        </activity>
+        <activity
+            android:theme="@style/StatusBarSettings"
+            android:label="@string/modern_setting_title"
+            android:name="com.motorola.systemui.prc.settings.ModernSettingActivity"
+            android:enabled="true"
+            android:exported="false"
+            android:process=":quicksettingsstyle" />
+        <provider
+            android:name="com.motorola.systemui.prc.settings.PanelViewSettingsSearchProvider"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES"
+            android:enabled="false"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities="com.motorola.systemui.prc.settings"
+            android:grantUriPermissions="true">
+            <intent-filter>
+                <action
+                    android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
+            </intent-filter>
+        </provider>
+        <service
+            android:name="com.android.systemui.wallpapers.GradientColorWallpaper"
+            android:permission="android.permission.BIND_WALLPAPER"
+            android:exported="true"
+            android:singleUser="true">
+            <meta-data
+                android:name="android.service.wallpaper"
+                android:resource="@xml/gradient_color_wallpaper" />
+        </service>
+        <activity
+            android:theme="@style/StatusBarSettings"
+            android:label="@string/status_bar_setting_title"
+            android:icon="@drawable/tuner"
+            android:name="com.motorola.systemui.statusbar.settings.StatusbarSettingActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:process=":tuner">
+            <intent-filter>
+                <action
+                    android:name="com.android.settings.action.EXTRA_SETTINGS" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.motorola.settings.category.launcher_and_keyguard" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/status_bar_setting_summary" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="-3" />
+        </activity>
+        <provider
+            android:name="com.motorola.systemui.statusbar.settings.StatusbarSettingSearchProvider"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES"
+            android:enabled="false"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities="com.motorola.systemui.statusbar.settings"
+            android:grantUriPermissions="true">
+            <intent-filter>
+                <action
+                    android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
+            </intent-filter>
+        </provider>
+        <activity
+            android:theme="@style/TunerSettings"
+            android:label="@string/system_ui_tuner"
+            android:icon="@drawable/tuner"
+            android:name="com.android.systemui.tuner.TunerActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:process=":tuner">
+            <intent-filter>
+                <action
+                    android:name="com.android.settings.action.EXTRA_SETTINGS" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.system" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/summary_empty" />
+        </activity>
+        <activity-alias
+            android:theme="@style/TunerSettings"
+            android:label="@string/demo_mode"
+            android:icon="@drawable/tuner"
+            android:name="com.android.systemui.DemoMode"
+            android:exported="true"
+            android:process=":tuner"
+            android:targetActivity="com.android.systemui.tuner.TunerActivity">
+            <intent-filter>
+                <action
+                    android:name="com.android.settings.action.DEMO_MODE" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity-alias>
+        <receiver
+            android:name="com.android.systemui.screenshot.DeleteScreenshotReceiver"
+            android:exported="false" />
+        <receiver
+            android:name="com.android.systemui.screenshot.SmartActionsReceiver"
+            android:exported="false" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbConfirmActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbPermissionActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbResolverActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbAuthorizationActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert.SensorPrivacy"
+            android:name="com.android.systemui.sensorprivacy.SensorUseStartedActivity"
+            android:permission="android.permission.MANAGE_SENSOR_PRIVACY"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:finishOnCloseSystemDialogs="true"
+            android:showForAllUsers="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbAccessoryUriActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbContaminantActivity"
+            android:permission="android.permission.MANAGE_USB"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbDebuggingActivity"
+            android:permission="android.permission.MANAGE_DEBUGGING"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.usb.UsbDebuggingSecondaryUserActivity"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.wifi.WifiDebuggingActivity"
+            android:permission="android.permission.MANAGE_DEBUGGING"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity-alias
+            android:name="com.android.systemui.WifiDebuggingActivityAlias"
+            android:permission="android.permission.DUMP"
+            android:exported="true"
+            android:targetActivity="com.android.systemui.wifi.WifiDebuggingActivity" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.wifi.WifiDebuggingSecondaryUserActivity"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.net.NetworkOverLimitActivity"
+            android:permission="android.permission.MANAGE_NETWORK_POLICY"
+            android:exported="true"
+            android:taskAffinity="com.android.systemui.net"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.MediaProjectionAlertDialog"
+            android:name="com.android.systemui.mediaprojection.permission.MediaProjectionPermissionActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:finishOnCloseSystemDialogs="true"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.MediaProjectionAlertDialog"
+            android:label="@string/screen_share_a11y_announcement"
+            android:name="com.android.systemui.screencapture.ui.ShareScreenActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+            android:finishOnCloseSystemDialogs="true"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.MediaProjectionAppSelector"
+            android:name="com.android.systemui.mediaprojection.appselector.MediaProjectionAppSelectorActivity"
+            android:permission="android.permission.MANAGE_MEDIA_PROJECTION"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+            android:finishOnCloseSystemDialogs="true"
+            android:documentLaunchMode="never"
+            android:relinquishTaskIdentity="true"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.SlicePermissionActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:label=" "
+            android:name="com.android.systemui.telephony.ui.activity.SwitchToManagedProfileForCallActivity"
+            android:permission="android.permission.MODIFY_PHONE_STATE"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true">
+            <intent-filter>
+                <action
+                    android:name="android.telecom.action.SHOW_SWITCH_TO_WORK_PROFILE_FOR_CALL_DIALOG" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+                <data
+                    android:scheme="tel" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.motorola.systemui.keyguard.TaboolaDialogActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <receiver
+            android:name="com.motorola.systemui.keyguard.glance.metrics.GlanceExpressionsReceiver"
+            android:permission="com.motorola.myscreen.permission.ACCESS_MYSCREEN"
+            android:exported="true">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.systemui.action.EXPRESSIONS_ANALYTICS" />
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"
+            android:label="@string/dessert_case"
+            android:name="com.android.systemui.DessertCase"
+            android:exported="true"
+            android:process=":sweetsweetdesserts"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:screenOrientation="locked">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.MAIN" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.PeopleTileConfigActivity"
+            android:label="@string/people_tile_title"
+            android:name="com.android.systemui.people.PeopleSpaceActivity"
+            android:enabled="true"
+            android:exported="true"
+            android:windowDisablePreview="true">
+            <intent-filter>
+                <action
+                    android:name="android.appwidget.action.APPWIDGET_CONFIGURE" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+            android:name="com.android.systemui.people.widget.LaunchConversationActivity"
+            android:windowDisablePreview="true" />
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.android.systemui.appfunctions.trampoline.AppFunctionExecutorProxy"
+            android:permission="android.permission.EXECUTE_APP_FUNCTIONS_SYSTEM"
+            android:exported="true"
+            android:excludeFromRecents="true" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.systemui.personalcontext.attribution.AttributionActivity"
+            android:exported="true"
+            android:excludeFromRecents="true" />
+        <receiver
+            android:label="@string/people_tile_title"
+            android:name="com.android.systemui.people.widget.PeopleSpaceWidgetProvider"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action
+                    android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/people_space_widget_info" />
+        </receiver>
+        <receiver
+            android:name="com.android.systemui.people.widget.PeopleSpaceWidgetPinnedReceiver"
+            android:enabled="true" />
+        <provider
+            android:name="com.android.systemui.people.PeopleProvider"
+            android:permission="android.permission.GET_PEOPLE_TILE_PREVIEW"
+            android:exported="true"
+            android:authorities="com.android.systemui.people.PeopleProvider" />
+        <service
+            android:name="com.android.systemui.people.PeopleBackupFollowUpJob"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <service
+            android:label="@string/dessert_case"
+            android:name="com.android.systemui.DessertCaseDream"
+            android:permission="android.permission.BIND_DREAM_SERVICE"
+            android:enabled="false"
+            android:exported="true"
+            android:process=":sweetsweetdesserts">
+            <intent-filter>
+                <action
+                    android:name="android.service.dreams.DreamService" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.android.systemui.keyguard.KeyguardService"
+            android:permission="android.permission.CONTROL_KEYGUARD"
+            android:exported="true" />
+        <service
+            android:name="com.android.systemui.dreams.DreamOverlayService"
+            android:enabled="false"
+            android:exported="true"
+            android:singleUser="true" />
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"
+            android:label="@string/accessibility_desc_work_lock"
+            android:name="com.android.systemui.keyguard.WorkLockActivity"
+            android:permission="android.permission.MANAGE_USERS"
+            android:exported="false"
+            android:stateNotNeeded="true"
+            android:excludeFromRecents="true"
+            android:resumeWhilePausing="true">
+            <intent-filter>
+                <action
+                    android:name="android.app.action.CONFIRM_DEVICE_CREDENTIAL_WITH_USER" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.CreateUser"
+            android:name="com.android.systemui.user.CreateUserActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="orientation|screenSize"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@android:style/Theme.Wallpaper.NoTitleBar"
+            android:label="@string/start_dreams"
+            android:icon="@mipmap/ic_launcher_dreams"
+            android:name="com.android.systemui.Somnambulator"
+            android:exported="true"
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.MAIN" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+                <category
+                    android:name="android.intent.category.DESK_DOCK" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/BrightnessDialog"
+            android:label="@string/quick_settings_brightness_dialog_title"
+            android:name="com.android.systemui.settings.brightness.BrightnessDialog"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:finishOnCloseSystemDialogs="true"
+            android:showForAllUsers="true">
+            <intent-filter>
+                <action
+                    android:name="com.android.intent.action.SHOW_BRIGHTNESS_DIALOG" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.DeviceDefault.Settings.Dialog.Presentation"
+            android:name="com.android.systemui.ForegroundServicesDialog"
+            android:exported="true"
+            android:process=":fgservices"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop">
+            <intent-filter
+                android:priority="1">
+                <action
+                    android:name="android.settings.FOREGROUND_SERVICES_SETTINGS" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/EditTextActivity"
+            android:label="@string/clipboard_editor"
+            android:name="com.android.systemui.clipboardoverlay.EditTextActivity"
+            android:exported="false"
+            android:excludeFromRecents="true" />
+        <activity
+            android:theme="@style/Theme.ControlsManagement"
+            android:label="@string/controls_providers_title"
+            android:name="com.android.systemui.controls.management.ControlsProviderSelectorActivity"
+            android:exported="true"
+            android:finishOnTaskLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true" />
+        <activity
+            android:theme="@style/Theme.ControlsManagement"
+            android:label="@string/controls_menu_edit"
+            android:name="com.android.systemui.controls.management.ControlsEditingActivity"
+            android:finishOnTaskLaunch="true"
+            android:excludeFromRecents="true"
+            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|smallestScreenSize"
+            android:noHistory="true"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true" />
+        <activity
+            android:theme="@style/Theme.ControlsManagement"
+            android:label="@string/controls_favorite_default_title"
+            android:name="com.android.systemui.controls.management.ControlsFavoritingActivity"
+            android:finishOnTaskLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|smallestScreenSize"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true" />
+        <activity
+            android:theme="@style/Theme.ControlsActivity"
+            android:label="@string/quick_controls_title"
+            android:name="com.android.systemui.controls.ui.ControlsActivity"
+            android:finishOnTaskLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"
+            android:showWhenLocked="true" />
+        <activity
+            android:theme="@style/Wallet.Theme"
+            android:label="@string/wallet_title"
+            android:name="com.android.systemui.wallet.ui.WalletActivity"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true"
+            android:showWhenLocked="true" />
+        <receiver
+            android:name="com.android.systemui.controls.management.ControlsRequestReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action
+                    android:name="android.service.controls.action.ADD_CONTROL" />
+            </intent-filter>
+        </receiver>
+        <service
+            android:name="com.android.systemui.controls.controller.AuxiliaryPersistenceWrapper$DeletionJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:label="@string/note_task_button_label"
+            android:icon="@drawable/ic_note_task_shortcut_widget"
+            android:name="com.android.systemui.notetask.shortcut.CreateNoteTaskShortcutActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:resizeableActivity="false">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.CREATE_SHORTCUT" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <service
+            android:name="com.android.systemui.notetask.NoteTaskControllerUpdateService" />
+        <service
+            android:name="com.android.systemui.notetask.NoteTaskBubblesController$NoteTaskBubblesService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"
+            android:singleUser="true" />
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.android.systemui.notetask.shortcut.LaunchNoteTaskActivity"
+            android:exported="true"
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action
+                    android:name="com.android.systemui.action.LAUNCH_NOTE_TASK" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.android.systemui.notetask.LaunchNotesRoleSettingsTrampolineActivity"
+            android:exported="true"
+            android:excludeFromRecents="true">
+            <intent-filter>
+                <action
+                    android:name="com.android.systemui.action.MANAGE_NOTES_ROLE_FROM_QUICK_AFFORDANCE" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/Theme.ControlsRequestDialog"
+            android:name="com.android.systemui.controls.management.ControlsRequestDialog"
+            android:clearTaskOnLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize"
+            android:finishOnCloseSystemDialogs="true"
+            android:showForAllUsers="true"
+            android:visibleToInstantApps="true" />
+        <activity
+            android:theme="@style/Theme.EditWidgetsActivity"
+            android:name="com.android.systemui.communal.widgets.EditWidgetsActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:autoRemoveFromRecents="true"
+            android:showForAllUsers="true"
+            android:turnScreenOn="true" />
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:label=""
+            android:name="com.android.systemui.dreams.ui.activity.DreamSetupActivity"
+            android:exported="false"
+            android:finishOnTaskLaunch="true"
+            android:excludeFromRecents="true"
+            android:showForAllUsers="true"
+            android:showWhenLocked="true" />
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:label="@string/notification_rules_activity_title"
+            android:name="com.android.systemui.notifications.intelligence.rules.ui.composable.NotificationRulesActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:showForAllUsers="true"
+            android:showWhenLocked="false" />
+        <service
+            android:name="com.android.systemui.communal.widgets.GlanceableHubWidgetManagerService"
+            android:exported="false" />
+        <service
+            android:name="com.android.systemui.doze.DozeService"
+            android:permission="android.permission.BIND_DREAM_SERVICE"
+            android:exported="true"
+            android:singleUser="true" />
+        <receiver
+            android:name="com.android.systemui.tuner.TunerService$ClearReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action
+                    android:name="com.android.systemui.action.CLEAR_TUNER" />
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:exported="false"
+            android:authorities="com.android.systemui.fileprovider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/fileprovider" />
+        </provider>
+        <provider
+            android:name="com.android.systemui.keyguard.KeyguardSliceProvider"
+            android:exported="false"
+            android:authorities="com.android.systemui.keyguard"
+            android:grantUriPermissions="true"
+            android:singleUser="true" />
+        <receiver
+            android:name="com.android.systemui.media.dialog.MediaOutputDialogReceiver"
+            android:exported="true">
+            <intent-filter
+                android:priority="1">
+                <action
+                    android:name="com.android.systemui.action.LAUNCH_MEDIA_OUTPUT_DIALOG" />
+                <action
+                    android:name="com.android.systemui.action.LAUNCH_SYSTEM_MEDIA_OUTPUT_DIALOG" />
+                <action
+                    android:name="com.android.systemui.action.DISMISS_MEDIA_OUTPUT_DIALOG" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.systemui.volume.VolumePanelDialogReceiver"
+            android:exported="true">
+            <intent-filter>
+                <action
+                    android:name="android.settings.panel.action.VOLUME" />
+                <action
+                    android:name="com.android.systemui.action.LAUNCH_VOLUME_PANEL_DIALOG" />
+                <action
+                    android:name="com.android.systemui.action.DISMISS_VOLUME_PANEL_DIALOG" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.systemui.user.UserDialogReceiver"
+            android:permission="android.permission.CREATE_USERS"
+            android:exported="true">
+            <intent-filter>
+                <action
+                    android:name="com.android.systemui.action.LAUNCH_USER_SWITCHER_DIALOG" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.systemui.accessibility.hearingaid.HearingDevicesDialogReceiver"
+            android:exported="false">
+            <intent-filter
+                android:priority="1">
+                <action
+                    android:name="com.android.systemui.action.LAUNCH_HEARING_DEVICES_DIALOG" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name="com.android.systemui.accessibility.extradim.ExtraDimDialogReceiver"
+            android:exported="false"
+            android:singleUser="true">
+            <intent-filter
+                android:priority="1">
+                <action
+                    android:name="com.android.systemui.action.LAUNCH_REMOVE_EXTRA_DIM_DIALOG" />
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.android.systemui.logcat.LogAccessDialogActivity"
+            android:exported="false"
+            android:excludeFromRecents="true" />
+        <provider
+            android:name="com.android.systemui.keyguard.CustomizationProvider"
+            android:permission="android.permission.CUSTOMIZE_SYSTEM_UI"
+            android:exported="true"
+            android:authorities="com.android.systemui.customization" />
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.android.systemui.androidx-startup">
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup" />
+        </provider>
+        <receiver
+            android:name="com.motorola.android.systemui.safemode.SafeModeRebootReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action
+                    android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@android:style/Theme.Holo.Dialog.NoActionBar.FixedSize"
+            android:name="com.motorola.android.systemui.safemode.SafeModeRebootActivity"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <property
+            android:name="android.net.PROPERTY_SELF_CERTIFIED_CAPABILITIES"
+            android:value="@xml/self_certified_network_capabilities_both" />
+        <service
+            android:name="com.android.systemui.dragdrop.MotoDragDropService"
+            android:permission="android.permission.MANAGE_USERS"
+            android:enabled="true"
+            android:exported="true"
+            android:process="com.moto.dragdrop" />
+        <service
+            android:name="com.android.systemui.dragdrop.MotoReadyForDropService"
+            android:permission="com.motorola.permission.ACCESS_DESKTOP"
+            android:enabled="true"
+            android:exported="true"
+            android:process="com.moto.dragdrop" />
+        <service
+            android:name="com.android.systemui.dragdrop.MotoExtendDragService"
+            android:permission="com.motorola.permission.SMART_ACTIONS_SIGNATURE"
+            android:enabled="true"
+            android:exported="true"
+            android:process="com.moto.dragdrop">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.dragdrop.start_extend_drag" />
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.android.systemui.dragdrop.accessibility.DragAccessibilityService"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:enabled="true"
+            android:exported="true"
+            android:process="com.moto.dragdrop">
+            <intent-filter>
+                <action
+                    android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/drag_accessibility_service_config" />
+        </service>
+        <service
+            android:name="com.android.systemui.screenhelperlite.ScreenHelperLiteService"
+            android:permission="com.motorola.permission.SET_ACTIVITY_WATCHER"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":screenhelper">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.screen_helper_lite.SERVICE" />
+            </intent-filter>
+        </service>
+        <service
+            android:label="@string/home_controls_dream_label"
+            android:icon="@drawable/controls_icon"
+            android:name="com.android.systemui.dreams.homecontrols.HomeControlsDreamService"
+            android:permission="android.permission.BIND_DREAM_SERVICE"
+            android:enabled="false"
+            android:exported="false"
+            android:description="@string/home_controls_dream_description">
+            <intent-filter>
+                <action
+                    android:name="android.service.dreams.DreamService" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.dream"
+                android:resource="@xml/home_controls_dream_metadata" />
+        </service>
+        <service
+            android:name="com.android.systemui.dreams.homecontrols.system.HomeControlsRemoteService"
+            android:exported="false"
+            android:singleUser="true" />
+        <service
+            android:name="com.android.systemui.lowlightclock.LowLightClockDreamService"
+            android:permission="android.permission.BIND_DREAM_SERVICE"
+            android:enabled="false"
+            android:exported="false"
+            android:directBootAware="true">
+            <intent-filter>
+                <action
+                    android:name="android.service.dreams.DreamService" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.dream"
+                android:resource="@xml/low_light_clock_dream_metadata" />
+        </service>
+        <service
+            android:name="com.android.systemui.selectiontoolbar.app.service.SysUiSelectionToolbarRenderService"
+            android:permission="android.permission.BIND_SELECTION_TOOLBAR_RENDER_SERVICE"
+            android:exported="true" />
+        <service
+            android:name="com.android.systemui.personalcontext.SysuiVisualizerService"
+            android:permission="android.permission.BIND_INSIGHT_SURFACE_VISUALIZER_SERVICE"
+            android:enabled="false"
+            android:exported="true"
+            android:singleUser="true">
+            <intent-filter>
+                <action
+                    android:name="android.service.personalcontext.embedded.InsightSurfaceVisualizerService" />
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.android.systemui.personalcontext.AutofillRendererService"
+            android:permission="android.permission.BIND_CONTEXT_COMPONENT_SERVICE"
+            android:exported="true"
+            android:singleUser="true">
+            <intent-filter>
+                <action
+                    android:name="android.service.personalcontext.renderer.InsightRendererService" />
+            </intent-filter>
+        </service>
+        <service
+            android:name="com.android.systemui.locationbutton.LocationButtonRenderService"
+            android:permission="android.permission.USE_LOCATION_BUTTON"
+            android:exported="true"
+            android:singleUser="true" />
+        <activity
+            android:theme="@android:style/Theme.Translucent.NoTitleBar"
+            android:name="com.motorola.systemui.screenshot.LensRouterActivity"
+            android:exported="false"
+            android:excludeFromRecents="true" />
+        <provider
+            android:name="com.motorola.screenshot.edit.ScreenShotEditFileProvider"
+            android:permission="com.motorola.permission.ACCESS_SCREENSHOT"
+            android:exported="true"
+            android:authorities="com.motorola.systemui.ScreenShotEditFileProvider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/screenshot_fileprovider" />
+        </provider>
+        <service
+            android:name="com.motorola.systemui.cli.recents.CliRecentsUserService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.ACTION_CLI_RECENTS" />
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@android:style/Theme.Material"
+            android:label="@string/zz_moto_systemui_developer"
+            android:name="com.motorola.developer.DeveloperMainActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:configChanges="colorMode|keyboard|navigation|orientation|screenLayout|screenSize|smallestScreenSize|uiMode">
+            <intent-filter>
+                <action
+                    android:name="com.android.settings.action.IA_SETTINGS" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.development" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="701" />
+            <meta-data
+                android:name="com.android.settings.profile"
+                android:value="primary_profile_only" />
+        </activity>
+        <provider
+            android:name="com.android.systemui.screenshot.provider.ShareShortcutProvider"
+            android:readPermission="android.permission.MANAGE_APP_PREDICTIONS"
+            android:writePermission="android.permission.MANAGE_APP_PREDICTIONS"
+            android:exported="true"
+            android:process=":screenshot"
+            android:authorities="com.android.systemui.screenshot.provider.ShareShortcutProvider"
+            android:grantUriPermissions="true" />
+        <service
+            android:name="com.motorola.keyguard.paks.PAKSLockService"
+            android:permission="com.motorola.permission.PAKS_BIND_PERMISSION"
+            android:exported="true" />
+        <service
+            android:name="com.motorola.screenshot.gifmaker.GifMakerService"
+            android:permission="com.motorola.screenshoteditor.permission.BIND_SERVICE"
+            android:exported="true" />
+        <service
+            android:name="com.motorola.systemui.keyguard.data.repository.taboola.TaboolaReminderService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:exported="false" />
+        <provider
+            android:name="com.motorola.screenshot.quicklaunch.LaunchWithScreenshotFileProvider"
+            android:permission="com.motorola.permission.TAKE_SCREENSHOT"
+            android:exported="true"
+            android:authorities="com.motorola.screenshot.quicklaunch.LaunchWithScreenshotFileProvider"
+            android:grantUriPermissions="true"
+            android:singleUser="true" />
+        <activity
+            android:theme="@android:style/Theme.NoDisplay"
+            android:name="com.motorola.systemui.cli.recents.view.CliKeyguardRecentsActivity"
+            android:exported="false"
+            android:taskAffinity="systemui.keyguard.recents"
+            android:noHistory="true"
+            android:showOnLockScreen="true"
+            android:directBootAware="true" />
+        <activity
+            android:theme="@style/CliRecentsTheme"
+            android:name="com.motorola.systemui.cli.recents.view.CliRecentsActivity"
+            android:exported="false"
+            android:taskAffinity="systemui.recents"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="locked"
+            android:configChanges="colorMode|density|fontScale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode">
+            <meta-data
+                android:name="moto_cli_fullscreen_mode"
+                android:value="true" />
+        </activity>
+        <activity-alias
+            android:theme="@style/CliRecentsTheme"
+            android:name="com.motorola.systemui.cli.navgesture.CliRecentsActivity"
+            android:exported="false"
+            android:taskAffinity="systemui.recents"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="locked"
+            android:configChanges="colorMode|density|fontScale|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+            android:targetActivity="com.motorola.systemui.cli.recents.view.CliRecentsActivity">
+            <meta-data
+                android:name="moto_cli_fullscreen_mode"
+                android:value="true" />
+        </activity-alias>
+        <service
+            android:name="com.motorola.systemui.cli.recents.CliRecentsService"
+            android:permission="com.android.systemui.permission.SELF"
+            android:exported="false"
+            android:singleUser="true" />
+        <service
+            android:name="com.motorola.systemui.ai.PreferenceService"
+            android:permission="android.permission.READ_SYSTEM_PREFERENCES"
+            android:exported="true"
+            android:singleUser="true">
+            <intent-filter>
+                <action
+                    android:name="android.service.settings.preferences.action.PREFERENCE_SERVICE" />
+            </intent-filter>
+        </service>
+        <meta-data
+            android:name="moto_live_content_type"
+            android:value="media;flashlight;screenRecording;call" />
+        <meta-data
+            android:name="moto_live_content_type_description"
+            android:resource="@array/moto_live_content_type_description" />
+        <meta-data
+            android:name="moto_live_content_type_icon"
+            android:resource="@array/moto_live_content_type_icon" />
+        <meta-data
+            android:name="moto_live_content_version"
+            android:value="2" />
+        <service
+            android:name="com.motorola.actioncore.screenawareness.MotoScreenAwarenessService"
+            android:permission="com.motorola.permission.SCREEN_HELPER_SIGNATURE"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":screenhelper">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.screen_awareness.SERVICE" />
+            </intent-filter>
+        </service>
+        <activity
+            android:theme="@style/TransparentThemePermissionActivity"
+            android:name="com.motorola.actioncore.screenawareness.MotoAiPermissionActivity"
+            android:permission="com.motorola.permission.SCREEN_HELPER_SIGNATURE"
+            android:exported="true"
+            android:process=":screenhelper"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:autoRemoveFromRecents="true" />
+        <service
+            android:label="@string/screen_helper_accessibility_service_title"
+            android:name="com.motorola.actioncore.screenhelper.TalkBackService"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:enabled="true"
+            android:exported="true"
+            android:process=":screenhelper"
+            android:directBootAware="true">
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/moto_screen_helper_accessibility_service_config" />
+        </service>
+        <provider
+            android:name="com.motorola.actioncore.screenhelper.ScreenShotFileProvider"
+            android:permission="com.motorola.permission.SCREEN_HELPER_SIGNATURE"
+            android:exported="true"
+            android:process=":screenhelper"
+            android:authorities="com.android.systemui.screenhelper.ScreenShotFileProvider"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/moto_screen_helper_file_paths" />
+        </provider>
+        <uses-library
+            android:name="com.motorola.motosignature"
+            android:required="true" />
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false" />
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false" />
+        <receiver
+            android:name="androidx.remotecallback.ProviderRelayReceiver"
+            android:exported="false" />
+        <activity
+            android:theme="@style/Theme.SystemUI.Dialog.Alert"
+            android:name="com.android.serial.accessdialog.AccessDialogActivity"
+            android:permission="android.permission.MANAGE_SERIAL_PORTS"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:finishOnCloseSystemDialogs="true" />
+        <activity
+            android:theme="@style/TrampolineFullScreen"
+            android:name="com.motorola.plugin.sdk.trampoline.TrampolineActivity"
+            android:permission="com.motorola.myscreen.permission.ACCESS_MYSCREEN"
+            android:exported="true"
+            android:clearTaskOnLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="stateAlwaysHidden" />
+        <activity
+            android:theme="@style/Theme.Transparent"
+            android:name="com.android.settingslib.users.CreateUserActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:finishOnCloseSystemDialogs="true" />
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true" />
+        <activity
+            android:theme="@style/DesktopWallpaperTheme"
+            android:name="com.android.wm.shell.desktopmode.DesktopWallpaperActivity"
+            android:taskAffinity="com.android.wm.shell.desktop_wallpaper"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstancePerTask"
+            android:showForAllUsers="true" />
+        <activity
+            android:theme="@style/PackageUpdateActivityTheme"
+            android:name="com.android.wm.shell.packageupdate.PackageUpdateActivity"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop" />
+        <activity
+            android:name="androidx.slice.compat.SlicePermissionActivity"
+            android:excludeFromRecents="true" />
+        <provider
+            android:name="com.glance.bridge.sdk.data.BridgeSDKContentProvider"
+            android:readPermission="com.glancebridgesdk.provider.READ_PERMISSION"
+            android:writePermission="com.glancebridgesdk.provider.WRITE_PERMISSION"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.glancebridgesdk.provider"
+            android:grantUriPermissions="true" />
+        <provider
+            android:name="com.glance.bridge.sdk.data.SpaceProvider"
+            android:readPermission="com.space.glancebridgesdk.provider.READ_PERMISSION_SPACES"
+            android:writePermission="com.space.glancebridgesdk.provider.WRITE_PERMISSION_SPACES"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.space.glancebridgesdk.provider"
+            android:grantUriPermissions="true" />
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.SKIP_FILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

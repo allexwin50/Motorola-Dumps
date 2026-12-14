@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="horizontal"
+    android:id="@id/clockanddate_container"
+    android:visibility="gone"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/header_clock_and_date_height"
+    android:minHeight="@dimen/header_clock_and_date_height"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:layout_weight="1.0">
+        <com.android.systemui.statusbar.policy.Clock
+            android:textAppearance="@style/TextAppearance.QS.Status.ModernClock"
+            android:layout_gravity="start|bottom|center"
+            android:id="@id/clock_new"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:lineSpacingExtra="0.0dip"
+            android:paddingStart="@dimen/marginleft_clock" />
+        <com.android.systemui.statusbar.policy.VariableDateView
+            android:textAppearance="@style/TextAppearance.QS.Status.ModernDate"
+            android:layout_gravity="start|bottom|center"
+            android:id="@id/date_new"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:layout_marginStart="6.0dip"
+            app:longDatePattern="@string/abbrev_wday_month_day_no_year_alarm"
+            app:shortDatePattern="@string/abbrev_month_day_no_year" />
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0" />
+    </LinearLayout>
+    <com.android.systemui.statusbar.AlphaOptimizedImageView
+        android:layout_gravity="bottom"
+        android:id="@android:id/edit"
+        android:background="@drawable/modern_qs_footer_action_chip_background"
+        android:padding="@dimen/modern_qs_footer_icon_padding"
+        android:focusable="true"
+        android:clickable="true"
+        android:clipToPadding="false"
+        android:layout_width="@dimen/modern_footer_view_height"
+        android:layout_height="@dimen/modern_footer_view_height"
+        android:layout_marginBottom="@dimen/modern_qs_footer_icon_padding"
+        android:src="@android:drawable/red_shield"
+        android:contentDescription="@string/accessibility_quick_settings_edit" />
+</LinearLayout>

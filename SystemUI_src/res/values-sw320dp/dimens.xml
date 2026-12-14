@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="fastmemo_arrow_margin_horizontal">23.199982dip</dimen>
+    <dimen name="fastmemo_camera_memo_margin_bottom">196.0dip</dimen>
+    <dimen name="fastmemo_camera_memo_margin_bottom_expanded">221.6dip</dimen>
+    <dimen name="fastmemo_memo_icon_size">21.599976dip</dimen>
+    <dimen name="fastmemo_memo_info_margin_top">328.0dip</dimen>
+    <dimen name="fastmemo_memo_info_text_size">14.399994dip</dimen>
+    <dimen name="fastmemo_memo_margin_expanded">52.0dip</dimen>
+    <dimen name="fastmemo_memo_present_margin_top">360.0dip</dimen>
+    <dimen name="fastmemo_memo_present_size">64.79999dip</dimen>
+    <dimen name="fastmemo_side_bar_height">86.399994dip</dimen>
+    <dimen name="fastmemo_side_bar_margin_bottom">142.4dip</dimen>
+    <dimen name="fastmemo_side_bar_width">2.399994dip</dimen>
+    <dimen name="fastmemo_text_memo_margin_bottom">152.79999dip</dimen>
+    <dimen name="fastmemo_text_memo_margin_bottom_expanded">128.0dip</dimen>
+    <dimen name="fastmemo_voice_memo_margin_bottom">174.4dip</dimen>
+    <dimen name="fastmemo_voice_memo_margin_horizontal">56.0dip</dimen>
+    <dimen name="ffl_circle_launcher_center_circle_size">12.0dip</dimen>
+    <dimen name="ffl_circle_launcher_icon_margin">36.799988dip</dimen>
+    <dimen name="ffl_circle_launcher_icon_size">46.399994dip</dimen>
+    <dimen name="ffl_circle_launcher_inner_radius">52.25998dip</dimen>
+    <dimen name="ffl_circle_launcher_margin_top">297.59375dip</dimen>
+    <dimen name="ffl_circle_launcher_outer_radius">182.4dip</dimen>
+    <dimen name="ffl_circle_launcher_size">209.6dip</dimen>
+    <dimen name="ffl_toast_margin_bottom">53.599976dip</dimen>
+    <dimen name="ffl_toast_padding">9.599976dip</dimen>
+    <dimen name="modern_qs_corner_radius">16.5dip</dimen>
+    <dimen name="modern_qs_media_progress_bar_width">115.0dip</dimen>
+    <dimen name="zz_moto_modern_fixed_panel_bg_corner_radius">20.0dip</dimen>
+    <dimen name="zz_moto_modern_fixed_tile_panel_margin_horizontal">5.0dip</dimen>
+    <dimen name="zz_moto_qs_modern_tile_horizontal_padding">0.0dip</dimen>
+    <dimen name="zz_moto_qs_tile_margin_horizontal">5.0dip</dimen>
+</resources>

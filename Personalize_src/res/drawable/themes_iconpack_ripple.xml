@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple
+    android:color="?android:colorControlHighlight"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@android:id/mask">
+        <shape>
+            <solid
+                android:color="@color/icon_pack_download_prompt_bg" />
+            <corners
+                android:radius="@dimen/m_28dp" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid
+                android:color="@color/icon_pack_download_prompt_bg" />
+            <corners
+                android:radius="@dimen/m_28dp" />
+        </shape>
+    </item>
+</ripple>

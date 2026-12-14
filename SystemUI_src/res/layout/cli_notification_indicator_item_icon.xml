@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.notification.CliNotificationIconView
+    android:id="@id/icon"
+    android:layout_width="@dimen/cli_notification_indicator_icon_size"
+    android:layout_height="@dimen/cli_notification_indicator_icon_size"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

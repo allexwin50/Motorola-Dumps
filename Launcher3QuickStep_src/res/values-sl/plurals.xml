@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="num_items_selected">
+        <item quantity="other">Izbranih %1$d elementov</item>
+        <item quantity="one">Izbran %1$d element</item>
+        <item quantity="two">Izbrana %1$d elementa</item>
+        <item quantity="few">Izbrani %1$d elementi</item>
+    </plurals>
+</resources>

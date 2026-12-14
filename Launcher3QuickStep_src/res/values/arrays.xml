@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="additional_apps">
+        <item>com.motorola.systemui.desk/com.motorola.taskbar.bar.ExternalModeChooserActivity</item>
+        <item>com.motorola.systemui.desk/com.motorola.taskbar.onboard.OnBoardActivity</item>
+    </string-array>
+    <array name="all_apps_folders" />
+    <array name="all_apps_folders_components" />
+    <string-array name="allowed_image_mime_types">
+        <item>image/png</item>
+        <item>image/jpeg</item>
+        <item>image/webp</item>
+        <item>image/gif</item>
+        <item>image/bmp</item>
+        <item>image/x-ico</item>
+        <item>image/vnd.wap.wbmp</item>
+        <item>image/heif</item>
+        <item>image/heic</item>
+        <item>image/avif</item>
+    </string-array>
+    <string-array name="app_label_entries">
+        <item>2 rows</item>
+        <item>1 row</item>
+        <item>"Don't show"</item>
+    </string-array>
+    <string-array name="app_label_values">
+        <item>2 Rows</item>
+        <item>1 Row</item>
+        <item>No label</item>
+    </string-array>
+    <string-array name="back_gesture_blocking_activities">
+        <item>com.android.launcher3/com.android.quickstep.interaction.GestureSandboxActivity</item>
+        <item>com.motorola.gesture/com.motorola.gesture.v2.GestureInteractiveTutorialActivity</item>
+        <item>com.motorola.gesture/com.motorola.gesture.GestureTutorialTrampoline</item>
+    </string-array>
+    <array name="config_appsSupportMultiInstancesSplit" />
+    <string-array name="config_predefined_pluginWaivePriorityList">
+        <item>com.motorola.personalize</item>
+        <item>com.motorola.smartfeed</item>
+        <item>com.glance.ailockscreen</item>
+    </string-array>
+    <string-array name="config_predefined_pluginWhitelist">
+        <item>com.motorola.deviceguard:platform</item>
+        <item>com.motorola.cn.smartservice:4F9F19228947355CC45B39D22B5780F0D0480DB7:dev</item>
+        <item>com.motorola.timeweatherwidget:4F9F19228947355CC45B39D22B5780F0D0480DB7:dev</item>
+        <item>com.motorola.cn.calendar:4F9F19228947355CC45B39D22B5780F0D0480DB7:dev</item>
+        <item>com.motorola.clockface:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.audiorecorder:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.stylus:4F9F19228947355CC45B39D22B5780F0D0480DB7:dev</item>
+        <item>com.motorola.stylus:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.cn.deskclock:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.partner.music:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.clitimer:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.personalize:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.health:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.cn.searchintelligence:4F9F19228947355CC45B39D22B5780F0D0480DB7:dev</item>
+        <item>com.motorola.cn.smartscene:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.watch:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.cn.ecarmanager:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.cn.smartplugins:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.smartfeed:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.cn.smartservice:D670D099A3A6E657BA839DCE0746FE1A31F4547E:prod</item>
+        <item>com.motorola.timeweatherwidget:D670D099A3A6E657BA839DCE0746FE1A31F4547E:prod</item>
+        <item>com.motorola.cn.calendar:D670D099A3A6E657BA839DCE0746FE1A31F4547E:prod</item>
+        <item>com.motorola.clockface:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.audiorecorder:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.stylus:D670D099A3A6E657BA839DCE0746FE1A31F4547E:prod</item>
+        <item>com.motorola.stylus:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.cn.deskclock:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.partner.music:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.clitimer:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.personalize:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.health:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.cn.searchintelligence:D670D099A3A6E657BA839DCE0746FE1A31F4547E:prod</item>
+        <item>com.motorola.cn.smartscene:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.watch:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.cn.ecarmanager:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.cn.smartplugins:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.smartfeed:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.plugin.sample.weatherview:4F9F19228947355CC45B39D22B5780F0D0480DB7</item>
+        <item>com.motorola.plugin.sample.invalid:4F9F19228947355CC45B39D22B5780F0D0480DB7</item>
+        <item>com.motorola.plugin.sample.demo:4F9F19228947355CC45B39D22B5780F0D0480DB7</item>
+        <item>com.glance.ailockscreen:739E9521F7E6929477DD303A84C6E086D1383B17</item>
+    </string-array>
+    <array name="custom_widget_package_spans" />
+    <array name="default_featured_widget_apps" />
+    <string-array name="default_predicted_apps">
+        <item>com.google.android.apps.photos</item>
+        <item>com.google.android.apps.maps</item>
+        <item>com.google.android.gm</item>
+        <item>com.google.android.deskclock</item>
+        <item>com.google.android.contacts</item>
+        <item>com.google.android.apps.messaging</item>
+        <item>com.google.android.calendar</item>
+        <item>com.google.android.calculator</item>
+        <item>com.android.contacts</item>
+        <item>com.android.messaging</item>
+        <item>com.android.calendar</item>
+        <item>com.motorola.cn.calendar</item>
+        <item>com.motorola.cn.deskclock</item>
+        <item>com.lenovo.leos.appstore</item>
+        <item>com.motorola.camera3</item>
+        <item>com.zui.filemanager</item>
+    </string-array>
+    <string-array name="defer_gesture_pkgs">
+        <item>com.android.dialer/com.android.incallui.InCallActivity</item>
+        <item>com.motorola.launcher3/com.android.launcher3.proxy.ProxyActivityStarter</item>
+        <item>com.motorola.timeweatherwidget/com.motorola.commandcenter.weather.settings.WidgetAdaptSettingActivity</item>
+    </string-array>
+    <string-array name="dynamic_icon_calendar_component_list">
+        <item>com.google.android.calendar/com.android.calendar.AllInOneActivity</item>
+        <item>com.zui.calendar/com.zui.calendar.AllInOneActivity</item>
+        <item>com.motorola.cn.calendar/com.motorola.cn.calendar.AllInOneActivity</item>
+    </string-array>
+    <string-array name="dynamic_icon_clock_component_list">
+        <item>com.google.android.deskclock/com.android.deskclock.DeskClock</item>
+        <item>com.zui.deskclock/com.zui.deskclock.DeskClock</item>
+        <item>com.motorola.cn.deskclock/com.motorola.cn.deskclock.DeskClock</item>
+    </string-array>
+    <string-array name="dynamic_icon_component_list">
+        <item>com.motorola.commandcenter/.</item>
+    </string-array>
+    <array name="filtered_components" />
+    <array name="icon_size_steps">
+        <item>@dimen/iconSize48dp</item>
+        <item>@dimen/iconSize50dp</item>
+        <item>@dimen/iconSize52dp</item>
+        <item>@dimen/iconSize54dp</item>
+        <item>@dimen/iconSize56dp</item>
+        <item>@dimen/iconSize58dp</item>
+        <item>@dimen/iconSize60dp</item>
+        <item>@dimen/iconSize66dp</item>
+        <item>@dimen/iconSize72dp</item>
+        <item>@dimen/iconSize82dp</item>
+        <item>@dimen/iconSize110dp</item>
+        <item>@dimen/iconSize144dp</item>
+    </array>
+    <string-array name="migrate_icons_apps">
+        <item>com.android.dialer, com.google.android.dialer</item>
+        <item>com.android.contacts, com.google.android.contacts</item>
+        <item>com.android.messaging, com.motorola.messaging, com.google.android.apps.messaging, com.verizon.messaging.vzmsgs</item>
+        <item>com.motorola.camera2, com.motorola.camera3, com.motorola.camera5</item>
+    </string-array>
+    <string-array name="notification_blacklist">
+        <item>com.motorola.systemui.desk/com.motorola.taskbar.bar.ExternalModeChooserActivity</item>
+        <item>com.motorola.systemui.desk/com.motorola.taskbar.onboard.OnBoardActivity</item>
+    </string-array>
+    <string-array name="notification_dot_style_items">
+        <item>@string/notification_dot_style_dot</item>
+        <item>@string/notification_dot_style_dot_and_number</item>
+    </string-array>
+    <string-array name="skip_private_profile_shortcut_packages">
+        <item>com.android.settings</item>
+    </string-array>
+    <string-array name="split_screen_blacklist">
+        <item>com.motorola.camera2</item>
+        <item>com.motorola.camera3</item>
+        <item>com.motorola.camera5</item>
+    </string-array>
+    <array name="supported_overlay_apps" />
+    <string-array name="workspace_none_widget_name_list">
+        <item>com.motorola.commandcenter</item>
+        <item>com.motorola.timeweatherwidget</item>
+    </string-array>
+    <string-array name="workspace_preload_items">
+        <item>com.motorola.systemui.desk/com.motorola.taskbar.onboard.OnBoardActivity</item>
+    </string-array>
+</resources>

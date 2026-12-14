@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:tag="layout/ls_app_affordance_item_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:animateLayoutChanges="true"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center"
+        android:id="@id/affordance_icon"
+        android:clickable="false"
+        android:layout_width="@dimen/m_80dp"
+        android:layout_height="@dimen/m_80dp"
+        android:layout_marginVertical="@dimen/m_8dp" />
+</FrameLayout>

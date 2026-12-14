@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Sim (sipi) %1$s ti PIN kónhigo vỹ ki hã ke tũ sa. Ã vỹ ver han ge tỹ %2$d ke nĩ.</item>
+        <item quantity="one">Sim (sipi) %1$s ti PIN kónhigo vỹ ki hã ke tũ sa. Ã tỹ ver han ge ta %2$d tỹ kej ge nĩ ã tỹ PUK ti kónhigo tỹ kã sa tũg ki ã tỹ vin fã tỹ róm ke jé.</item>
+    </plurals>
+</resources>

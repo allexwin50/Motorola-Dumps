@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:theme="@style/Theme.MaterialComponents.DayNight"
+    android:id="@id/font_card"
+    android:tag="layout-sw540dp/item_view_holder_font_0"
+    android:clickable="false"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/m_8dp"
+    android:layout_marginBottom="@dimen/m_4dp"
+    android:minHeight="@dimen/m_148dp"
+    android:layout_marginHorizontal="@dimen/m_1dp"
+    app:cardBackgroundColor="@color/font_item_bg"
+    app:cardCornerRadius="@dimen/m_24dp"
+    app:cardElevation="0.0dip"
+    app:strokeColor="@color/sensi_primary"
+    app:strokeWidth="@dimen/m_2dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+        android:id="@id/item_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_centerInParent="true"
+        app:shapeAppearance="@style/MyActionShape16" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/container"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@id/top_info_section"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/m_48dp"
+            android:layout_marginTop="@dimen/m_12dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+            <ImageView
+                android:id="@id/radio_icon"
+                android:padding="@dimen/m_12dp"
+                android:layout_width="@dimen/m_48dp"
+                android:layout_height="@dimen/m_48dp"
+                android:layout_marginHorizontal="@dimen/m_12dp" />
+            <TextView
+                android:textSize="@dimen/m_16sp"
+                android:ellipsize="end"
+                android:gravity="start"
+                android:layout_gravity="center_vertical"
+                android:id="@id/font_select_title"
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0"
+                style="@style/font_title_select" />
+            <TextView
+                android:textSize="@dimen/m_16sp"
+                android:ellipsize="end"
+                android:gravity="start"
+                android:layout_gravity="center_vertical"
+                android:id="@id/font_unselect_title"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0"
+                style="@style/font_title_unselect" />
+            <ImageView
+                android:id="@id/delete_icon"
+                android:background="?android:actionBarItemBackground"
+                android:padding="@dimen/m_12dp"
+                android:visibility="invisible"
+                android:layout_width="@dimen/m_48dp"
+                android:layout_height="@dimen/m_48dp"
+                android:src="@drawable/ic_font_delete"
+                android:layout_marginHorizontal="@dimen/m_12dp" />
+        </LinearLayout>
+        <LinearLayout
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:id="@id/preview"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_12dp"
+            android:layout_marginBottom="@dimen/m_28dp"
+            android:paddingHorizontal="@dimen/m_32dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/top_info_section">
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_gravity="start|bottom|center"
+                    android:id="@id/font_bg_0"
+                    android:background="@drawable/font_shadow_bg"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/m_10dp"
+                    android:layout_marginBottom="@dimen/m_2dp" />
+                <TextView
+                    android:textColor="@color/sensi_on_surface"
+                    android:id="@id/preview_text"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/font_preview_text_0"
+                    style="@style/font_style_text_select" />
+            </FrameLayout>
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_gravity="start|bottom|center"
+                    android:id="@id/font_bg_1"
+                    android:background="@drawable/font_shadow_bg"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/m_10dp"
+                    android:layout_marginBottom="@dimen/m_2dp" />
+                <TextView
+                    android:textColor="@color/sensi_on_surface"
+                    android:id="@id/preview_text_1"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/font_preview_text_1"
+                    style="@style/font_style_text_select" />
+            </FrameLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

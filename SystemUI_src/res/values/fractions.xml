@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <fraction name="config_one_handed_offset">39.999996%</fraction>
+    <fraction name="controls_toggle_bg_intensity">4.999995%</fraction>
+    <fraction name="display_density_max_scale">150.0%</fraction>
+    <fraction name="display_density_min_scale">85.0%</fraction>
+    <fraction name="display_density_min_scale_interval">9.000004%</fraction>
+    <fraction name="external_display_density_max_scale">150.0%</fraction>
+    <fraction name="external_display_density_min_scale">70.00001%</fraction>
+    <fraction name="large_screen_modern_margin_start_ratio">52.0%</fraction>
+    <fraction name="magnification_resize_window_size_amount">10.000002%</fraction>
+    <fraction name="modern_panel_land_middle_precentage">50.0%</fraction>
+    <fraction name="taboola_swipe_hint_scale">39.999996%</fraction>
+    <fraction name="zz_moto_modern_customizer_view_width_precentage">55.000008%</fraction>
+</resources>

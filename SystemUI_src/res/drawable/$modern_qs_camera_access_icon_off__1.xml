@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+    android:ordering="together"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator
+        android:interpolator="@drawable/$$modern_qs_camera_access_icon_off__1__0"
+        android:duration="500"
+        android:startOffset="0"
+        android:valueFrom="M20 42 C20,42 35.99,42 35.99,42 C35.99,42 35.92,34 35.92,34 C35.92,34 20,34 20,34 C20,34 20,42 20,42c "
+        android:valueTo="M20 42 C20,42 33.07,42 33.07,42 C33.07,42 25.07,34 25.07,34 C25.07,34 20,34 20,34 C20,34 20,42 20,42c "
+        android:valueType="pathType"
+        android:propertyName="pathData" />
+</set>

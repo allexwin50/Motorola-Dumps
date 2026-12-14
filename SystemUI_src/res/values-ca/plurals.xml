@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">Fa %d dies</item>
+        <item quantity="one">Fa %d dia</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">Fa %d min</item>
+        <item quantity="one">Fa %d min</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">Fa %d anys</item>
+        <item quantity="one">Fa %d any</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Codi PIN de la SIM %1$s incorrecte. Et queden %2$d intents.</item>
+        <item quantity="one">"Codi PIN de la SIM %1$s incorrecte. Tens %2$d intent restant. Si és erroni, hauràs d'introduir el codi PUK de la SIM per desbloquejar el dispositiu."</item>
+    </plurals>
+</resources>

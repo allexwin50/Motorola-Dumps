@@ -1,0 +1,75 @@
+.class public final Lcom/android/systemui/controls/management/WindowTransition;
+.super Landroid/transition/Transition;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+
+# instance fields
+.field public final animator:Lkotlin/jvm/functions/Function1;
+
+
+# direct methods
+.method public constructor <init>(Lkotlin/jvm/functions/Function1;)V
+    .locals 0
+
+    invoke-direct {p0}, Landroid/transition/Transition;-><init>()V
+
+    iput-object p1, p0, Lcom/android/systemui/controls/management/WindowTransition;->animator:Lkotlin/jvm/functions/Function1;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final captureEndValues(Landroid/transition/TransitionValues;)V
+    .locals 1
+
+    iget-object p0, p1, Landroid/transition/TransitionValues;->values:Ljava/util/Map;
+
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object p1
+
+    const-string v0, "item"
+
+    invoke-interface {p0, v0, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final captureStartValues(Landroid/transition/TransitionValues;)V
+    .locals 1
+
+    iget-object p0, p1, Landroid/transition/TransitionValues;->values:Ljava/util/Map;
+
+    const/4 p1, 0x0
+
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object p1
+
+    const-string v0, "item"
+
+    invoke-interface {p0, v0, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final createAnimator(Landroid/view/ViewGroup;Landroid/transition/TransitionValues;Landroid/transition/TransitionValues;)Landroid/animation/Animator;
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/systemui/controls/management/WindowTransition;->animator:Lkotlin/jvm/functions/Function1;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object p1, p2, Landroid/transition/TransitionValues;->view:Landroid/view/View;
+
+    invoke-interface {p0, p1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/animation/Animator;
+
+    return-object p0
+.end method

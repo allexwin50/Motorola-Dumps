@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="num_items_selected">
+        <item quantity="other">Odabrano stavki: %1$d</item>
+        <item quantity="one">%1$d stavka odabrana</item>
+        <item quantity="two">Odabrano stavki: %1$d</item>
+        <item quantity="few">Odabrano stavki: %1$d</item>
+        <item quantity="many">Odabrano stavki: %1$d</item>
+    </plurals>
+</resources>

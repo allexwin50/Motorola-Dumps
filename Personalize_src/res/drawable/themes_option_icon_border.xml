@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape
+            android:shape="rectangle">
+            <stroke
+                android:width="@dimen/m_2dp"
+                android:color="@color/themes_option_icon_border_color_selector" />
+            <corners
+                android:radius="@dimen/m_3dp" />
+        </shape>
+    </item>
+</layer-list>

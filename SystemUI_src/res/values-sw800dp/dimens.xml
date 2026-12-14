@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="modern_brightness_seekbar_radius">22.0dip</dimen>
+    <dimen name="modern_brightness_seekbar_width">67.0dip</dimen>
+    <dimen name="modern_qs_corner_radius">21.0dip</dimen>
+    <dimen name="modern_qs_media_progress_bar_width">160.0dip</dimen>
+    <dimen name="zz_moto_modern_fixed_panel_bg_corner_radius">24.0dip</dimen>
+    <dimen name="zz_moto_modern_fixed_tile_panel_margin_horizontal">8.0dip</dimen>
+    <dimen name="zz_moto_qs_modern_tile_horizontal_padding">7.0dip</dimen>
+    <dimen name="zz_moto_qs_tile_margin_horizontal">8.0dip</dimen>
+</resources>

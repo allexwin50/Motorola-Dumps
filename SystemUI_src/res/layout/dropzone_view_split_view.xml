@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:id="@id/dropzone_view_split_view_container"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:layout_gravity="center_horizontal"
+        android:id="@id/dropzone_view_split_app_icon"
+        android:layout_width="@dimen/dropzone_view_app_icon_size"
+        android:layout_height="@dimen/dropzone_view_app_icon_size"
+        android:elevation="@dimen/dropzone_view_app_icon_elevation" />
+    <TextView
+        android:textAppearance="@style/dropzone_view_hint_text_fullscreen"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/dropzone_view_split_hint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/dropzone_view_hint_text_top_margin" />
+</LinearLayout>

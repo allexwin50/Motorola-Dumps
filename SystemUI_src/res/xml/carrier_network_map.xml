@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<networks
+    xmlns:sysui="http://schemas.android.com/apk/res-auto">
+    <item
+        sysui:carrier_id="1187"
+        sysui:e="E_A_W"
+        sysui:g="G_A_W"
+        sysui:h="4G_A_W"
+        sysui:hspap="4G_A_W"
+        sysui:lte="4G_LTE_A_W"
+        sysui:lte_ca="4G_LTE_A_W"
+        sysui:umts="4G_A_W" />
+    <item
+        sysui:carrier_id="1779"
+        sysui:e="E_A_W"
+        sysui:g="G_A_W"
+        sysui:h="4G_A_W"
+        sysui:hspap="4G_A_W"
+        sysui:lte="4G_LTE_A_W"
+        sysui:lte_ca="4G_LTE_A_W"
+        sysui:umts="4G_A_W" />
+    <item
+        sysui:carrier_id="2119"
+        sysui:e="E_A_W"
+        sysui:g="G_A_W"
+        sysui:h="4G_A_W"
+        sysui:hspap="4G_A_W"
+        sysui:lte="4G_LTE_A_W"
+        sysui:lte_ca="4G_LTE_A_W"
+        sysui:umts="4G_A_W" />
+    <item
+        sysui:carrier_id="576"
+        sysui:h="H+_W" />
+    <item
+        sysui:carrier_id="32"
+        sysui:h="3G+_W" />
+    <item
+        sysui:carrier_id="2"
+        sysui:h="3G+_W"
+        sysui:lte_ca="4G_W"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="718"
+        sysui:h="3G+_W"
+        sysui:lte_ca="4G_W"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="2419"
+        sysui:h="3G+_W"
+        sysui:lte_ca="4G_W"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="2101"
+        sysui:h="3G+_W"
+        sysui:lte_ca="4G_W"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="2102"
+        sysui:h="3G+_W"
+        sysui:lte_ca="4G_W"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="1403"
+        sysui:h="H+_W"
+        sysui:home="home"
+        sysui:hspap="H+_W"
+        sysui:umts="H+_W" />
+    <item
+        sysui:carrier_id="27"
+        sysui:g="2G_W"
+        sysui:h="3G+_W" />
+    <item
+        sysui:carrier_id="1670"
+        sysui:g="2G_W"
+        sysui:h="H+_W" />
+    <item
+        sysui:carrier_id="1"
+        sysui:h="4G_W"
+        sysui:home="home"
+        sysui:hspap="4G_W"
+        sysui:lte_ca="LTE_W"
+        sysui:umts="4G_W" />
+    <item
+        sysui:carrier_id="1"
+        sysui:home="roam"
+        sysui:lte_ca="LTE_W" />
+    <item
+        sysui:carrier_id="1839"
+        sysui:lte="4G_LTE_W"
+        sysui:lte_ca="4G_LTE_W" />
+    <item
+        sysui:carrier_id="1788"
+        sysui:cdma_1x="3G_W"
+        sysui:lte_ca="LTE_W" />
+    <item
+        sysui:carrier_id="2128"
+        sysui:cdma_1x="3G_W"
+        sysui:lte_ca="LTE_W" />
+    <item
+        sysui:carrier_id="1951"
+        sysui:cdma_1x="3G_W"
+        sysui:lte_ca="LTE_W" />
+    <item
+        sysui:carrier_id="1853"
+        sysui:cdma_1x="3G_W"
+        sysui:lte_ca="LTE_W" />
+    <item
+        sysui:carrier_id="1338"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="529"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1442"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1953"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1467"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1473"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1954"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1520"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="773"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1673"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1647"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1955"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1641"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="1864"
+        sysui:lte_ca="4_5G" />
+    <item
+        sysui:carrier_id="2021"
+        sysui:na_5g_plus="NA_5G"
+        sysui:sa_5g_plus="SA_5G" />
+    <item
+        sysui:carrier_id="2122"
+        sysui:na_5g_plus="NA_5G"
+        sysui:sa_5g_plus="SA_5G" />
+    <item
+        sysui:carrier_id="1475"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="1668"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="1970"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="2018"
+        sysui:na_5g_plus="SA_5GA"
+        sysui:sa_5g="NA_5G_PLUS"
+        sysui:sa_5g_ca="SA_5G_PLUS_PLUS"
+        sysui:sa_5g_plus="SA_5GA" />
+    <item
+        sysui:carrier_id="850"
+        sysui:lte="4G+_W" />
+    <item
+        sysui:carrier_id="451"
+        sysui:na_5g_plus="SA_5.5G"
+        sysui:sa_5g_ca="SA_5.5G"
+        sysui:sa_5g_plus="SA_5.5G" />
+    <item
+        sysui:carrier_id="1341"
+        sysui:na_5g_plus="SA_5GA"
+        sysui:sa_5g_plus="SA_5GA" />
+    <item
+        sysui:carrier_id="1958"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="33"
+        sysui:sa_5g="SA_5G_PLUS"
+        sysui:sa_5g_ca="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="1644"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="28"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="18"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="25"
+        sysui:sa_5g="SA_5G_PLUS" />
+    <item
+        sysui:carrier_id="2147"
+        sysui:sa_5g="SA_5G_PLUS" />
+</networks>

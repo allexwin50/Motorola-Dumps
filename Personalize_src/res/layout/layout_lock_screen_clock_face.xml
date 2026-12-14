@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.personalize.plugin.PluginRootView
+    android:id="@id/ls_plugin_root_view"
+    android:tag="layout/layout_lock_screen_clock_face_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.motorola.personalize.app.lockscreen.view.clockface.ModernClockFaceView
+        android:id="@id/ls_modern_clock_face_view"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:mcf_plugin_mode="true" />
+    <com.motorola.personalize.app.lockscreen.view.clockface.ClassicClockFaceView
+        android:id="@id/ls_clock_face_view"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</com.motorola.personalize.plugin.PluginRootView>

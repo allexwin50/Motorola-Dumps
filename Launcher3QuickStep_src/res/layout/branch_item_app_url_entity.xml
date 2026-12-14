@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="?android:selectableItemBackground"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="13.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true">
+        <com.android.launcher3.discovery.AdaptiveImageView
+            android:id="@id/image"
+            android:layout_width="@dimen/discovery_app_image_size"
+            android:layout_height="@dimen/discovery_app_image_size"
+            android:scaleType="center" />
+        <ImageView
+            android:id="@id/download"
+            android:visibility="gone"
+            android:layout_width="@dimen/discovery_secondary_image_size"
+            android:layout_height="@dimen/discovery_secondary_image_size"
+            android:src="@drawable/ic_branch_download"
+            android:layout_alignBottom="@id/image"
+            android:layout_alignEnd="@id/image" />
+    </RelativeLayout>
+    <TextView
+        android:textSize="14.0sp"
+        android:textColor="@color/discovery_app_name_color"
+        android:ellipsize="end"
+        android:gravity="center_horizontal"
+        android:id="@id/name"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:paddingHorizontal="3.0dip" />
+</LinearLayout>

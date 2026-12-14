@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:id="@id/container"
+    android:tag="layout/layout_color_item_0"
+    android:layout_width="@dimen/m_44dp"
+    android:layout_height="@dimen/m_44dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.motorola.personalize.app.lockscreen.fontAndColor.ColorItemView
+        android:id="@id/color_view"
+        android:layout_width="@dimen/m_40dp"
+        android:layout_height="@dimen/m_40dp"
+        android:layout_marginTop="@dimen/m_4dp" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="end|center|top"
+        android:id="@id/remove_color"
+        android:visibility="gone"
+        android:layout_width="@dimen/dp_16"
+        android:layout_height="@dimen/dp_16"
+        android:src="@drawable/ic_remove_color" />
+</FrameLayout>

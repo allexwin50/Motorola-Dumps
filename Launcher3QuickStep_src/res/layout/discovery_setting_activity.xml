@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:theme="?allAppsTheme"
+    android:orientation="vertical"
+    android:id="@id/content_parent"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:paddingHorizontal="@dimen/discovery_setting_padding_horizontal"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:id="@id/back"
+        android:layout_width="@dimen/discovery_setting_back_size"
+        android:layout_height="@dimen/discovery_setting_back_size"
+        android:layout_marginTop="@dimen/discovery_setting_back_margin_top"
+        android:src="@drawable/ic_arrow_back"
+        android:contentDescription="@string/discovery_back" />
+    <TextView
+        android:textSize="28.0sp"
+        android:textColor="@color/discovery_text"
+        android:paddingLeft="@dimen/discovery_setting_title_padding_left"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/discovery_setting_title_margin_top"
+        android:text="@string/discovery_setting" />
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:background="@drawable/branch_switch_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/discovery_setting_switch_margin_top"
+        android:paddingVertical="5.0dip">
+        <FrameLayout
+            android:id="@id/content_frame"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/personalize_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30.0dip"
+        android:paddingHorizontal="@dimen/discovery_setting_title_padding_left">
+        <androidx.appcompat.widget.AppCompatCheckBox
+            android:id="@id/enable_personalize_checkbox"
+            android:background="@null"
+            android:clickable="true"
+            android:layout_width="@dimen/discovery_privacy_check_size"
+            android:layout_height="@dimen/discovery_privacy_check_size"
+            app:buttonCompat="@drawable/checkbox_selector" />
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/discovery_setting_title_padding_left">
+            <TextView
+                android:textSize="18.0sp"
+                android:textColor="@color/branch_personalize_text"
+                android:id="@id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/discovery_setting_title" />
+            <TextView
+                android:textSize="14.0sp"
+                android:textColor="@color/branch_personalize_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5.0dip"
+                android:text="@string/discovery_setting_desc" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

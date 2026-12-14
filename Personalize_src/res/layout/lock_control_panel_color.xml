@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.personalize.view.ControlPanel
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:id="@id/content"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginVertical="@dimen/m_8dp"
+        app:cardBackgroundColor="@color/control_panel_bg_color"
+        app:cardCornerRadius="@dimen/control_panel_bg_radius"
+        app:cardElevation="@dimen/m_2dp">
+        <RelativeLayout
+            android:focusable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@id/title_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/m_56dp"
+                android:layout_marginTop="@dimen/m_10dp"
+                android:layout_alignParentTop="true"
+                android:paddingStart="@dimen/m_9dp"
+                android:paddingEnd="@dimen/m_12dp">
+                <TextView
+                    android:id="@id/cp_title"
+                    android:visibility="gone"
+                    android:layout_width="0.0dip"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/m_12dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/cp_close"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    style="@style/ls_panel_title" />
+                <com.google.android.material.tabs.TabLayout
+                    android:id="@id/cp_tablayout"
+                    android:layout_width="0.0dip"
+                    android:layout_height="fill_parent"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toStartOf="@id/cp_close"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:tabGravity="start"
+                    app:tabMode="scrollable"
+                    app:tabRippleColor="@android:color/transparent"
+                    style="@style/ls_tab_layout" />
+                <ImageView
+                    android:id="@id/cp_close"
+                    android:padding="@dimen/m_8dp"
+                    android:layout_width="@dimen/m_40dp"
+                    android:layout_height="@dimen/m_40dp"
+                    android:src="@drawable/ic_close"
+                    android:layout_marginStart="@dimen/m_8dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <RelativeLayout
+                android:id="@id/content_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:layout_below="@id/title_layout"
+                android:layout_alignParentBottom="true">
+                <FrameLayout
+                    android:id="@id/color_container"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <com.motorola.personalize.app.lockscreen.fontAndColor.SwatchesView
+                        android:id="@id/swatches_view"
+                        android:layout_width="fill_parent"
+                        android:layout_height="@dimen/m_290dp"
+                        android:layout_marginTop="@dimen/m_16dp"
+                        android:layout_marginBottom="@dimen/m_16dp"
+                        android:layout_marginHorizontal="@dimen/dp_16" />
+                    <com.motorola.personalize.app.lockscreen.fontAndColor.SpectrumView
+                        android:id="@id/spectrum_view"
+                        android:visibility="gone"
+                        android:layout_width="fill_parent"
+                        android:layout_height="@dimen/m_322dp" />
+                </FrameLayout>
+                <androidx.recyclerview.widget.RecyclerView
+                    android:orientation="horizontal"
+                    android:id="@id/cp_list"
+                    android:background="@drawable/bg_lock_cp"
+                    android:fadingEdgeLength="@dimen/m_16dp"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/color_container"
+                    android:overScrollMode="never"
+                    android:requiresFadingEdge="horizontal"
+                    app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</com.motorola.personalize.view.ControlPanel>

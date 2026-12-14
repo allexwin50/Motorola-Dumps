@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="bottom|center"
+    android:orientation="vertical"
+    android:focusable="false"
+    android:clickable="false"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:id="@id/pill_container"
+        android:background="@drawable/zz_moto_freeform_hun_pill"
+        android:layout_width="@dimen/freeform_hun_pill_layout_width"
+        android:layout_height="@dimen/freeform_hun_pill_view_height"
+        android:layout_marginBottom="@dimen/freeform_hun_pill_margin_bottom" />
+</LinearLayout>

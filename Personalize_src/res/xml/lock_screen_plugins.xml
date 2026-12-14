@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugins>
+    <plugin
+        action="com.motorola.plugin.action.LOCK_SCREEN_CLOCK_FACE"
+        implementorPluginClass="com.motorola.personalize.plugin.LsClockFacePluginImpl"
+        label="@string/app_name"
+        match_package="com.android.systemui"
+        prototypePluginClass="com.motorola.plugins.LockScreenClockFacePlugin"
+        style="XLARGE" />
+</plugins>

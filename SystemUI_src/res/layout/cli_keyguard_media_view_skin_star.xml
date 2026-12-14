@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.media.MediaViewStarSkin
+    android:background="@drawable/cli_media_skin_star_background"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/stars_animation_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/cli_media_skin_star" />
+    <com.android.systemui.surfaceeffects.view.ripple.MultiRippleView
+        android:id="@id/touch_ripple_view"
+        android:background="@drawable/qs_media_outline_layout_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:clipToOutline="true" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/media_info_layout"
+        android:layout_width="0.0dip"
+        android:layout_height="@dimen/media_skin_star_media_info_layout_height"
+        android:layout_marginTop="@dimen/media_skin_star_media_info_layout_marginTop"
+        android:layout_marginHorizontal="@dimen/media_skin_star_media_info_layout_marginHorizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:id="@id/app_icon"
+            android:layout_width="@dimen/media_skin_star_app_icon_size"
+            android:layout_height="@dimen/media_skin_star_app_icon_size"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+            <TextView
+                android:textSize="@dimen/media_skin_star_elapsed_time_size"
+                android:textColor="@color/cli_media_skin_star_primary_color"
+                android:id="@id/elapsed_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+            <SeekBar
+                android:id="@id/media_progress_bar"
+                android:layout_width="@dimen/media_skin_star_seekbar_width"
+                android:layout_height="wrap_content"
+                android:progressDrawable="@drawable/media_squiggly_progress"
+                android:progressTint="@color/cli_media_skin_star_primary_color"
+                android:progressBackgroundTint="@color/cli_media_skin_star_primary_color"
+                android:backgroundTint="@color/cli_media_skin_star_primary_color"
+                android:thumbTint="@color/cli_media_skin_star_primary_color"
+                android:paddingVertical="10.0dip" />
+            <TextView
+                android:textSize="@dimen/media_skin_star_total_time_size"
+                android:textColor="@color/cli_media_skin_star_primary_color"
+                android:id="@id/total_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView
+            android:textSize="@dimen/media_skin_star_song_name_text_size"
+            android:textStyle="bold"
+            android:textColor="@color/cli_media_skin_star_primary_color"
+            android:ellipsize="marquee"
+            android:id="@id/song_name"
+            android:focusable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/media_skin_star_song_name_marginBottom"
+            android:singleLine="true"
+            android:marqueeRepeatLimit="marquee_forever"
+            app:layout_constraintBottom_toTopOf="@id/artist"
+            app:layout_constraintStart_toStartOf="parent" />
+        <TextView
+            android:textSize="@dimen/media_skin_star_artist_text_size"
+            android:textColor="@color/cli_media_skin_star_primary_color"
+            android:ellipsize="end"
+            android:id="@id/artist"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:alpha="0.6"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout
+        android:id="@id/actions_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/media_skin_star_actions_layout_marginTop"
+        android:layout_marginStart="@dimen/media_skin_star_actions_layout_marginStart"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/media_info_layout">
+        <ImageButton
+            android:id="@id/action0"
+            android:padding="@dimen/media_skin_star_action_padding"
+            android:visibility="gone"
+            android:layout_width="@dimen/media_skin_star_action_size"
+            android:layout_height="@dimen/media_skin_star_action_size"
+            android:layout_marginHorizontal="@dimen/media_skin_star_action_marginHorizontal"
+            app:tint="@color/cli_media_skin_star_primary_color"
+            style="@style/DefaultMediaSkinAction" />
+        <ImageButton
+            android:id="@id/action1"
+            android:padding="@dimen/media_skin_star_action_padding"
+            android:layout_width="@dimen/media_skin_star_action_size"
+            android:layout_height="@dimen/media_skin_star_action_size"
+            android:src="@drawable/cli_media_ic_player_prev"
+            android:layout_marginHorizontal="@dimen/media_skin_star_action_marginHorizontal"
+            app:tint="@color/cli_media_skin_star_primary_color"
+            style="@style/DefaultMediaSkinAction" />
+        <ImageButton
+            android:id="@id/action2"
+            android:padding="@dimen/media_skin_star_action_padding"
+            android:layout_width="@dimen/media_skin_star_action_size"
+            android:layout_height="@dimen/media_skin_star_action_size"
+            android:src="@drawable/cli_media_ic_player_play"
+            android:layout_marginHorizontal="@dimen/media_skin_star_action_marginHorizontal"
+            app:tint="@color/cli_media_skin_star_primary_color"
+            style="@style/DefaultMediaSkinAction" />
+        <ImageButton
+            android:id="@id/action3"
+            android:padding="@dimen/media_skin_star_action_padding"
+            android:layout_width="@dimen/media_skin_star_action_size"
+            android:layout_height="@dimen/media_skin_star_action_size"
+            android:src="@drawable/cli_media_ic_player_next"
+            android:layout_marginHorizontal="@dimen/media_skin_star_action_marginHorizontal"
+            app:tint="@color/cli_media_skin_star_primary_color"
+            style="@style/DefaultMediaSkinAction" />
+        <ImageButton
+            android:id="@id/action4"
+            android:padding="@dimen/media_skin_star_action_padding"
+            android:visibility="gone"
+            android:layout_width="@dimen/media_skin_star_action_size"
+            android:layout_height="@dimen/media_skin_star_action_size"
+            android:layout_marginHorizontal="@dimen/media_skin_star_action_marginHorizontal"
+            app:tint="@color/cli_media_skin_star_primary_color"
+            style="@style/DefaultMediaSkinAction" />
+    </LinearLayout>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/picker"
+        android:layout_width="@dimen/media_skin_star_picker_width"
+        android:layout_height="@dimen/media_skin_star_picker_heigh"
+        android:layout_marginTop="@dimen/media_skin_star_picker_marginTop"
+        android:layout_marginEnd="@dimen/media_skin_star_picker_marginEnd"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</com.motorola.systemui.cli.media.MediaViewStarSkin>

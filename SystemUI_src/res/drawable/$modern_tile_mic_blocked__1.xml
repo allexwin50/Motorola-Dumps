@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+    android:ordering="together"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator
+        android:interpolator="@drawable/$$modern_tile_mic_blocked__1__0"
+        android:duration="500"
+        android:startOffset="0"
+        android:valueFrom="M83.05 46.82 C83.05,52.75 80.13,66.53 66.74,74.73 C66.74,74.73 61.15,68.63 61.15,68.63 C73.56,62.97 75.05,50.52 75.05,46.82 C75.05,46.82 83.05,46.82 83.05,46.82c "
+        android:valueTo="M83.05 46.82 C83.05,52.75 81.43,58.31 78.62,63.07 C78.62,63.07 72.71,57.16 72.71,57.16 C74.21,54.03 75.05,50.52 75.05,46.82 C75.05,46.82 83.05,46.82 83.05,46.82c "
+        android:valueType="pathType"
+        android:propertyName="pathData" />
+</set>

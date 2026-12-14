@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:id="@id/modern_layout_holder_bg"
+    android:tag="layout/layout_modern_1_bg_clock_0"
+    android:background="@null"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.motorola.personalize.app.lockscreen.view.DepthClockFrameView
+        android:theme="@style/Theme.MaterialComponents.DayNight"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/depth_frame_card_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardCornerRadius="0.0dip"
+        app:cardElevation="0.0dip"
+        app:strokeColor="#66ffffff"
+        app:strokeWidth="0.0dip">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <com.motorola.personalize.app.lockscreen.view.clockface.ColorfulTextClock
+                android:textSize="@dimen/m_230dp"
+                android:gravity="center"
+                android:id="@id/modern_bg_clock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:format12Hour="hhmm"
+                android:format24Hour="HHmm"
+                app:char1Color="#fff9913b"
+                app:char2Color="@color/transparent"
+                app:char3Color="#fff9913b"
+                app:char4Color="@color/transparent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.motorola.personalize.app.lockscreen.view.DepthClockFrameView>
+</FrameLayout>

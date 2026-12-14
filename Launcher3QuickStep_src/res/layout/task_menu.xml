@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.quickstep.views.TaskMenuView
+    android:orientation="vertical"
+    android:background="@drawable/task_menu_bg"
+    android:visibility="invisible"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:animateLayoutChanges="true"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textSize="16.0sp"
+        android:textColor="?android:textColorPrimary"
+        android:gravity="center"
+        android:id="@id/task_name"
+        android:background="@drawable/task_menu_item_bg_top"
+        android:paddingTop="@dimen/task_menu_edge_padding"
+        android:paddingBottom="@dimen/task_menu_edge_padding"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginBottom="@dimen/task_menu_title_margin_bottom" />
+    <View
+        android:id="@id/divider"
+        android:background="@drawable/divider"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip" />
+    <ScrollView
+        android:id="@id/menu_option_scrollview"
+        android:scrollbars="none"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:fillViewport="true">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@id/menu_option_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:showDividers="middle" />
+    </ScrollView>
+</com.android.quickstep.views.TaskMenuView>

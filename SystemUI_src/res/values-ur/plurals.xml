@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">%d دن پہلے</item>
+        <item quantity="one">%d دن پہلے</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">%d منٹ پہلے</item>
+        <item quantity="one">%d منٹ پہلے</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">%d سال پہلے</item>
+        <item quantity="one">%d سال پہلے</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">غلط SIM %1$s پن کوڈ، آپ کے پاس %2$d کوششیں بچی ہیں۔</item>
+    </plurals>
+</resources>

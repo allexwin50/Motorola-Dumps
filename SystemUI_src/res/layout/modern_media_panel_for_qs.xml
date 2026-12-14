@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.prc.media.MediaPanelModernQS
+    android:id="@id/media_panel_on_modern_qs"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@id/modern_qs_media_default_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <include
+            layout="@layout/modern_media_view_for_qs_default" />
+    </LinearLayout>
+    <FrameLayout
+        android:orientation="vertical"
+        android:background="@android:color/transparent"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <com.motorola.systemui.media.MotoMediaViewPager
+            android:id="@id/modern_qs_media_pager"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+        <com.android.systemui.qs.PageIndicator
+            android:layout_gravity="bottom|center"
+            android:id="@id/modern_qs_media_pager_indicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6.0dip" />
+    </FrameLayout>
+</com.motorola.systemui.prc.media.MediaPanelModernQS>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.quickstep.util.SplitSelectSuggestView
+    android:orientation="horizontal"
+    android:id="@id/split_select_suggestion"
+    android:background="@drawable/split_suggest_bg"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/split_suggest_toast_container_size"
+    android:paddingStart="@dimen/split_suggestion_toast_container_padding_start"
+    android:paddingEnd="@dimen/split_suggestion_toast_container_padding_end"
+    android:translationZ="@dimen/split_instructions_elevation"
+    android:elevation="@dimen/split_instructions_elevation"
+    android:paddingVertical="@dimen/split_suggestion_toast_container_padding_vertical"
+    android:clipToOutline="true"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:ellipsize="end"
+        android:gravity="center"
+        android:layout_gravity="center_vertical"
+        android:id="@id/split_select_suggestion_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/split_select_suggest_app"
+        android:lines="1"
+        android:includeFontPadding="false"
+        android:lineSpacingExtra="3.0sp"
+        style="@style/smart_suggestion_text" />
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:layout_gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/suggested_apps"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/split_suggestion_icon_size"
+        android:layout_marginStart="8.0dip" />
+    <ImageView
+        android:layout_gravity="center_vertical"
+        android:id="@id/close"
+        android:layout_width="@dimen/split_suggestion_icon_size"
+        android:layout_height="@dimen/split_suggestion_icon_size"
+        android:src="@drawable/ic_close"
+        android:contentDescription="@string/close_the_suggest_toast"
+        android:layout_marginStart="@dimen/split_suggest_toast_icon_margin_start" />
+</com.android.quickstep.util.SplitSelectSuggestView>

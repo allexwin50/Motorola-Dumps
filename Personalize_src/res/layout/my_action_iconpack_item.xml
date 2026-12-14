@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/my_action_iconpack_item_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView
+        android:theme="@style/Theme.MaterialComponents.DayNight"
+        android:id="@id/selected_card"
+        android:clickable="false"
+        android:layout_width="@dimen/m_160dp"
+        android:layout_height="@dimen/m_160dp"
+        android:layout_marginTop="@dimen/m_16dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="@dimen/m_10dp"
+        app:cardBackgroundColor="#00000000"
+        app:cardCornerRadius="@dimen/m_16dp"
+        app:cardElevation="0.0dip"
+        app:strokeWidth="@dimen/m_2dp">
+        <RelativeLayout
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <com.google.android.material.imageview.ShapeableImageView
+                android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+                android:id="@id/item_bg"
+                android:background="@color/ma_font_card_normal_color"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                app:shapeAppearance="@style/MyActionShape16" />
+            <com.motorola.personalize.icon.IconPacksLayout
+                android:orientation="vertical"
+                android:id="@id/ipl"
+                android:tag="binding_1"
+                android:layout_width="@dimen/m_140dp"
+                android:layout_height="@dimen/m_140dp"
+                android:layout_centerInParent="true"
+                android:rowCount="2"
+                android:columnCount="2">
+                <include
+                    android:layout_gravity="center"
+                    android:layout_width="@dimen/my_action_icon_pack_icon_size"
+                    android:layout_height="@dimen/my_action_icon_pack_icon_size"
+                    android:layout_margin="@dimen/m_5dp"
+                    layout="@layout/layout_sub_icon_view" />
+                <include
+                    android:layout_gravity="center"
+                    android:layout_width="@dimen/my_action_icon_pack_icon_size"
+                    android:layout_height="@dimen/my_action_icon_pack_icon_size"
+                    android:layout_margin="@dimen/m_5dp"
+                    layout="@layout/layout_sub_icon_view" />
+                <include
+                    android:layout_gravity="center"
+                    android:layout_width="@dimen/my_action_icon_pack_icon_size"
+                    android:layout_height="@dimen/my_action_icon_pack_icon_size"
+                    android:layout_margin="@dimen/m_5dp"
+                    layout="@layout/layout_sub_icon_view" />
+                <include
+                    android:layout_gravity="center"
+                    android:layout_width="@dimen/my_action_icon_pack_icon_size"
+                    android:layout_height="@dimen/my_action_icon_pack_icon_size"
+                    android:layout_margin="@dimen/m_5dp"
+                    layout="@layout/layout_sub_icon_view" />
+            </com.motorola.personalize.icon.IconPacksLayout>
+        </RelativeLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <TextView
+        android:id="@id/my_action_item_title"
+        android:layout_width="@dimen/m_160dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/m_16dp"
+        android:layout_marginBottom="@dimen/m_5dp"
+        android:layout_below="@id/selected_card"
+        android:layout_centerHorizontal="true"
+        style="@style/MyActionItemTitle" />
+</RelativeLayout>

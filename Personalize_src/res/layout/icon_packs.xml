@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/icon_packs_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/action_bar"
+        android:tag="top_bar"
+        android:padding="@dimen/m_8dp"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/m_64dp"
+        android:layout_alignParentTop="true">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/back_icon"
+            android:background="?android:actionBarItemBackground"
+            android:layout_width="@dimen/m_40dp"
+            android:layout_height="@dimen/m_40dp"
+            android:src="@drawable/ic_close"
+            android:scaleType="centerInside"
+            android:contentDescription="@string/toolbar_back_arrow" />
+        <TextView
+            android:id="@id/toolbar_title"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:text="@string/icon_packs_label"
+            android:layout_weight="1.0"
+            android:paddingStart="@dimen/m_24dp"
+            android:paddingEnd="@dimen/m_4dp"
+            style="@style/feature_toolbar_title" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/end_button"
+            android:background="?android:actionBarItemBackground"
+            android:padding="@dimen/m_8dp"
+            android:visibility="gone"
+            android:layout_width="@dimen/m_40dp"
+            android:layout_height="@dimen/m_40dp"
+            android:scaleType="centerInside" />
+    </LinearLayout>
+    <View
+        android:id="@id/divider"
+        android:background="@color/color_divider"
+        android:visibility="invisible"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        android:layout_below="@id/action_bar" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/recycler_view"
+        android:tag="content"
+        android:clipToPadding="false"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginBottom="@dimen/m_8dp"
+        android:layout_above="@id/save_button"
+        android:layout_below="@id/divider" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:gravity="center"
+        android:id="@id/save_button"
+        android:background="@drawable/ripple_bg_back"
+        android:minWidth="@dimen/m_180dp"
+        android:text="@string/button_text_save"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="@dimen/m_24dp"
+        android:layout_marginVertical="@dimen/m_16dp"
+        style="@style/ButtonNoShadowStyle" />
+</RelativeLayout>

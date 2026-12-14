@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest
+    android:compileSdkVersion="35"
+    android:compileSdkVersionCodename="15"
+    package="com.motorola.personalize"
+    platformBuildVersionCode="35"
+    platformBuildVersionName="15"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission
+        android:name="android.permission.CHANGE_OVERLAY_PACKAGES" />
+    <uses-permission
+        android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.READ_WALLPAPER_INTERNAL" />
+    <!-- Permite que um app veja todos os pacotes instalados. -->
+    <uses-permission
+        android:name="android.permission.QUERY_ALL_PACKAGES" />
+    <uses-permission
+        android:name="android.permission.BIND_WALLPAPER" />
+    <uses-permission
+        android:name="android.Manifest.permission.SET_WALLPAPER" />
+    <uses-permission
+        android:name="android.permission.MODIFY_DAY_NIGHT_MODE" />
+    <!-- Permite que o app modifique os dados das configurações do sistema. Apps maliciosos podem corromper a configuração do seu sistema. -->
+    <uses-permission
+        android:name="android.permission.WRITE_SETTINGS" />
+    <!-- Permite que um app solicite a exclusão de pacotes. -->
+    <uses-permission
+        android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+    <uses-permission
+        android:name="com.motorola.launcher3.permission.GRID_CONTROL" />
+    <!-- Permite que o app acesse as configurações e os atalhos na tela inicial. -->
+    <uses-permission
+        android:name="com.motorola.launcher3.permission.ACCESS_LAUNCHER_DATA" />
+    <!-- Permite que os aplicativos do sistema acessem o provedor de check-in. -->
+    <uses-permission
+        android:name="com.motorola.permission.ACCESS_CHECKIN" />
+    <!-- Permissão para interagir com aplicativos de Experiências Motorola -->
+    <uses-permission
+        android:name="com.motorola.permission.BIND_EXPERIENCE" />
+    <uses-permission
+        android:name="com.motorola.motodisplay.settings.LAUNCH_MOTODISPLAY" />
+    <!-- Permite ao aplicativo modificar config. sistema Motorola -->
+    <uses-permission
+        android:name="com.motorola.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission
+        android:name="android.permission.READ_PRIVILEGED_PHONE_STATE" />
+    <!-- Allows application ready for insert content into MyScreen -->
+    <uses-permission
+        android:name="com.motorola.myscreen.permission.ACCESS_MYSCREEN" />
+    <uses-permission
+        android:name="android.permission.CUSTOMIZE_SYSTEM_UI" />
+    <permission
+        android:label="@string/permission_label"
+        android:name="com.motorola.personalize.provider.permission.READ_MODES"
+        android:protectionLevel="privileged|signature"
+        android:description="@string/permission_desc" />
+    <uses-permission
+        android:name="com.motorola.permission.depthwallpaper.BIND_DEPTH_WALLPAPER" />
+    <!-- Allows the app to know what features we have -->
+    <uses-permission
+        android:name="com.motorola.personalize.provider.permission.READ_MODES" />
+    <uses-permission
+        android:name="com.motorola.permission.SECONDARY_WALLPAPER_CHANGED" />
+    <!-- Permite que o app adicione a janela do sistema interno -->
+    <uses-permission
+        android:name="com.motorola.permission.INTERNAL_SYSTEM_WINDOW" />
+    <uses-permission
+        android:name="com.motorola.commandcenter.permission.READ_DATA" />
+    <!-- Permite que o app mostre ou oculte o indicador de impressão digital -->
+    <uses-permission
+        android:name="com.motorola.permission.ACCESS_FOD" />
+    <!-- Permite que o app se conecte a dispositivos Bluetooth pareados -->
+    <uses-permission
+        android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission
+        android:name="com.motorola.cn.deskclock.permission.READ_WORLD_CLOCK" />
+    <!-- Permissão para interagir com aplicativos de Experiências Motorola -->
+    <uses-permission
+        android:name="com.motorola.permission.BIND_EXPERIENCE" />
+    <uses-permission
+        android:name="com.motorola.permission.livewallpaper3.BIND_CUSTOMIZE_SERVICE" />
+    <uses-permission
+        android:name="com.motorola.permission.ACCESS_ACTION_CORE" />
+    <!-- Permite que o app controle a vibração. -->
+    <uses-permission
+        android:name="android.permission.VIBRATE" />
+    <!-- Permite que o app defina o plano de fundo do sistema. -->
+    <uses-permission
+        android:name="android.permission.SET_WALLPAPER" />
+    <uses-permission
+        android:name="android.permission.SET_WALLPAPER_COMPONENT" />
+    <uses-permission
+        android:name="com.motorola.launcher3.permission.READ_SETTINGS" />
+    <permission
+        android:label="@string/permission_settings_label"
+        android:name="com.motorola.personalize.permission.SETTINGS"
+        android:protectionLevel="privileged|signature"
+        android:description="@string/permission_settings_desc" />
+    <!-- Allows apps to change settings in Personalize -->
+    <uses-permission
+        android:name="com.motorola.personalize.permission.SETTINGS" />
+    <queries>
+        <intent>
+            <action
+                android:name="com.motorola.plugin.action.PLUGIN_DISCOVERY" />
+        </intent>
+        <intent>
+            <action
+                android:name="com.motorola.intent.action.AppActionService" />
+        </intent>
+        <package
+            android:name="com.motorola.actioncore" />
+    </queries>
+    <permission
+        android:name="com.motorola.personalize.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:protectionLevel="signature" />
+    <uses-permission
+        android:name="com.motorola.personalize.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+    <application
+        android:label="@string/app_name"
+        android:icon="@mipmap/ic_personalize"
+        android:name="com.motorola.personalize.app.PersonalizeApplication"
+        android:backupAgent="com.motorola.personalize.app.StyleBackupAgent"
+        android:allowBackup="true"
+        android:restoreAnyVersion="true"
+        android:supportsRtl="true"
+        android:requiredForAllUsers="true"
+        android:extractNativeLibs="false"
+        android:resizeableActivity="false"
+        android:directBootAware="true"
+        android:roundIcon="@mipmap/ic_personalize_round"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:usesNonSdkApi="true">
+        <uses-library
+            android:name="moto-checkin"
+            android:required="true" />
+        <uses-library
+            android:name="moto-core_services"
+            android:required="true" />
+        <uses-library
+            android:name="moto-settings"
+            android:required="true" />
+        <provider
+            android:name="androidx.startup.InitializationProvider"
+            android:exported="false"
+            android:authorities="com.motorola.personalize.androidx-startup"
+            android:initOrder="100">
+            <meta-data
+                android:name="com.motorola.personalize.app.startup.KoinInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="com.motorola.personalize.app.startup.LockScreenManagerInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+                android:value="androidx.startup" />
+            <meta-data
+                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+                android:value="androidx.startup" />
+        </provider>
+        <provider
+            android:name="com.motorola.personalize.provider.BackupLockScreenProvider"
+            android:permission="com.motorola.myscreen.permission.ACCESS_MYSCREEN"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.motorola.personalize.provider.lockscreenbackup"
+            android:initOrder="99"
+            android:grantUriPermissions="true" />
+        <provider
+            android:name="com.motorola.personalize.provider.StylesMotoAppProvider"
+            android:permission="com.motorola.personalize.provider.permission.READ_MODES"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.motorola.personalize.provider" />
+        <provider
+            android:name="com.motorola.personalize.provider.PersonalizeSearchIndexablesProvider"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES"
+            android:exported="true"
+            android:multiprocess="true"
+            android:authorities="com.motorola.personalize"
+            android:grantUriPermissions="true">
+            <intent-filter>
+                <action
+                    android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
+            </intent-filter>
+        </provider>
+        <provider
+            android:name="com.motorola.personalize.provider.CustomLockScreenSearchProvider"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES"
+            android:enabled="false"
+            android:exported="true"
+            android:multiprocess="false"
+            android:authorities="com.motorola.personalize.custom"
+            android:grantUriPermissions="true">
+            <intent-filter>
+                <action
+                    android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
+            </intent-filter>
+        </provider>
+        <activity
+            android:theme="@style/MyActionTheme"
+            android:label="My Action"
+            android:name="com.motorola.personalize.myaction.MyActionActivity"
+            android:exported="true"
+            android:taskAffinity=":MyAction"
+            android:clearTaskOnLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTop"
+            android:configChanges="keyboardHidden|orientation"
+            android:finishOnCloseSystemDialogs="true"
+            android:autoRemoveFromRecents="true"
+            android:resizeableActivity="false">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.personalize.MyAction" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/AppTheme"
+            android:name="com.motorola.personalize.app.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="true">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.personalize.action.HOME" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="com.motorola.personalize.action.HOME_MENU" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity-alias
+            android:name="com.motorola.personalize.app.SettingsPreferenceActivity"
+            android:enabled="true"
+            android:exported="true"
+            android:targetActivity="com.motorola.personalize.app.MainActivity">
+            <intent-filter>
+                <action
+                    android:name="com.android.settings.action.EXTRA_SETTINGS" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.group_key"
+                android:value="top_level_personalize_category" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="-27" />
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.homepage" />
+            <meta-data
+                android:name="com.android.settings.icon"
+                android:resource="@drawable/settings_icon" />
+            <meta-data
+                android:name="com.android.settings.title"
+                android:resource="@string/settings_title" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/settings_summary" />
+            <meta-data
+                android:name="com.android.settings.keyhint"
+                android:value="styles" />
+            <meta-data
+                android:name="com.android.settings.profile"
+                android:value="primary_profile_only" />
+            <meta-data
+                android:name="com.android.settings.icon_color_scheme"
+                android:value="orange" />
+            <intent-filter
+                android:priority="2">
+                <action
+                    android:name="com.motorola.personalize.action.SETTING" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name="com.motorola.personalize.app.LaunchActivity"
+            android:enabled="false"
+            android:exported="true"
+            android:targetActivity="com.motorola.personalize.app.MainActivity" />
+        <activity
+            android:theme="@style/StyleActivityTheme"
+            android:name="com.motorola.personalize.app.StylesActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="true">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.personalize.action.STYLES" />
+                <action
+                    android:name="com.motorola.personalize.action.settings.personalize_colors" />
+                <action
+                    android:name="com.motorola.personalize.action.settings.personalize_system_theme" />
+                <action
+                    android:name="com.motorola.personalize.action.settings.personalize_fonts" />
+                <action
+                    android:name="com.motorola.personalize.action.settings.personalize_grid" />
+                <action
+                    android:name="com.motorola.personalize.action.settings.personalize_icon_shape" />
+                <action
+                    android:name="com.motorola.personalize.action.SOUNDS" />
+                <action
+                    android:name="com.motorola.personalize.action.THEMES" />
+                <action
+                    android:name="android.intent.action.MAIN" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/StyleActivityTheme"
+            android:name="com.motorola.personalize.app.theme.ThemeEditActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustNothing"
+            android:resizeableActivity="true" />
+        <activity
+            android:theme="@style/PickerTheme"
+            android:name="com.motorola.personalize.app.sound.RingtonePickerActivity"
+            android:exported="false"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.personalize.action.SOUNDS_SETTING" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/AppTheme"
+            android:name="com.motorola.personalize.app.color.ColorPickerActivity"
+            android:launchMode="singleTask"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="true" />
+        <activity
+            android:theme="@style/Theme.ThemesApp"
+            android:name="com.motorola.personalize.app.IconPacksActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:autoRemoveFromRecents="true"
+            android:resizeableActivity="true">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.personalize.action.ICON_PACK" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:theme="@style/AppTheme.Lockscreen"
+            android:name="com.motorola.personalize.app.lockscreen.LockScreenActivity"
+            android:exported="true"
+            android:taskAffinity=":LockScreen"
+            android:screenOrientation="portrait"
+            android:resizeableActivity="false" />
+        <activity
+            android:name="com.motorola.personalize.app.LockScreenSettingsActivity"
+            android:enabled="false"
+            android:exported="true" />
+        <activity
+            android:theme="@style/AppTheme.LockScreenActivity2"
+            android:name="com.motorola.personalize.app.lockscreen.LockScreenActivity2"
+            android:enabled="true"
+            android:exported="true"
+            android:taskAffinity=":LockScreen"
+            android:launchMode="singleInstance"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.personalize.action.LOCK_SETTINGS" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="com.android.settings.action.EXTRA_SETTINGS" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.lockscreen" />
+            <meta-data
+                android:name="com.android.settings.title"
+                android:resource="@string/lockscreen_settings_option_label" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/lockscreen_setting_summary" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="-12" />
+            <meta-data
+                android:name="com.android.settings.keyhint"
+                android:value="personalize_lock_screen" />
+            <meta-data
+                android:name="com.android.settings.profile"
+                android:value="primary_profile_only" />
+            <intent-filter
+                android:priority="2">
+                <action
+                    android:name="com.motorola.personalize.action.LOCKSCREEN_IN_SETTINGS" />
+                <category
+                    android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+        <service
+            android:name="com.motorola.personalize.plugin.LockScreenPluginService"
+            android:permission="com.motorola.myscreen.permission.ACCESS_MYSCREEN"
+            android:exported="true"
+            android:directBootAware="true">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.plugin.action.PLUGIN_DISCOVERY" />
+            </intent-filter>
+            <meta-data
+                android:name="com.motorola.plugin.provider"
+                android:resource="@xml/lock_screen_plugins" />
+        </service>
+        <service
+            android:name="com.motorola.personalize.appaction.PersonalizeActionService"
+            android:permission="com.motorola.permission.BIND_APP_ACTION_SERVICE"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.intent.action.AppActionService" />
+            </intent-filter>
+            <meta-data
+                android:name="app_action_file"
+                android:resource="@raw/app_actions" />
+        </service>
+        <meta-data
+            android:name="com.motorola.allow_activities_on_small_external_display"
+            android:value="false" />
+        <meta-data
+            android:name="com.motorola.personalize.icon.AppInfoModule"
+            android:value="AppGlideModule" />
+        <meta-data
+            android:name="com.motorola.moto.UI_SUPPORT_VERSION"
+            android:value="5" />
+        <receiver
+            android:name="com.motorola.personalize.app.lockscreen.LockScreenThemeReceiver"
+            android:permission="com.motorola.myscreen.permission.ACCESS_MYSCREEN"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.personalize.intent.action.ENABLE_THEME" />
+                <action
+                    android:name="com.motorola.personalize.intent.action.DISABLE_THEME" />
+            </intent-filter>
+        </receiver>
+        <provider
+            android:name="com.motorola.styles.PersonalizeProvider"
+            android:permission="com.motorola.personalize.permission.SETTINGS"
+            android:enabled="true"
+            android:exported="true"
+            android:authorities="com.motorola.personalize.settings">
+            <intent-filter>
+                <action
+                    android:name="com.motorola.personalize.action.APPLY_FONT" />
+                <action
+                    android:name="com.motorola.personalize.action.APPLY_ICON_PACK" />
+                <action
+                    android:name="com.motorola.personalize.action.APPLY_THEME_PACK" />
+            </intent-filter>
+        </provider>
+        <service
+            android:name="com.motorola.personalize.analysis.CheckInJobService"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            android:enabled="true"
+            android:exported="false" />
+        <uses-library
+            android:name="androidx.window.extensions"
+            android:required="false" />
+        <uses-library
+            android:name="androidx.window.sidecar"
+            android:required="false" />
+        <service
+            android:name="androidx.room.MultiInstanceInvalidationService"
+            android:exported="false"
+            android:directBootAware="true" />
+        <receiver
+            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+            android:permission="android.permission.DUMP"
+            android:enabled="true"
+            android:exported="true"
+            android:directBootAware="false">
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.SKIP_FILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+            </intent-filter>
+            <intent-filter>
+                <action
+                    android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+            </intent-filter>
+        </receiver>
+        <activity
+            android:theme="@style/TrampolineFullScreen"
+            android:name="com.motorola.plugin.sdk.trampoline.TrampolineActivity"
+            android:permission="com.motorola.myscreen.permission.ACCESS_MYSCREEN"
+            android:exported="true"
+            android:clearTaskOnLaunch="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="stateAlwaysHidden" />
+    </application>
+</manifest>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layoutDirection="ltr"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView
+        android:id="@id/card"
+        style="@style/ThemeEditItemCardStyle.Horizon.Land">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+            android:id="@id/bg_view"
+            android:background="@color/sensi_surface_continer"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:scaleType="centerCrop"
+            app:shapeAppearance="@style/roundedShape13" />
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@id/icon"
+                android:layout_width="@dimen/m_40dp"
+                android:layout_height="@dimen/m_40dp" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

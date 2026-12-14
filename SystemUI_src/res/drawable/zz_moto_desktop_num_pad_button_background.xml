@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple
+    android:color="@color/pt_kg_pin_numPadBtn_bg_click"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@id/background">
+        <shape
+            android:shape="oval">
+            <solid
+                android:color="@color/pt_kg_pin_numPadBtn_bg_normal" />
+        </shape>
+    </item>
+</ripple>

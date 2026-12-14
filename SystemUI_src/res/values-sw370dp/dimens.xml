@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="modern_qs_media_progress_bar_width">160.0dip</dimen>
+</resources>

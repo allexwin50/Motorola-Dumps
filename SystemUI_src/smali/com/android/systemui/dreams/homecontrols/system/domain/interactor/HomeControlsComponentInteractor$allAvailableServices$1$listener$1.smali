@@ -1,0 +1,22 @@
+.class public final Lcom/android/systemui/dreams/homecontrols/system/domain/interactor/HomeControlsComponentInteractor$allAvailableServices$1$listener$1;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Lcom/android/systemui/controls/management/ControlsListingController$ControlsListingCallback;
+
+
+# instance fields
+.field public synthetic $$this$conflatedCallbackFlow:Lkotlinx/coroutines/channels/ProducerCoroutine;
+
+
+# virtual methods
+.method public final onServicesUpdated(Ljava/util/List;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/systemui/dreams/homecontrols/system/domain/interactor/HomeControlsComponentInteractor$allAvailableServices$1$listener$1;->$$this$conflatedCallbackFlow:Lkotlinx/coroutines/channels/ProducerCoroutine;
+
+    invoke-virtual {p0, p1}, Lkotlinx/coroutines/channels/ProducerCoroutine;->trySend-JP2dKIU(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method

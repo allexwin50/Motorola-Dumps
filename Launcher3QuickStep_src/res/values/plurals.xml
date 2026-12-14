@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="items_removed">
+        <item quantity="other">@string/items_removed</item>
+        <item quantity="one">@string/item_removed</item>
+    </plurals>
+    <plurals name="num_items_selected">
+        <item quantity="other">%1$d items selected</item>
+        <item quantity="one">%1$d item selected</item>
+    </plurals>
+</resources>

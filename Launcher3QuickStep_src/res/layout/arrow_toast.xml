@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:id="@id/tooltip_container"
+        android:background="@drawable/arrow_toast_rounded_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:elevation="@dimen/arrow_toast_elevation"
+        android:paddingHorizontal="16.0dip"
+        android:paddingVertical="8.0dip">
+        <TextView
+            android:textSize="@dimen/create_folder_tip_text_size"
+            android:textColor="@color/moto_accents_on_primary"
+            android:gravity="start"
+            android:layout_gravity="center_vertical"
+            android:id="@id/text"
+            android:paddingTop="8.0dip"
+            android:paddingBottom="8.0dip"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0"
+            android:lineHeight="16.0dip"
+            android:textFontWeight="400" />
+        <ImageView
+            android:layout_gravity="top"
+            android:id="@id/dismiss"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:layout_width="@dimen/create_folder_dismiss_btn_width"
+            android:layout_height="@dimen/create_folder_dismiss_btn_height"
+            android:layout_marginTop="12.0dip"
+            android:src="@drawable/ic_tip_view_remove_no_shadow"
+            android:contentDescription="@string/accessibility_close"
+            android:layout_marginStart="8.0dip"
+            app:tint="@color/moto_accents_on_primary" />
+    </LinearLayout>
+    <View
+        android:id="@id/arrow"
+        android:layout_width="@dimen/create_folder_tip_arrow_width"
+        android:layout_height="@dimen/create_folder_tip_arrow_height"
+        android:elevation="@dimen/arrow_toast_elevation" />
+</merge>

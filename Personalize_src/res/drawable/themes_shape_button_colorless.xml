@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple
+    android:color="?android:colorAccent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@android:id/mask">
+        <shape>
+            <solid
+                android:color="@color/style_list_container_bg_color" />
+            <corners
+                android:radius="@dimen/m_25dp" />
+            <padding
+                android:left="@dimen/m_2dp"
+                android:top="@dimen/m_2dp"
+                android:right="@dimen/m_2dp"
+                android:bottom="@dimen/m_2dp" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid
+                android:color="@color/style_list_container_bg_color" />
+            <corners
+                android:radius="@dimen/m_25dp" />
+            <padding
+                android:left="@dimen/m_2dp"
+                android:top="@dimen/m_2dp"
+                android:right="@dimen/m_2dp"
+                android:bottom="@dimen/m_2dp" />
+        </shape>
+    </item>
+</ripple>

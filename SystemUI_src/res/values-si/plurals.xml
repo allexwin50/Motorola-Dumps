@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">දින %dකට පෙර</item>
+        <item quantity="one">දින %dකට පෙර</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">මිනි %dකට පෙර</item>
+        <item quantity="one">මිනි %dකට පෙර</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">වසර %dකට පෙර</item>
+        <item quantity="one">වසර %dකට පෙර</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">වැරදි SIM %1$s PIN කේතයකි, ඔබට උත්සාහයන් %2$dක් ඉතිරිව ඇත.</item>
+        <item quantity="one">වැරදි SIM %1$s PIN කේතයකි, ඔබේ උපාංගය අගුළු ඇරීමට SIM PUK කේතය ආදානය කිරීමට පෙර ඔබට ඉතිරි උත්සාහයන් %2$dක් ඇත.</item>
+    </plurals>
+</resources>

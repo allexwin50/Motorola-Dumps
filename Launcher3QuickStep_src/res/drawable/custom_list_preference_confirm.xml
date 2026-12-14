@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    android:shape="rectangle"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid
+        android:color="@color/custom_list_preference_confirm_bg" />
+    <size
+        android:height="@dimen/custom_list_preference_cancel_height"
+        android:width="@dimen/custom_list_preference_cancel_width" />
+    <corners
+        android:radius="100.0dip" />
+</shape>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="48.0dip"
+    android:layout_weight="1.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textAppearance="@style/TextAppearance.ScreenRecord.SwitchLabel"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/screenrecord_audio_label" />
+    <TextView
+        android:textAppearance="?android:textAppearanceSmall"
+        android:textSize="14.0sp"
+        android:textColor="@color/materialColorOnSurfaceVariant"
+        android:id="@id/screen_recording_dialog_source_text"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="variable-body-medium" />
+</LinearLayout>

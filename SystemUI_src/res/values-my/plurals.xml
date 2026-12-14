@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">ပြီးခဲ့သော %d ရက်</item>
+        <item quantity="one">ပြီးခဲ့သော %d ရက်</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">ပြီးခဲ့သော %d မိနစ်</item>
+        <item quantity="one">ပြီးခဲ့သော %d မိနစ်</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">ပြီးခဲ့သော %d နှစ်</item>
+        <item quantity="one">ပြီးခဲ့သော %d နှစ်</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">SIM %1$s PIN ကုဒ် မမှန်ကန်ပါ၊ သင့်တွင် %2$d ကြိုးပမ်းမှုများ ကျန်ရှိနေပါသည်။</item>
+    </plurals>
+</resources>

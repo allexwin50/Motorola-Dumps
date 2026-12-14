@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.lockscreen.ShowMoreButton
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:src="@drawable/zz_moto_ic_keyguard_show_more"
+    android:scaleType="fitXY"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    android:title="@string/status_bar_setting_title"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:sysui="http://schemas.android.com/apk/res-auto">
+    <SwitchPreference
+        android:title="@string/battery_percentage"
+        android:key="battery_pct" />
+    <SwitchPreference
+        android:title="@string/internet_speed_title"
+        android:key="internet_speed" />
+    <SwitchPreference
+        android:title="@string/show_notification_icons_title"
+        android:key="notification_icons" />
+    <SwitchPreference
+        android:title="@string/show_clock_seconds_title"
+        android:key="clock_seconds" />
+    <Preference
+        android:title="@string/system_icons_title"
+        android:key="system_icons"
+        android:summary="@string/system_icons_summary"
+        android:fragment="com.motorola.systemui.statusbar.settings.SystemIconsSettingFragment" />
+</PreferenceScreen>

@@ -1,0 +1,54 @@
+.class public final Lcom/android/systemui/keyguard/ui/composable/elements/AmbientIndicationAreaProvider;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Lcom/android/systemui/plugins/keyguard/ui/composable/elements/LockscreenElementProvider;
+
+
+# instance fields
+.field public final context:Landroid/content/Context;
+
+.field public final elements$delegate:Lkotlin/Lazy;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/systemui/keyguard/ui/composable/elements/AmbientIndicationAreaProvider;->context:Landroid/content/Context;
+
+    new-instance p1, Lcom/android/systemui/keyguard/ui/composable/elements/AmbientIndicationAreaProvider$$ExternalSyntheticLambda0;
+
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p0, p1, Lcom/android/systemui/keyguard/ui/composable/elements/AmbientIndicationAreaProvider$$ExternalSyntheticLambda0;->f$0:Lcom/android/systemui/keyguard/ui/composable/elements/AmbientIndicationAreaProvider;
+
+    invoke-static {}, Ljava/lang/invoke/VarHandle;->storeStoreFence()V
+
+    invoke-static {p1}, Lkotlin/LazyKt__LazyJVMKt;->lazy(Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/systemui/keyguard/ui/composable/elements/AmbientIndicationAreaProvider;->elements$delegate:Lkotlin/Lazy;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getElements()Ljava/util/List;
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/systemui/keyguard/ui/composable/elements/AmbientIndicationAreaProvider;->elements$delegate:Lkotlin/Lazy;
+
+    invoke-interface {p0}, Lkotlin/Lazy;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/util/List;
+
+    return-object p0
+.end method

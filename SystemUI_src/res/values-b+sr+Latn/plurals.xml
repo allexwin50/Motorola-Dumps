@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">Pre %d dana</item>
+        <item quantity="one">Pre %d dan</item>
+        <item quantity="few">Pre %d dana</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">Pre %d min</item>
+        <item quantity="one">Pre %d min</item>
+        <item quantity="few">Pre %d min</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">Pre %d god</item>
+        <item quantity="one">Pre %d god</item>
+        <item quantity="few">Pre %d god</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Netačan PIN kôd za SIM %1$s. Imate još %2$d pokušaja.</item>
+        <item quantity="one">Netačan PIN kôd za SIM %1$s, imate još %2$d pokušaja pre nego što bude potrebno da unesete SIM PUK kôd da biste otključali uređaj.</item>
+        <item quantity="few">Netačan PIN kôd za SIM %1$s. Imate još %2$d pokušaja.</item>
+    </plurals>
+</resources>

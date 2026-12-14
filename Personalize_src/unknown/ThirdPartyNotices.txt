@@ -1,0 +1,11 @@
+Third-Party Software for ActionCore (aar)
+
+The following 3rd-party software packages may be used by or distributed with ActionCore aar package. Any information relevant to third-party vendors listed below are collected using common, reasonable means.
+
+Date generated: 2025-3-5
+Revision ID: f1adaf42c719a2141cc23fcb6f85469eb561482f
+FOSSA: https://fossa.mot.com/projects/custom%2b1%2fActionCore/refs/branch/bv/f1adaf42c719a2141cc23fcb6f85469eb561482f
+LaunchCal: https://idart.mot.com/browse/LCFRTEDOSS-435
+--------------------------------------------------------------------------------
+LICENSE: Motorola Mobility LLC Confidential and Restricted
+--------------------------------------------------------------------------------

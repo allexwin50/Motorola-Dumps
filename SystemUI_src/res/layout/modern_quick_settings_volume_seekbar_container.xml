@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.prc.volume.VolumeSliderView
+    android:layout_gravity="center"
+    android:id="@id/volume_slider_container"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:contentDescription="@string/accessibility_brightness"
+    android:importantForAccessibility="no"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.motorola.systemui.modern.ModernToggleSeekBar
+        android:layout_gravity="center"
+        android:id="@id/slider_volume"
+        android:background="@null"
+        android:layout_width="@dimen/modern_brightness_seekbar_height"
+        android:layout_height="wrap_content"
+        android:progressDrawable="@drawable/modern_volume_progress_drawable"
+        android:thumb="@null"
+        android:rotation="270.0"
+        android:paddingStart="0.0dip"
+        android:paddingEnd="0.0dip"
+        android:splitTrack="false" />
+    <com.motorola.systemui.modern.ModernSeekBarButton
+        android:layout_gravity="center_horizontal"
+        android:id="@id/volume_type"
+        android:layout_width="@dimen/modern_qs_seekbar_icon_size"
+        android:layout_height="@dimen/modern_qs_seekbar_icon_size"
+        android:layout_marginTop="@dimen/modern_qs_seekbar_icon_top"
+        app:lottie_autoPlay="false"
+        app:lottie_loop="false"
+        app:lottie_rawRes="@raw/volume_normal" />
+</com.motorola.systemui.prc.volume.VolumeSliderView>

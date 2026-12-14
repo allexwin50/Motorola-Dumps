@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@drawable/golden_lock_replace_dialog_bg"
+    android:paddingTop="24.0dip"
+    android:paddingBottom="15.0dip"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingStart="16.0dip"
+    android:paddingEnd="16.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textSize="24.0sp"
+        android:textColor="@color/overview_action_replace_app_title_color"
+        android:id="@id/golden_lock_replace_dialog_title"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/golden_lock_replace_dialog_title"
+        android:lineHeight="32.0dip"
+        android:textFontWeight="700" />
+    <TextView
+        android:textSize="14.0sp"
+        android:textColor="@color/overview_action_replace_app_title_color"
+        android:id="@id/golden_lock_replace_dialog_message"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8.0dip"
+        android:lineSpacingExtra="2.0dip"
+        android:lineHeight="20.0dip" />
+    <Button
+        android:textSize="14.0sp"
+        android:textColor="@color/golden_lock_replace_confirm_bg_text_color"
+        android:id="@id/golden_lock_replace_dialog_confirm"
+        android:background="@drawable/golden_lock_replace_confirm_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="40.0dip"
+        android:layout_marginTop="24.0dip"
+        android:text="@string/golden_lock_replace_dialog_confirm"
+        android:textAllCaps="false"
+        android:textFontWeight="700" />
+    <Button
+        android:textSize="14.0sp"
+        android:textColor="@color/golden_lock_replace_dialog_cancel_text_color"
+        android:id="@id/golden_lock_replace_dialog_cancel"
+        android:background="@drawable/golden_lock_replace_cancel_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="40.0dip"
+        android:layout_marginTop="12.0dip"
+        android:text="@string/golden_lock_replace_dialog_cancel"
+        android:textAllCaps="false"
+        android:textFontWeight="700" />
+</LinearLayout>

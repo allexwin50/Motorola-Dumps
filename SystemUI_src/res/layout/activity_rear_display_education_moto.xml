@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="@color/zz_moto_rear_display_background_dark"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/zz_moto_rear_display_cardView_margin_top"
+        app:cardBackgroundColor="#ff000000"
+        app:cardCornerRadius="5.0dip"
+        app:cardElevation="0.0dip">
+        <com.android.systemui.reardisplay.RearDisplayEducationLottieViewWrapper
+            android:layout_gravity="center"
+            android:id="@id/rear_display_folded_animation"
+            android:layout_width="@dimen/zz_moto_rear_display_animation_width"
+            android:layout_height="@dimen/zz_moto_rear_display_animation_height"
+            android:scaleType="fitXY"
+            android:contentDescription="@string/rear_display_accessibility_folded_animation"
+            android:importantForAccessibility="no"
+            app:lottie_autoPlay="true"
+            app:lottie_rawRes="@raw/rear_display_folded_moto"
+            app:lottie_repeatMode="reverse" />
+    </androidx.cardview.widget.CardView>
+    <FrameLayout
+        android:paddingBottom="@dimen/zz_moto_rear_display_bottom_padding"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:layout_marginTop="@dimen/zz_moto_rear_display_text_margin_top"
+        android:layout_weight="1.0">
+        <TextView
+            android:textSize="19.0sp"
+            android:textColor="#ffded9d4"
+            android:gravity="center|top"
+            android:layout_gravity="center|top"
+            android:layout_width="@dimen/zz_moto_rear_display_text_width"
+            android:layout_height="wrap_content"
+            android:text="@string/zz_moto_rear_display_folded_description"
+            android:translationY="-1.2399902sp"
+            android:fontFamily="Rookery-new"
+            android:textFontWeight="400" />
+        <Button
+            android:textSize="14.0sp"
+            android:textColor="#fffbf9f7"
+            android:layout_gravity="bottom|center"
+            android:id="@id/cancel_button"
+            android:background="@drawable/rear_display_button_background_moto"
+            android:layout_width="@dimen/zz_moto_rear_display_button_width"
+            android:layout_height="48.0dip"
+            android:text="@string/cancel"
+            android:textFontWeight="700" />
+    </FrameLayout>
+</LinearLayout>

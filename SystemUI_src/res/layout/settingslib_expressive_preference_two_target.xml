@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.settingslib.widget.DrawableStateLinearLayout
+    android:theme="?expressiveTwoTargetPreferenceTheme"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    style="?expressiveTwoTargetPreferenceRootStyle"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:filterTouchesWhenObscured="false">
+        <include
+            layout="@layout/settingslib_expressive_preference_icon_frame" />
+        <RelativeLayout
+            android:filterTouchesWhenObscured="false"
+            style="?expressivePreferenceTextFrameStyle">
+            <TextView
+                android:id="@android:id/title"
+                style="?expressivePreferenceTextFrameTitleStyle" />
+            <include
+                android:id="@id/layout_bt_codec_summary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@android:id/title"
+                android:layout_alignStart="@android:id/title"
+                layout="@layout/preference_bt_codec_summary" />
+            <TextView
+                android:id="@android:id/summary"
+                android:layout_below="@id/layout_bt_codec_summary"
+                style="?expressivePreferenceTextFrameSummaryStyle" />
+        </RelativeLayout>
+        <include
+            layout="@layout/settingslib_expressive_two_target_divider" />
+        <LinearLayout
+            android:id="@android:id/widget_frame"
+            style="?expressiveTwoTargetPreferenceWidgetFrameStyle" />
+        <include
+            layout="@layout/zz_moto_settingslib_expressive_chevron" />
+    </LinearLayout>
+    <include
+        layout="@layout/settingslib_expressive_preference_footer" />
+</com.android.settingslib.widget.DrawableStateLinearLayout>

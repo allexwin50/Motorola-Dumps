@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="fastmemo_arrow_margin_horizontal">34.139984dip</dimen>
+    <dimen name="fastmemo_camera_memo_margin_bottom">288.33594dip</dimen>
+    <dimen name="fastmemo_camera_memo_margin_bottom_expanded">325.96875dip</dimen>
+    <dimen name="fastmemo_memo_icon_size">31.789978dip</dimen>
+    <dimen name="fastmemo_memo_info_margin_top">482.60938dip</dimen>
+    <dimen name="fastmemo_memo_info_text_size">21.199982dip</dimen>
+    <dimen name="fastmemo_memo_margin_expanded">76.47998dip</dimen>
+    <dimen name="fastmemo_memo_present_margin_top">529.875dip</dimen>
+    <dimen name="fastmemo_memo_present_size">95.359985dip</dimen>
+    <dimen name="fastmemo_side_bar_height">127.16998dip</dimen>
+    <dimen name="fastmemo_side_bar_margin_bottom">209.53998dip</dimen>
+    <dimen name="fastmemo_side_bar_width">3.5299988dip</dimen>
+    <dimen name="fastmemo_text_memo_margin_bottom">224.82dip</dimen>
+    <dimen name="fastmemo_text_memo_margin_bottom_expanded">188.4dip</dimen>
+    <dimen name="fastmemo_voice_memo_margin_bottom">256.60938dip</dimen>
+    <dimen name="fastmemo_voice_memo_margin_horizontal">82.42999dip</dimen>
+    <dimen name="ffl_circle_launcher_center_circle_size">17.659973dip</dimen>
+    <dimen name="ffl_circle_launcher_icon_margin">54.139984dip</dimen>
+    <dimen name="ffl_circle_launcher_icon_size">68.26999dip</dimen>
+    <dimen name="ffl_circle_launcher_inner_radius">76.98999dip</dimen>
+    <dimen name="ffl_circle_launcher_margin_top">438.4297dip</dimen>
+    <dimen name="ffl_circle_launcher_outer_radius">268.64844dip</dimen>
+    <dimen name="ffl_circle_launcher_size">308.65625dip</dimen>
+    <dimen name="ffl_toast_margin_bottom">78.94998dip</dimen>
+    <dimen name="ffl_toast_padding">14.129974dip</dimen>
+</resources>

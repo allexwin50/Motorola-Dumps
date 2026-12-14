@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Whakaatu ōrautanga i ngā wā katoa</item>
+        <item>Whakaaturia te ōrautanga ina whakahiko (taunoa)</item>
+        <item>Kaua e whakaatu i tēnei ata</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Whakaatu hāora, meneti, me ngā hēkona</item>
+        <item>Whakaatu i ngā hāora me ngā meneti (taunoa)</item>
+        <item>Kaua e whakaatu i tēnei ata</item>
+    </string-array>
+    <string-array name="hearing_device_input_routing_options">
+        <item>Uruoro āwhina whakarongo</item>
+        <item>Te uruoro o tēnei waea</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>Papatopenga</item>
+        <item>Waehere kī</item>
+        <item>Huri whakaū, pūwhakawhiti papapātuhi</item>
+        <item>Kore</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Pūnoa</item>
+        <item>Kiatoto</item>
+        <item>Whakawhirinaki-mauī</item>
+        <item>Whakawhirinaki-matau</item>
+    </string-array>
+    <string-array name="tile_states_airplane">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_alarm">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_battery">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_bt">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_cameratoggle">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_cast">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_cell">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_color_correction">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_controls">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_dark">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_desktopeffects">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_dnd">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_flashlight">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_font_scaling">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_hearing_devices">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_hotspot">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_internet">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_inversion">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_location">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_mictoggle">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_modes_dnd">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_night">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_notes">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_onehanded">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_qr_code_scanner">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_record_issue">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_reduce_brightness">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_reverse">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_rotation">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_saver">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_screenrecord">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_wallet">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_wifi">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="tile_states_work">
+        <item>Kore wātea</item>
+        <item>Whakaweto</item>
+        <item>Whakakā</item>
+    </string-array>
+    <string-array name="wifitrackerlib_wifi_status">
+        <item></item>
+        <item>Karapa…</item>
+        <item>Hono ana…</item>
+        <item>Whakamotuhēhē ana…</item>
+        <item>Kei te whiwhi IP address…</item>
+        <item>Kua tūhonoa</item>
+        <item>Kua Tārewatia</item>
+        <item>Momotu ana…</item>
+        <item>Kua momotu</item>
+        <item>Kāore i momoho</item>
+        <item>Kua Āraia</item>
+        <item>Kei te karo i te tūhononga rawakore</item>
+    </string-array>
+</resources>

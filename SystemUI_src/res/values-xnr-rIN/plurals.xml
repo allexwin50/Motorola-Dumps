@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">गलत सिम %1$s पिन कोड, तोहां ला %2$d कोशिशां बचियां हन्‍</item>
+        <item quantity="one">गलत सिम %1$s पिन कोड, तोहांदे उपकरणे जो अनलॉक करणे तांए सिम पीयूके कोड पाणे ते पैले तोहां ला %2$d कोशिशां बचियां हन्।</item>
+    </plurals>
+</resources>

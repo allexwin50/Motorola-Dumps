@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.taskbar.allapps.TaskbarAllAppsSlideInView
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_marginHorizontal="@dimen/taskbar_all_apps_margin_horizontal"
+    android:accessibilityPaneTitle="@string/all_apps_label"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="32.0dip"
+        app:cardPreventCornerOverlap="false">
+        <include
+            android:id="@id/apps_view"
+            layout="@layout/taskbar_all_apps" />
+    </androidx.cardview.widget.CardView>
+</com.android.launcher3.taskbar.allapps.TaskbarAllAppsSlideInView>

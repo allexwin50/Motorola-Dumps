@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.systemui.charging.ChargingBackgroundSurfaceView
+        android:id="@id/background_surface_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <include
+        layout="@layout/zz_moto_normal_charging" />
+    <include
+        layout="@layout/zz_moto_wireless_turbo_charging" />
+    <include
+        layout="@layout/zz_moto_wireless_super_charging" />
+    <FrameLayout
+        android:layout_gravity="start|bottom|center"
+        android:id="@id/iv_speed_btn"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/charging_button_vertical_bottom"
+        android:layout_marginStart="@dimen/charging_button_horizontal_margin"
+        style="@style/ChargingButtonParent">
+        <ImageView
+            android:background="@drawable/zz_moto_charging_btn_bg"
+            android:src="@drawable/zz_moto_charging_fan_selector"
+            style="@style/ChargingButton" />
+    </FrameLayout>
+    <FrameLayout
+        android:layout_gravity="end|bottom|center"
+        android:id="@id/iv_light_btn"
+        android:visibility="gone"
+        android:layout_marginBottom="@dimen/charging_button_vertical_bottom"
+        android:layout_marginEnd="@dimen/charging_button_horizontal_margin"
+        style="@style/ChargingButtonParent">
+        <ImageView
+            android:background="@drawable/zz_moto_charging_btn_bg"
+            android:src="@drawable/zz_moto_charging_light_selector"
+            style="@style/ChargingButton" />
+    </FrameLayout>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:layout_gravity="bottom|center"
+        android:orientation="vertical"
+        android:id="@id/night_mode_layout"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <FrameLayout
+            android:id="@id/iv_settings_btn"
+            style="@style/ChargingButtonParent">
+            <ImageView
+                android:background="@drawable/zz_moto_charging_btn_bg"
+                android:src="@drawable/zz_moto_ic_charging_setting"
+                style="@style/ChargingButton" />
+        </FrameLayout>
+        <TextView
+            android:textSize="@dimen/wireless_charging_night_mode_tip_text_size"
+            android:textColor="@color/wireless_charging_night_mode_tip_text_color"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:id="@id/night_mode_tip"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/wireless_charging_night_mode_tip"
+            android:paddingHorizontal="@dimen/wireless_charging_night_mode_tip_horizontal_padding" />
+    </LinearLayout>
+    <TextView
+        android:id="@id/wireless_charging_tip"
+        style="@style/wireless_charging_tip" />
+</merge>

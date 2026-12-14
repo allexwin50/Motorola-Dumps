@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:tag="layout/layout_ls_widget_0"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/m_84dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_gravity="center"
+        android:id="@id/exhibition_rv"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:overScrollMode="never" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_gravity="center"
+        android:id="@id/edit_rv"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:overScrollMode="never" />
+</FrameLayout>

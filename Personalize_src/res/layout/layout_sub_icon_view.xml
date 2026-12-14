@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.imageview.ShapeableImageView
+    android:padding="@dimen/m_1dp"
+    android:layout_width="@dimen/my_action_icon_pack_icon_size"
+    android:layout_height="@dimen/my_action_icon_pack_icon_size"
+    app:shapeAppearance="@style/CircleShapeImageViewStyle"
+    app:strokeColor="#33000000"
+    app:strokeWidth="@dimen/m_1dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" />

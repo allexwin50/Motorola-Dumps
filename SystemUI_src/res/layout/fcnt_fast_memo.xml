@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_gravity="top"
+    android:id="@id/fcnt_fast_memo_layout"
+    android:visibility="gone"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:sysui="http://schemas.android.com/apk/res-auto">
+    <com.android.systemui.scrim.ScrimView
+        android:id="@id/scrim_memo"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:alpha="0.0"
+        android:importantForAccessibility="no"
+        sysui:ignoreRightInset="true" />
+    <TextView
+        android:textSize="@dimen/fastmemo_memo_info_text_size"
+        android:textColor="@android:color/white"
+        android:gravity="center_vertical"
+        android:layout_gravity="center|top"
+        android:id="@id/memo_info"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/fastmemo_memo_info_margin_top"
+        android:text=""
+        android:singleLine="true" />
+    <ImageView
+        android:layout_gravity="center|top"
+        android:id="@id/memo_present"
+        android:layout_width="@dimen/fastmemo_memo_present_size"
+        android:layout_height="@dimen/fastmemo_memo_present_size"
+        android:layout_marginTop="@dimen/fastmemo_memo_present_margin_top"
+        android:scaleType="fitXY" />
+    <FrameLayout
+        android:layout_gravity="end"
+        android:id="@id/memo_icon_container_right"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <com.fcnt.mobile_phone.fastmemo.FcntFastMemoIcon
+            android:layout_gravity="end|bottom|center"
+            android:id="@id/memo_icon_right"
+            android:background="@drawable/fcnt_ic_lock_fastmemo"
+            android:layout_width="@dimen/fastmemo_memo_icon_size"
+            android:layout_height="@dimen/fastmemo_memo_icon_size"
+            android:layout_marginBottom="@dimen/fastmemo_voice_memo_margin_bottom"
+            android:scaleType="fitXY"
+            android:layout_marginEnd="@dimen/fastmemo_side_bar_width" />
+        <ImageView
+            android:layout_gravity="end|bottom|center"
+            android:id="@id/side_bar_right"
+            android:background="@drawable/fcnt_ic_bar_slide"
+            android:layout_width="@dimen/fastmemo_side_bar_width"
+            android:layout_height="@dimen/fastmemo_side_bar_height"
+            android:layout_marginBottom="@dimen/fastmemo_side_bar_margin_bottom"
+            android:scaleType="fitXY" />
+        <ImageView
+            android:layout_gravity="end|bottom|center"
+            android:id="@id/arrow_right"
+            android:background="@drawable/fcnt_ic_lock_arrow_left"
+            android:layout_width="@dimen/fastmemo_memo_icon_size"
+            android:layout_height="@dimen/fastmemo_memo_icon_size"
+            android:layout_marginBottom="@dimen/fastmemo_voice_memo_margin_bottom"
+            android:scaleType="fitXY"
+            android:layout_marginEnd="@dimen/fastmemo_arrow_margin_horizontal" />
+        <ImageView
+            android:layout_gravity="end|bottom|center"
+            android:id="@id/camera_memo_right"
+            android:background="@drawable/fcnt_ic_lock_cameramemo"
+            android:layout_width="@dimen/fastmemo_memo_icon_size"
+            android:layout_height="@dimen/fastmemo_memo_icon_size"
+            android:layout_marginBottom="@dimen/fastmemo_camera_memo_margin_bottom"
+            android:scaleType="fitXY"
+            android:layout_marginEnd="@dimen/fastmemo_side_bar_width" />
+        <ImageView
+            android:layout_gravity="end|bottom|center"
+            android:id="@id/text_memo_right"
+            android:background="@drawable/fcnt_ic_lock_textmemo"
+            android:layout_width="@dimen/fastmemo_memo_icon_size"
+            android:layout_height="@dimen/fastmemo_memo_icon_size"
+            android:layout_marginBottom="@dimen/fastmemo_text_memo_margin_bottom"
+            android:scaleType="fitXY"
+            android:layout_marginEnd="@dimen/fastmemo_side_bar_width" />
+        <ImageView
+            android:layout_gravity="end|bottom|center"
+            android:id="@id/voice_memo_right"
+            android:background="@drawable/fcnt_ic_lock_voicememo"
+            android:layout_width="@dimen/fastmemo_memo_icon_size"
+            android:layout_height="@dimen/fastmemo_memo_icon_size"
+            android:layout_marginBottom="@dimen/fastmemo_voice_memo_margin_bottom"
+            android:scaleType="fitXY"
+            android:layout_marginEnd="@dimen/fastmemo_voice_memo_margin_horizontal" />
+    </FrameLayout>
+    <FrameLayout
+        android:layout_gravity="start"
+        android:id="@id/memo_icon_container_left"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <com.fcnt.mobile_phone.fastmemo.FcntFastMemoIcon
+            android:layout_gravity="start|bottom|center"
+            android:id="@id/memo_icon_left"
+            android:background="@drawable/fcnt_ic_lock_fastmemo"
+            android:layout_width="@dimen/fastmemo_memo_icon_size"
+            android:layout_height="@dimen/fastmemo_memo_icon_size"
+            android:layout_marginBottom="@dimen/fastmemo_voice_memo_margin_bottom"
+            android:scaleType="fitXY"
+            android:layout_marginStart="@dimen/fastmemo_side_bar_width" />
+        <ImageView
+            android:layout_gravity="start|bottom|center"
+            android:id="@id/side_bar_left"
+            android:background="@drawable/fcnt_ic_bar_slide"
+            android:layout_width="@dimen/fastmemo_side_bar_width"
+            android:layout_height="@dimen/fastmemo_side_bar_height"
+            android:layout_marginBottom="@dimen/fastmemo_side_bar_margin_bottom"
+            android:scaleType="fitXY" />
+        <ImageView
+            android:layout_gravity="start|bottom|center"
+            android:id="@id/arrow_left"
+            android:background="@drawable/fcnt_ic_lock_arrow_right"
+            android:layout_width="@dimen/fastmemo_memo_icon_size"
+            android:layout_height="@dimen/fastmemo_memo_icon_size"
+            android:layout_marginBottom="@dimen/fastmemo_voice_memo_margin_bottom"
+            android:scaleType="fitXY"
+            android:layout_marginStart="@dimen/fastmemo_arrow_margin_horizontal" />
+        <ImageView
+            android:layout_gravity="start|bottom|center"
+            android:id="@id/camera_memo_left"
+            android:background="@drawable/fcnt_ic_lock_cameramemo"
+            android:layout_width="@dimen/fastmemo_memo_icon_size"
+            android:layout_height="@dimen/fastmemo_memo_icon_size"
+            android:layout_marginBottom="@dimen/fastmemo_camera_memo_margin_bottom"
+            android:scaleType="fitXY"
+            android:layout_marginStart="@dimen/fastmemo_side_bar_width" />
+        <ImageView
+            android:layout_gravity="start|bottom|center"
+            android:id="@id/text_memo_left"
+            android:background="@drawable/fcnt_ic_lock_textmemo"
+            android:layout_width="@dimen/fastmemo_memo_icon_size"
+            android:layout_height="@dimen/fastmemo_memo_icon_size"
+            android:layout_marginBottom="@dimen/fastmemo_text_memo_margin_bottom"
+            android:scaleType="fitXY"
+            android:layout_marginStart="@dimen/fastmemo_side_bar_width" />
+        <ImageView
+            android:layout_gravity="start|bottom|center"
+            android:id="@id/voice_memo_left"
+            android:background="@drawable/fcnt_ic_lock_voicememo"
+            android:layout_width="@dimen/fastmemo_memo_icon_size"
+            android:layout_height="@dimen/fastmemo_memo_icon_size"
+            android:layout_marginBottom="@dimen/fastmemo_voice_memo_margin_bottom"
+            android:scaleType="fitXY"
+            android:layout_marginStart="@dimen/fastmemo_voice_memo_margin_horizontal" />
+    </FrameLayout>
+</FrameLayout>

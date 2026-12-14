@@ -1,0 +1,59 @@
+.class public final synthetic Lcom/android/wm/shell/bubbles/animation/PhysicsAnimationLayout$PhysicsPropertyAnimator$$ExternalSyntheticLambda2;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public synthetic f$0:Landroidx/dynamicanimation/animation/SpringForce;
+
+.field public synthetic f$1:F
+
+.field public synthetic f$2:F
+
+.field public synthetic f$3:F
+
+.field public synthetic f$4:Landroidx/dynamicanimation/animation/SpringAnimation;
+
+.field public synthetic f$5:F
+
+
+# virtual methods
+.method public final run()V
+    .locals 5
+
+    iget-object v0, p0, Lcom/android/wm/shell/bubbles/animation/PhysicsAnimationLayout$PhysicsPropertyAnimator$$ExternalSyntheticLambda2;->f$0:Landroidx/dynamicanimation/animation/SpringForce;
+
+    iget v1, p0, Lcom/android/wm/shell/bubbles/animation/PhysicsAnimationLayout$PhysicsPropertyAnimator$$ExternalSyntheticLambda2;->f$1:F
+
+    iget v2, p0, Lcom/android/wm/shell/bubbles/animation/PhysicsAnimationLayout$PhysicsPropertyAnimator$$ExternalSyntheticLambda2;->f$2:F
+
+    iget v3, p0, Lcom/android/wm/shell/bubbles/animation/PhysicsAnimationLayout$PhysicsPropertyAnimator$$ExternalSyntheticLambda2;->f$3:F
+
+    iget-object v4, p0, Lcom/android/wm/shell/bubbles/animation/PhysicsAnimationLayout$PhysicsPropertyAnimator$$ExternalSyntheticLambda2;->f$4:Landroidx/dynamicanimation/animation/SpringAnimation;
+
+    iget p0, p0, Lcom/android/wm/shell/bubbles/animation/PhysicsAnimationLayout$PhysicsPropertyAnimator$$ExternalSyntheticLambda2;->f$5:F
+
+    invoke-virtual {v0, v1}, Landroidx/dynamicanimation/animation/SpringForce;->setStiffness(F)V
+
+    invoke-virtual {v0, v2}, Landroidx/dynamicanimation/animation/SpringForce;->setDampingRatio(F)V
+
+    const v1, -0x800001
+
+    cmpl-float v1, v3, v1
+
+    if-lez v1, :cond_0
+
+    iput v3, v4, Landroidx/dynamicanimation/animation/DynamicAnimation;->mVelocity:F
+
+    :cond_0
+    float-to-double v1, p0
+
+    iput-wide v1, v0, Landroidx/dynamicanimation/animation/SpringForce;->mFinalPosition:D
+
+    invoke-virtual {v4}, Landroidx/dynamicanimation/animation/SpringAnimation;->start()V
+
+    return-void
+.end method

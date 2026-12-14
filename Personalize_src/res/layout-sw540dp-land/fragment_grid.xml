@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:tag="layout-sw540dp-land/fragment_grid_0"
+    android:background="@color/fragment_bg_color"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include
+        android:id="@id/toolbar_container"
+        layout="@layout/feature_top_bar"
+        style="@style/FeatureTopBarStyle" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/main_ui_area"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:overScrollMode="never"
+        app:layout_constrainedHeight="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_container">
+        <ScrollView
+            android:id="@id/grid_scroll_view"
+            android:layout_width="fill_parent"
+            android:layout_height="0.0dip"
+            android:layout_marginBottom="@dimen/m_8dp"
+            android:overScrollMode="never"
+            app:layout_constraintBottom_toTopOf="@id/save_button"
+            app:layout_constraintTop_toTopOf="parent">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:background="@null"
+                android:clipChildren="false"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/m_8dp">
+                <com.google.android.material.card.MaterialCardView
+                    android:theme="@style/Theme.MaterialComponents.DayNight"
+                    android:id="@id/vertical_preview_card"
+                    android:layout_width="@dimen/m_185dp"
+                    android:layout_height="@dimen/m_426dp"
+                    android:layout_marginEnd="@dimen/m_13dp"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="@dimen/m_24dp"
+                    app:cardElevation="@dimen/m_0dp"
+                    app:layout_constraintEnd_toStartOf="@id/horizontal_preview_card"
+                    app:layout_constraintHorizontal_chainStyle="packed"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+                    <com.motorola.personalize.view.WallpaperSurfaceView
+                        android:id="@id/vertical_preview_surface"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent"
+                        app:lpsv_draw_home_wallpaper="true" />
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.card.MaterialCardView
+                    android:theme="@style/Theme.MaterialComponents.DayNight"
+                    android:id="@id/horizontal_preview_card"
+                    android:layout_width="@dimen/m_389dp"
+                    android:layout_height="@dimen/m_426dp"
+                    app:cardBackgroundColor="@color/transparent"
+                    app:cardCornerRadius="@dimen/m_22dp"
+                    app:cardElevation="@dimen/m_0dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/vertical_preview_card"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_chainStyle="packed">
+                    <com.motorola.personalize.view.WallpaperSurfaceView
+                        android:id="@id/horizontal_preview_surface"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent"
+                        app:lpsv_draw_home_wallpaper="true" />
+                </com.google.android.material.card.MaterialCardView>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </ScrollView>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/grid_option_rv"
+            android:clipToPadding="false"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/m_32dp"
+            android:paddingHorizontal="@dimen/m_52dp"
+            app:layout_constraintBottom_toTopOf="@id/save_button"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:gravity="center"
+            android:id="@id/save_button"
+            android:background="@drawable/ripple_bg_back"
+            android:minWidth="@dimen/m_180dp"
+            android:text="@string/button_text_save"
+            android:layout_marginHorizontal="@dimen/m_64dp"
+            android:layout_marginVertical="@dimen/m_16dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            style="@style/ButtonNoShadowStyle" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="start"
+            android:id="@id/tip_icon"
+            android:layout_width="@dimen/m_24dp"
+            android:layout_height="@dimen/m_24dp"
+            android:src="@drawable/ic_notice"
+            android:layout_marginHorizontal="@dimen/m_32dp"
+            android:layout_marginVertical="@dimen/m_16dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/sp_14"
+            android:textColor="@color/sensi_on_surface_variant"
+            android:id="@id/tip_text_view"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/m_24dp"
+            android:text="@string/feature_grid_summary"
+            android:layout_marginHorizontal="@dimen/m_32dp"
+            android:textFontWeight="400"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tip_icon" />
+        <androidx.constraintlayout.widget.Group
+            android:id="@id/tip_group"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:constraint_referenced_ids="tip_icon, tip_text_view" />
+        <androidx.constraintlayout.widget.Group
+            android:id="@id/grid_page_group"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:constraint_referenced_ids="save_button, grid_scroll_view" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

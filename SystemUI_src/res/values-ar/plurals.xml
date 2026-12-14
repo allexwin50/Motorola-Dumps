@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">قبل %d يوم</item>
+        <item quantity="zero">قبل %d يوم</item>
+        <item quantity="one">قبل يوم واحد (%d)</item>
+        <item quantity="two">قبل يومين (%d)</item>
+        <item quantity="few">قبل %d أيام</item>
+        <item quantity="many">قبل %d يومًا</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">قبل %d دقيقة</item>
+        <item quantity="zero">قبل %d دقيقة</item>
+        <item quantity="one">قبل دقيقة واحدة (%d)</item>
+        <item quantity="two">قبل دقيقتين (%d)</item>
+        <item quantity="few">قبل %d دقائق</item>
+        <item quantity="many">قبل %d دقيقة</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">قبل %d سنة</item>
+        <item quantity="zero">قبل %d سنة</item>
+        <item quantity="one">قبل %d سنة</item>
+        <item quantity="two">قبل سنتين (%d)</item>
+        <item quantity="few">قبل %d سنوات</item>
+        <item quantity="many">قبل %d سنة</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">رقم التعريف الشخصي (PIN) لبطاقة SIM %1$s غير صحيح، ويتبقى لديك %2$d من المحاولات.</item>
+        <item quantity="zero">رقم التعريف الشخصي (PIN) لبطاقة SIM %1$s غير صحيح، ويتبقى لديك %2$d من المحاولات.</item>
+        <item quantity="one">رقم التعريف الشخصي (PIN) لبطاقة SIM %1$s غير صحيح، ويتبقى لديك %2$d من المحاولات قبل أن يتوجّب عليك إدخال رمز PUK لبطاقة SIM لإلغاء قفل الجهاز.</item>
+        <item quantity="two">رقم التعريف الشخصي (PIN) لبطاقة SIM %1$s غير صحيح، ويتبقى لديك %2$d من المحاولات.</item>
+        <item quantity="few">رقم التعريف الشخصي (PIN) لبطاقة SIM %1$s غير صحيح، ويتبقى لديك %2$d من المحاولات.</item>
+        <item quantity="many">رقم التعريف الشخصي (PIN) لبطاقة SIM %1$s غير صحيح، ويتبقى لديك %2$d من المحاولات.</item>
+    </plurals>
+</resources>

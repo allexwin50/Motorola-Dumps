@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:id="@id/cli_keyguard_settings_button_container"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/cli_snippet_height"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.systemui.animation.view.LaunchableLinearLayout
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:id="@id/cli_keyguard_settings_button"
+        android:background="@drawable/zz_moto_cli_keyguard_settings_btn_background"
+        android:layout_width="@dimen/cli_snippet_content_width"
+        android:layout_height="@dimen/cli_snippet_content_height"
+        android:minHeight="@dimen/cli_snippet_height"
+        android:layout_marginHorizontal="@dimen/cli_snippet_margin_left">
+        <ImageView
+            android:id="@id/icon"
+            android:layout_width="@dimen/keyguard_settings_popup_menu_icon_height"
+            android:layout_height="@dimen/keyguard_settings_popup_menu_icon_width"
+            android:src="@drawable/zz_moto_cli_ic_customize_lockscreen"
+            android:tint="#ffffffff"
+            android:importantForAccessibility="no"
+            android:layout_marginEnd="@dimen/keyguard_settings_popup_menu_icon_end_margin" />
+        <TextView
+            android:textAppearance="?android:textAppearanceMedium"
+            android:textSize="14.0sp"
+            android:textColor="#ffffffff"
+            android:ellipsize="marquee"
+            android:id="@id/text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/zz_moto_cli_customize_lockscreen"
+            android:singleLine="true"
+            android:marqueeRepeatLimit="1" />
+    </com.android.systemui.animation.view.LaunchableLinearLayout>
+</FrameLayout>

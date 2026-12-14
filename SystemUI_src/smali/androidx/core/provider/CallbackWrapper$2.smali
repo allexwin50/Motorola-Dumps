@@ -1,0 +1,31 @@
+.class public final Landroidx/core/provider/CallbackWrapper$2;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public synthetic val$callback:Landroidx/core/graphics/TypefaceCompat$ResourcesCallbackAdapter;
+
+.field public synthetic val$reason:I
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    iget-object v0, p0, Landroidx/core/provider/CallbackWrapper$2;->val$callback:Landroidx/core/graphics/TypefaceCompat$ResourcesCallbackAdapter;
+
+    iget p0, p0, Landroidx/core/provider/CallbackWrapper$2;->val$reason:I
+
+    iget-object v0, v0, Landroidx/core/graphics/TypefaceCompat$ResourcesCallbackAdapter;->mFontCallback:Landroidx/core/content/res/ResourcesCompat$FontCallback;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p0}, Landroidx/core/content/res/ResourcesCompat$FontCallback;->onFontRetrievalFailed(I)V
+
+    :cond_0
+    return-void
+.end method

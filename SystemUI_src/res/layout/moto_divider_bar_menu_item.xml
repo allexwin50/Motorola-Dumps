@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.wm.shell.common.split.MotoDividerBarMenuItemView
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:background="@drawable/moto_divider_bar_menu_item_bg"
+    android:paddingTop="@dimen/moto_divider_bar_menu_item_paddingTop"
+    android:paddingBottom="@dimen/moto_divider_bar_menu_item_paddingBottom"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/moto_divider_bar_menu_item_height"
+    android:paddingStart="@dimen/moto_divider_bar_menu_item_paddingStart"
+    android:paddingEnd="@dimen/moto_divider_bar_menu_item_paddingEnd"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/moto_divider_bar_menu_item_icon"
+        android:layout_width="@dimen/moto_divider_bar_menu_icon_size"
+        android:layout_height="@dimen/moto_divider_bar_menu_icon_size"
+        android:tint="@color/moto_divider_bar_caption_handle_menu_item_content_color"
+        android:contentDescription="@null" />
+    <TextView
+        android:textColor="@color/moto_divider_bar_caption_handle_menu_item_content_color"
+        android:ellipsize="end"
+        android:id="@id/moto_divider_bar_menu_item_title"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:maxLines="1"
+        android:layout_weight="1.0"
+        android:layout_marginStart="@dimen/moto_divider_bar_menu_text_marginStart"
+        style="@style/moto_divider_bar_menu_text_style" />
+</com.motorola.wm.shell.common.split.MotoDividerBarMenuItemView>

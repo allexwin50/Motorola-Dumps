@@ -1,0 +1,1871 @@
+{
+  "default_clock_face_list": [
+    {
+      "cfId": 1,
+      "description": "Vertical time",
+      "fontName": "moto_time",
+      "clockType": 201,
+      "mode": 1001,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "digitalColorAlphasDark": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "analogColorAlphasLight": [],
+      "analogColorAlphasDark": [],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 3,
+      "maxWidgetCounts": 2,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": [
+        {
+          "fontName": "Moto_Rookery_New_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Fast_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto-line-Light",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_1_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_2_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_3_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Light_1",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Line_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Milky_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Petal_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Splash_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            20,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "cfId": 14,
+      "description": "Animated photo clock",
+      "fontName": "font/Moto_Rookery_New_Horizontal.ttf",
+      "clockType": 201,
+      "mode": 1001,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "digitalColorAlphasDark": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "analogColorAlphasLight": [],
+      "analogColorAlphasDark": [],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": [
+        {
+          "fontName": "Moto_Rookery_New_Stacked",
+          "fontSizes": [
+            86,
+            86,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Fast_Stacked",
+          "fontSizes": [
+            86,
+            86,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto-line-Light",
+          "fontSizes": [
+            86,
+            86,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_1_Stacked",
+          "fontSizes": [
+            86,
+            86,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_2_Stacked",
+          "fontSizes": [
+            86,
+            86,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_3_Stacked",
+          "fontSizes": [
+            86,
+            86,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Light_1",
+          "fontSizes": [
+            86,
+            150,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Line_Stacked",
+          "fontSizes": [
+            86,
+            86,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Milky_Stacked",
+          "fontSizes": [
+            86,
+            86,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Petal_Stacked",
+          "fontSizes": [
+            86,
+            86,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Splash_Stacked",
+          "fontSizes": [
+            86,
+            86,
+            16,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "cfId": 2,
+      "description": "Horizontal time",
+      "fontName": "font/Moto_Rookery_New_Horizontal.ttf",
+      "mode": 1001,
+      "clockType": 201,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "digitalColorAlphasDark": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "analogColorAlphasLight": [],
+      "analogColorAlphasDark": [],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": [
+        {
+          "fontName": "Moto_Rookery_New_Stacked",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Fast_Stacked",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto-line-Light",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_1_Stacked",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_2_Stacked",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_3_Stacked",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Light_1",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Line_Stacked",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Milky_Stacked",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Petal_Stacked",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        },
+        {
+          "fontName": "Moto_Splash_Stacked",
+          "fontSizes": [
+            110,
+            110,
+            16,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "cfId": 3,
+      "description": "Horizontal large time",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1001,
+      "clockType": 201,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [
+        1.0,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "digitalColorAlphasDark": [
+        1.0,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "analogColorAlphasLight": [],
+      "analogColorAlphasDark": [],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": [
+        {
+          "fontName": "Moto_Rookery_New_Stacked",
+          "fontSizes": [
+            142,
+            142,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Fast_Stacked",
+          "fontSizes": [
+            116,
+            116,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto-line-Light",
+          "fontSizes": [
+            142,
+            142,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_1_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_2_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_3_Stacked",
+          "fontSizes": [
+            150,
+            150,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Light_1",
+          "fontSizes": [
+            142,
+            142,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Line_Stacked",
+          "fontSizes": [
+            142,
+            142,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Milky_Stacked",
+          "fontSizes": [
+            142,
+            142,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Petal_Stacked",
+          "fontSizes": [
+            142,
+            142,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Splash_Stacked",
+          "fontSizes": [
+            142,
+            142,
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "cfId": 4,
+      "description": "Small time (left)",
+      "fontName": "font/Moto_Rookery_New_Horizontal.ttf",
+      "mode": 1001,
+      "clockType": 201,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [
+        0.8,
+        0.8,
+        0.6,
+        0.6
+      ],
+      "digitalColorAlphasDark": [
+        0.8,
+        0.8,
+        0.6,
+        0.6
+      ],
+      "analogColorAlphasLight": [],
+      "analogColorAlphasDark": [],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 3,
+      "maxWidgetCounts": 2,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": [
+        {
+          "fontName": "Moto_Rookery_New_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Fast_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto-line-Light",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_1_Stacked",
+          "fontSizes": [
+            90,
+            90,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_2_Stacked",
+          "fontSizes": [
+            90,
+            90,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_3_Stacked",
+          "fontSizes": [
+            90,
+            90,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Light_1",
+          "fontSizes": [
+            70,
+            70,
+            50,
+            50,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Line_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Milky_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Petal_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Splash_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "cfId": 5,
+      "description": "Small time (right)",
+      "fontName": "font/Moto_Rookery_New_Horizontal.ttf",
+      "mode": 1001,
+      "clockType": 201,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [
+        0.8,
+        0.8,
+        0.6,
+        0.6
+      ],
+      "digitalColorAlphasDark": [
+        0.8,
+        0.8,
+        0.6,
+        0.6
+      ],
+      "analogColorAlphasLight": [],
+      "analogColorAlphasDark": [],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 3,
+      "maxWidgetCounts": 2,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": [
+        {
+          "fontName": "Moto_Rookery_New_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Fast_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto-line-Light",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_1_Stacked",
+          "fontSizes": [
+            90,
+            90,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_2_Stacked",
+          "fontSizes": [
+            90,
+            90,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_3_Stacked",
+          "fontSizes": [
+            90,
+            90,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Light_1",
+          "fontSizes": [
+            70,
+            70,
+            50,
+            50,
+            20,
+            20
+          ]
+        },
+        {
+          "fontName": "Moto_Line_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Milky_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Petal_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        },
+        {
+          "fontName": "Moto_Splash_Stacked",
+          "fontSizes": [
+            80,
+            80,
+            60,
+            60,
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "cfId": 6,
+      "description": "Staggered time",
+      "fontName": "font/Moto_Light_1.ttf",
+      "mode": 1001,
+      "clockType": 201,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [
+        0.8,
+        0.5,
+        0.8,
+        0.8
+      ],
+      "digitalColorAlphasDark": [
+        0.8,
+        0.5,
+        0.8,
+        0.8
+      ],
+      "analogColorAlphasLight": [],
+      "analogColorAlphasDark": [],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": [
+        {
+          "fontName": "Moto_Rookery_New_Stacked",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        },
+        {
+          "fontName": "Moto_Fast_Stacked",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        },
+        {
+          "fontName": "Moto-line-Light",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_1_Stacked",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_2_Stacked",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        },
+        {
+          "fontName": "Moto_Graffiti_3_Stacked",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        },
+        {
+          "fontName": "Moto_Light_1",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        },
+        {
+          "fontName": "Moto_Line_Stacked",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        },
+        {
+          "fontName": "Moto_Milky_Stacked",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        },
+        {
+          "fontName": "Moto_Petal_Stacked",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        },
+        {
+          "fontName": "Moto_Splash_Stacked",
+          "fontSizes": [
+            140,
+            140,
+            28,
+            28
+          ]
+        }
+      ]
+    },
+    {
+      "cfId": 7,
+      "description": "Irregularity time",
+      "fontName": "font/Moto_Line_Horizontal.ttf",
+      "mode": 1001,
+      "clockType": 201,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "digitalColorAlphasDark": [
+        0.8,
+        0.8,
+        0.8,
+        0.8
+      ],
+      "analogColorAlphasLight": [],
+      "analogColorAlphasDark": [],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 8,
+      "description": "Point analog clock",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1001,
+      "clockType": 202,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 9,
+      "description": "Number analog clock",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1001,
+      "clockType": 202,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 10,
+      "description": "roma analog clock",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1001,
+      "clockType": 202,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 11,
+      "description": "roma-no-dail analog clock",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1001,
+      "clockType": 202,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 12,
+      "description": "number-no-dail analog clock",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1001,
+      "clockType": 202,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 13,
+      "description": "Point-no-dail analog clock",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1001,
+      "clockType": 202,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 4,
+      "maxWidgetCounts": 4,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 101,
+      "description": "Modern clock face 1",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1002,
+      "clockType": 200,
+      "digitalMainColor": "#F9913B",
+      "analogMainColor": "#F9913B",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 0,
+      "maxWidgetCounts": 0,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 102,
+      "description": "Modern clock face 2",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1002,
+      "clockType": 200,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 0,
+      "maxWidgetCounts": 0,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 103,
+      "description": "Modern clock face 3",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1002,
+      "clockType": 200,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 0,
+      "maxWidgetCounts": 0,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 104,
+      "description": "Modern clock face 4",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1002,
+      "clockType": 200,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 0,
+      "maxWidgetCounts": 0,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 105,
+      "description": "Modern clock face 5",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1002,
+      "clockType": 200,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 0,
+      "maxWidgetCounts": 0,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 106,
+      "description": "Modern clock face 6",
+      "fontName": "font/Moto_Rookery_New_Stacked.ttf",
+      "mode": 1002,
+      "clockType": 200,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "analogColorAlphasDark": [
+        1.0,
+        0.9,
+        0.7,
+        1.0
+      ],
+      "pickedColors": [],
+      "designedColors": [
+        "#FFFFFFFF",
+        "#FFD5E3FF",
+        "#FFFFD7FB",
+        "#FFFFDCC5",
+        "#FFFBFFAB",
+        "#FFE8DEFF",
+        "#FFFFD9DC",
+        "#FFD8FFC3",
+        "#FFB1FFF7",
+        "#FF61A2FF",
+        "#FFEF964D",
+        "#FFE3EA73",
+        "#FFA5F785",
+        "#FF71F7ED"
+      ],
+      "widgetCells": 0,
+      "maxWidgetCounts": 0,
+      "widgetsArrangement": 1,
+      "widgetList": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    },
+    {
+      "cfId": 401,
+      "description": "Glance Clock Face",
+      "fontName": "",
+      "mode": 1005,
+      "clockType": 200,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [],
+      "analogColorAlphasDark": [],
+      "pickedColors": [],
+      "designedColors": [],
+      "widgetCells": 0,
+      "maxWidgetCounts": 0,
+      "widgetsArrangement": 1,
+      "widgetList": [],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">%d päeva tagasi</item>
+        <item quantity="one">%d päev tagasi</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">%d min tagasi</item>
+        <item quantity="one">%d min tagasi</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">%d a tagasi</item>
+        <item quantity="one">%d a tagasi</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Vale SIM-kaardi %1$s PIN-kood. Teil on veel %2$d katset.</item>
+        <item quantity="one">Vale SIM-kaardi %1$s PIN-kood. Teil on veel %2$d katset enne, kui peate seadme lukust avamiseks sisestama SIM-kaardi PUK-koodi.</item>
+    </plurals>
+</resources>

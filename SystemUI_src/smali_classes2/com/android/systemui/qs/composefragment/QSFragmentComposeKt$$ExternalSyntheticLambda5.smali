@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/android/systemui/qs/composefragment/QSFragmentComposeKt$$ExternalSyntheticLambda5;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public synthetic f$0:Lkotlin/jvm/functions/Function2;
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/systemui/qs/composefragment/QSFragmentComposeKt$$ExternalSyntheticLambda5;->f$0:Lkotlin/jvm/functions/Function2;
+
+    check-cast p1, Landroidx/compose/runtime/Composer;
+
+    check-cast p2, Ljava/lang/Integer;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p2, 0x7
+
+    invoke-static {p2}, Landroidx/compose/runtime/RecomposeScopeImplKt;->updateChangedFlags(I)I
+
+    move-result p2
+
+    invoke-static {p2, p1, p0}, Lcom/android/systemui/qs/composefragment/QSFragmentComposeKt;->AlwaysDarkMode(ILandroidx/compose/runtime/Composer;Lkotlin/jvm/functions/Function2;)V
+
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p0
+.end method

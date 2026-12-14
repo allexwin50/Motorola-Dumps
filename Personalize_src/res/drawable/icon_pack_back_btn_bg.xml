@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple
+    android:color="@color/icon_pack_pressed"
+    android:radius="@dimen/icon_pack_mall_corner_radius"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@android:id/mask">
+        <shape
+            android:shape="oval">
+            <solid
+                android:color="@color/icon_pack_actionbar_actionbar" />
+        </shape>
+    </item>
+</ripple>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.media.MediaViewRhythmSkin
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextureView
+        android:id="@id/video_texture_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:rotation="180.0" />
+    <com.android.systemui.surfaceeffects.view.ripple.MultiRippleView
+        android:id="@id/touch_ripple_view"
+        android:background="@drawable/qs_media_outline_layout_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:clipToOutline="true" />
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:id="@id/seekbar_container"
+        android:layout_width="@dimen/media_skin_rhythm_seekbar_layout_width"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/media_skin_rhythm_seekbar_layout_marginBottom_180"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <ImageButton
+            android:id="@id/action1"
+            android:padding="@dimen/media_skin_rhythm_action_padding"
+            android:layout_width="@dimen/media_skin_rhythm_action_size"
+            android:layout_height="@dimen/media_skin_rhythm_action_size"
+            app:tint="@color/cli_media_skin_rhythm_primary_color"
+            style="@style/DefaultMediaSkinAction" />
+        <TextView
+            android:textSize="@dimen/media_skin_rhythm_elapsed_time_size"
+            android:textColor="@color/cli_media_skin_rhythm_primary_color"
+            android:id="@id/elapsed_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <SeekBar
+            android:id="@id/media_progress_bar"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:progressDrawable="@drawable/media_squiggly_progress"
+            android:layout_weight="1.0"
+            android:progressTint="@color/cli_media_skin_rhythm_primary_color"
+            android:progressBackgroundTint="@color/cli_media_skin_rhythm_primary_color"
+            android:backgroundTint="@color/cli_media_skin_rhythm_primary_color"
+            android:thumbTint="@color/cli_media_skin_rhythm_primary_color"
+            android:paddingVertical="10.0dip" />
+        <TextView
+            android:textSize="@dimen/media_skin_rhythm_total_time_size"
+            android:textColor="@color/cli_media_skin_rhythm_primary_color"
+            android:id="@id/total_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/media_info_layout"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/media_skin_rhythm_media_info_layout_marginTop_180"
+        android:layout_marginHorizontal="@dimen/media_skin_rhythm_media_info_layout_marginHorizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:id="@id/song_name_and_app_icon_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="@dimen/media_skin_rhythm_song_name_and_appicon_layout_maxWidth"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+            <TextView
+                android:textSize="@dimen/media_skin_rhythm_song_name_text_size"
+                android:textStyle="bold"
+                android:textColor="@color/cli_media_skin_rhythm_primary_color"
+                android:ellipsize="marquee"
+                android:id="@id/song_name"
+                android:focusable="true"
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:layout_weight="1.0"
+                android:marqueeRepeatLimit="marquee_forever" />
+            <ImageView
+                android:id="@id/app_icon"
+                android:layout_width="@dimen/media_skin_rhythm_appicon_size"
+                android:layout_height="@dimen/media_skin_rhythm_appicon_size"
+                android:layout_marginStart="@dimen/media_skin_rhythm_appicon_marginStart" />
+        </LinearLayout>
+        <TextView
+            android:textSize="@dimen/media_skin_rhythm_artist_text_size"
+            android:textColor="@color/cli_media_skin_rhythm_primary_color"
+            android:ellipsize="marquee"
+            android:gravity="center"
+            android:id="@id/artist"
+            android:layout_width="@dimen/media_skin_rhythm_artist_width"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/media_skin_rhythm_artist_marginTop"
+            android:singleLine="true"
+            android:marqueeRepeatLimit="marquee_forever"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/song_name_and_app_icon_layout" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageButton
+        android:id="@id/action0"
+        android:padding="@dimen/media_skin_rhythm_action_padding"
+        android:layout_width="@dimen/media_skin_rhythm_action_size"
+        android:layout_height="@dimen/media_skin_rhythm_action_size"
+        android:layout_marginTop="@dimen/media_skin_rhythm_left_right_action_marginTop_180"
+        android:src="@drawable/cli_media_ic_player_prev"
+        android:layout_marginStart="@dimen/media_skin_rhythm_left_right_action_marginHorizontal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/cli_media_skin_rhythm_primary_color"
+        style="@style/DefaultMediaSkinAction" />
+    <ImageButton
+        android:id="@id/action2"
+        android:padding="@dimen/media_skin_rhythm_action_padding"
+        android:layout_width="@dimen/media_skin_rhythm_action_size"
+        android:layout_height="@dimen/media_skin_rhythm_action_size"
+        android:layout_marginTop="@dimen/media_skin_rhythm_left_right_action_marginTop_180"
+        android:src="@drawable/cli_media_ic_player_next"
+        android:layout_marginEnd="@dimen/media_skin_rhythm_left_right_action_marginHorizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/cli_media_skin_rhythm_primary_color"
+        style="@style/DefaultMediaSkinAction" />
+</com.motorola.systemui.cli.media.MediaViewRhythmSkin>

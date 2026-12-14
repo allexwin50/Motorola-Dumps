@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_checked="true">
+        <layer-list>
+            <item
+                android:gravity="center"
+                android:top="@dimen/m_4dp"
+                android:bottom="@dimen/m_4dp"
+                android:end="@dimen/m_8dp">
+                <shape
+                    android:shape="oval">
+                    <size
+                        android:height="@dimen/m_24dp"
+                        android:width="@dimen/m_24dp" />
+                    <solid
+                        android:color="@color/sensi_on_primary" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item
+                android:gravity="center"
+                android:top="@dimen/m_8dp"
+                android:bottom="@dimen/m_8dp"
+                android:start="@dimen/m_10dp">
+                <shape
+                    android:shape="oval">
+                    <size
+                        android:height="@dimen/m_16dp"
+                        android:width="@dimen/m_16dp" />
+                    <solid
+                        android:color="@color/sensi_outline" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

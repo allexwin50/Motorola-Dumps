@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple
+    android:color="@color/shape_button_press"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@android:id/mask">
+        <shape
+            android:shape="rectangle">
+            <solid
+                android:color="@color/shape_button_press" />
+            <corners
+                android:radius="?android:dialogCornerRadius" />
+            <stroke
+                android:width="1.0dip"
+                android:color="@color/sp_extra_action_outline_color" />
+        </shape>
+    </item>
+    <item>
+        <shape
+            android:shape="rectangle">
+            <solid
+                android:color="@android:color/transparent" />
+            <corners
+                android:radius="?android:dialogCornerRadius" />
+            <stroke
+                android:width="1.0dip"
+                android:color="@color/sp_extra_action_outline_color" />
+        </shape>
+    </item>
+</ripple>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:id="@id/fl_root"
+    android:background="@color/ffl_bg_launcher"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.fcnt.mobile_phone.fastfingerlauncher.CircleLauncherView
+        android:layout_gravity="center|top"
+        android:id="@id/clv_"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="@dimen/ffl_circle_launcher_size"
+        android:layout_height="@dimen/ffl_circle_launcher_size"
+        android:layout_marginTop="@dimen/ffl_circle_launcher_margin_top">
+        <ImageView
+            android:id="@id/iv_center"
+            android:layout_width="@dimen/ffl_circle_launcher_center_circle_size"
+            android:layout_height="@dimen/ffl_circle_launcher_center_circle_size"
+            android:src="@drawable/fcnt_ffl_center_circle"
+            android:scaleType="fitCenter"
+            android:layout_centerInParent="true" />
+        <ImageView
+            android:id="@id/iv_top"
+            android:layout_width="@dimen/ffl_circle_launcher_icon_size"
+            android:layout_height="@dimen/ffl_circle_launcher_icon_size"
+            android:layout_marginBottom="@dimen/ffl_circle_launcher_icon_margin"
+            android:scaleType="fitCenter"
+            android:layout_above="@id/iv_center"
+            android:layout_centerHorizontal="true" />
+        <ImageView
+            android:id="@id/iv_right"
+            android:layout_width="@dimen/ffl_circle_launcher_icon_size"
+            android:layout_height="@dimen/ffl_circle_launcher_icon_size"
+            android:scaleType="fitCenter"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/ffl_circle_launcher_icon_margin"
+            android:layout_toEndOf="@id/iv_center" />
+        <ImageView
+            android:id="@id/iv_bottom"
+            android:layout_width="@dimen/ffl_circle_launcher_icon_size"
+            android:layout_height="@dimen/ffl_circle_launcher_icon_size"
+            android:layout_marginTop="@dimen/ffl_circle_launcher_icon_margin"
+            android:scaleType="fitCenter"
+            android:layout_below="@id/iv_center"
+            android:layout_centerHorizontal="true" />
+        <ImageView
+            android:id="@id/iv_left"
+            android:layout_width="@dimen/ffl_circle_launcher_icon_size"
+            android:layout_height="@dimen/ffl_circle_launcher_icon_size"
+            android:scaleType="fitCenter"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="@dimen/ffl_circle_launcher_icon_margin"
+            android:layout_toStartOf="@id/iv_center" />
+    </com.fcnt.mobile_phone.fastfingerlauncher.CircleLauncherView>
+    <TextView
+        android:textAppearance="@android:style/TextAppearance.Watch.AppErrorDialog"
+        android:ellipsize="end"
+        android:layout_gravity="bottom|center"
+        android:id="@id/ffl_toast"
+        android:background="@android:drawable/toast_frame"
+        android:paddingTop="@dimen/ffl_toast_padding"
+        android:paddingBottom="@dimen/ffl_toast_padding"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/ffl_toast_margin_bottom"
+        android:text="@string/ffl_touch_to_hide"
+        android:maxLines="2"
+        android:paddingStart="@dimen/ffl_toast_padding"
+        android:paddingEnd="@dimen/ffl_toast_padding"
+        android:elevation="@null" />
+</FrameLayout>

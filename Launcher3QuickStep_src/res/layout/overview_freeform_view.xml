@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.quickstep.views.OverviewFreeFormView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout
+        android:layout_gravity="bottom|center"
+        android:id="@id/drag_layer"
+        android:background="@drawable/free_form_btn_layer"
+        android:layout_width="@dimen/freeform_btn_hover_layer_size_width"
+        android:layout_height="@dimen/freeform_btn_hover_layer_size_height">
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:id="@id/action_container"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:layout_gravity="center"
+                    android:background="@drawable/free_form_btn_bg"
+                    android:layout_width="@dimen/freeform_btn_size"
+                    android:layout_height="@dimen/freeform_btn_size" />
+                <ImageView
+                    android:layout_gravity="center"
+                    android:layout_width="@dimen/free_form_icon_size"
+                    android:layout_height="@dimen/free_form_icon_size"
+                    android:src="@drawable/free_form_btn" />
+            </FrameLayout>
+            <Space
+                android:layout_width="0.0dip"
+                android:layout_height="5.0dip" />
+            <TextView
+                android:textSize="12.0dip"
+                android:textColor="@color/n1_20"
+                android:layout_gravity="bottom|center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/freeform_msg"
+                android:shadowColor="@color/gesture_icon_shadow"
+                android:shadowDy="1.0"
+                android:shadowRadius="8.0"
+                android:lineHeight="16.0dip"
+                android:textFontWeight="400" />
+        </LinearLayout>
+    </FrameLayout>
+</com.android.quickstep.views.OverviewFreeFormView>

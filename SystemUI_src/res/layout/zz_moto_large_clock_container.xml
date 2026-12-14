@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.shared.clocks.view.MotoClockFaceContainer
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout
+        android:gravity="center|top"
+        android:layout_gravity="center|top"
+        android:id="@id/zz_moto_lockscreen_clock_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <FrameLayout
+        android:gravity="center|top"
+        android:layout_gravity="center|top"
+        android:id="@id/zz_moto_lockscreen_wallpaper_fg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <FrameLayout
+        android:gravity="center|top"
+        android:layout_gravity="center|top"
+        android:id="@id/zz_moto_lockscreen_clock_fg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</com.android.systemui.shared.clocks.view.MotoClockFaceContainer>

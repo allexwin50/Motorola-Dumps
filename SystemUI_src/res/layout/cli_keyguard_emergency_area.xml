@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:id="@id/keyguard_selector_fade_container"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/cli_snippet_height"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:androidprv="http://schemas.android.com/apk/res-auto">
+    <com.android.keyguard.EmergencyButton
+        android:textSize="14.0sp"
+        android:textColor="@color/cli_emergency_text_color"
+        android:ellipsize="marquee"
+        android:layout_gravity="center"
+        android:id="@id/emergency_call_button"
+        android:background="@drawable/zz_moto_cli_ripple_emergency"
+        android:paddingLeft="24.0dip"
+        android:paddingRight="24.0dip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="178.0dip"
+        android:minHeight="@dimen/cli_snippet_emergency_button_min_height"
+        android:text="@android:string/managed_profile_label_badge"
+        android:singleLine="true"
+        android:textAllCaps="@bool/kg_use_all_caps"
+        android:fontFamily="sans-serif"
+        android:layout_marginStart="24.0dip"
+        android:layout_marginEnd="24.0dip"
+        android:textFontWeight="500" />
+</FrameLayout>

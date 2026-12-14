@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:id="@id/card_root"
+    android:tag="layout/layout_carrier_wrapper_0"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/m_77dp"
+    android:layout_marginHorizontal="@dimen/m_4dp"
+    android:layout_marginVertical="@dimen/m_10dp"
+    app:cardCornerRadius="@dimen/m_24dp"
+    app:cardElevation="0.0dip"
+    app:cardUseCompatPadding="false"
+    app:strokeColor="@color/transparent"
+    app:strokeWidth="@dimen/m_2dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" />

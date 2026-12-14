@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    android:shape="rectangle"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <size
+        android:height="@dimen/ready_for_bg_height_size"
+        android:width="@dimen/ready_for_bg_width_size" />
+    <solid
+        android:color="#ffffffff" />
+    <corners
+        android:radius="@dimen/ready_for_bg_radius" />
+</shape>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">%d روز قبل</item>
+        <item quantity="one">%d روز قبل</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">%d دقیقه قبل</item>
+        <item quantity="one">%d دقیقه قبل</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">%d سال قبل</item>
+        <item quantity="one">%d سال قبل</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">کد پین سیم‌کارت %1$s اشتباه است، %2$d فرصت دیگر دارید.</item>
+        <item quantity="one">کد پین سیم‌کارت %1$s اشتباه است، %2$d فرصت دیگر دارید و اگر باز هم اشتباه بود، باید کد پاک سیم‌کارت را برای بازگشایی قفل دستگاهتان وارد کنید.</item>
+    </plurals>
+</resources>

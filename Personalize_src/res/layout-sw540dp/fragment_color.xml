@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/container"
+    android:tag="layout-sw540dp/fragment_color_0"
+    android:background="@color/fragment_bg_color"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include
+        android:id="@id/toolbar_container"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        layout="@layout/feature_top_bar"
+        style="@style/FeatureTopBarStyle" />
+    <View
+        android:id="@id/divider"
+        android:background="@color/color_divider"
+        android:visibility="invisible"
+        android:layout_width="fill_parent"
+        android:layout_height="1.0dip"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_container" />
+    <include
+        android:id="@id/color_preview_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="0.0dip"
+        android:layout_marginTop="@dimen/m_8dp"
+        android:layout_marginBottom="@dimen/m_16dp"
+        android:layout_marginStart="@dimen/m_64dp"
+        app:layout_constraintBottom_toTopOf="@id/save_button"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_container"
+        layout="@layout/preview_color_v3" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/option_list"
+        android:paddingBottom="@dimen/m_16dp"
+        android:clipChildren="false"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:overScrollMode="never"
+        android:layout_marginStart="@dimen/m_44dp"
+        android:layout_marginEnd="@dimen/m_64dp"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        app:layout_constraintBottom_toTopOf="@id/save_button"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/color_preview_layout"
+        app:layout_constraintTop_toBottomOf="@id/divider"
+        app:spanCount="3" />
+    <androidx.appcompat.widget.AppCompatButton
+        android:gravity="center"
+        android:id="@id/save_button"
+        android:background="@drawable/ripple_bg_back"
+        android:text="@string/button_text_save"
+        android:layout_marginHorizontal="@dimen/m_64dp"
+        android:layout_marginVertical="@dimen/m_16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        style="@style/ButtonNoShadowStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

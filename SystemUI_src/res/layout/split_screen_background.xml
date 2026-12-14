@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.splitscreen.SplitScreenBackgroundView
+    android:id="@id/shadeView"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/overlay_view"
+        android:background="@color/zz_moto_split_screen_background_color"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <View
+        android:id="@id/overlay_shade"
+        android:background="@color/zz_moto_split_screen_background_round_overlay_shade_color"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toBottomOf="@id/overlay_view"
+        app:layout_constraintEnd_toEndOf="@id/overlay_view"
+        app:layout_constraintStart_toStartOf="@id/overlay_view"
+        app:layout_constraintTop_toTopOf="@id/overlay_view" />
+    <View
+        android:id="@id/background_view"
+        android:background="@color/zz_moto_split_screen_background_color"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.Guideline
+        android:orientation="vertical"
+        android:id="@id/guideline_vertical_center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_percent="0.5" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/left_rounded_rect"
+        android:background="@drawable/rounded_rectangle"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_marginEnd="@dimen/split_screen_background_margin_guide_line"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guideline_vertical_center"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:id="@id/left_app_icon"
+            android:layout_width="@dimen/split_screen_background_app_icon_size"
+            android:layout_height="@dimen/split_screen_background_app_icon_size"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout
+        android:id="@id/center_rect"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/right_rounded_rect"
+        app:layout_constraintStart_toEndOf="@id/left_rounded_rect"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/zz_moto_ic_middle_handle" />
+    </FrameLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/right_rounded_rect"
+        android:background="@drawable/rounded_rectangle"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_marginStart="@dimen/split_screen_background_margin_guide_line"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/guideline_vertical_center"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:id="@id/right_app_icon"
+            android:layout_width="@dimen/split_screen_background_app_icon_size"
+            android:layout_height="@dimen/split_screen_background_app_icon_size"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView
+        android:id="@id/middle_app_icon"
+        android:layout_width="@dimen/split_screen_background_app_icon_size"
+        android:layout_height="@dimen/split_screen_background_app_icon_size"
+        app:layout_constraintBottom_toBottomOf="@id/background_view"
+        app:layout_constraintEnd_toEndOf="@id/background_view"
+        app:layout_constraintStart_toStartOf="@id/background_view"
+        app:layout_constraintTop_toTopOf="@id/background_view" />
+</com.motorola.splitscreen.SplitScreenBackgroundView>

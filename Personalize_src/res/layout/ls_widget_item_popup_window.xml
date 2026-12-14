@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/m_4dp"
+        android:layout_marginHorizontal="@dimen/m_4dp"
+        app:cardBackgroundColor="@color/ls_widget_preview_pop_bg"
+        app:cardCornerRadius="@dimen/m_8dp"
+        app:cardElevation="@dimen/m_2dp">
+        <TextView
+            android:textSize="@dimen/m_14sp"
+            android:textColor="@color/ls_widget_preview_name"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:id="@id/text_content"
+            android:clickable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_12dp"
+            android:layout_marginBottom="@dimen/m_12dp"
+            android:text="Sensible temperature"
+            android:maxLines="1"
+            android:includeFontPadding="false"
+            android:hyphenationFrequency="full"
+            android:layout_marginHorizontal="@dimen/m_12dp" />
+    </androidx.cardview.widget.CardView>
+    <ImageView
+        android:id="@id/img_arrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_ls_widget_popup_window_arrow"
+        android:scaleType="fitXY"
+        android:adjustViewBounds="true"
+        android:translationZ="@dimen/m_4dp" />
+</LinearLayout>

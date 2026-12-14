@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="?android:selectableItemBackground"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/discovery_search_padding_horizontal"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/discovery_line_margin_top">
+        <TextView
+            android:textSize="14.0sp"
+            android:textColor="@color/discovery_section_title"
+            android:id="@id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/discovery_divider_margin_horizontal" />
+        <View
+            android:id="@id/divider"
+            android:background="@color/discovery_line_color"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/all_apps_divider_height"
+            android:layout_marginEnd="@dimen/discovery_divider_margin_horizontal" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/container"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layoutManager="GridLayoutManager"
+        app:spanCount="4" />
+</LinearLayout>

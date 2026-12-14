@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    android:paddingMode="stack"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:androidprv="http://schemas.android.com/apk/prv/res/android">
+    <item
+        android:gravity="fill_horizontal|center"
+        android:id="@android:id/progress">
+        <com.android.systemui.util.RoundedCornerProgressDrawable
+            android:drawable="@drawable/rear_display_dialog_seekbar_progress_moto" />
+    </item>
+</layer-list>

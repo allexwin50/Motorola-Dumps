@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:layout_gravity="center|top"
+        android:id="@id/zz_moto_live_content_chip_edu_arrow"
+        android:layout_width="@dimen/zz_moto_live_content_chip_edu_arrow_width"
+        android:layout_height="@dimen/zz_moto_live_content_chip_edu_arrow_height" />
+    <TextView
+        android:textSize="12.0sp"
+        android:textColor="#ffffffff"
+        android:id="@id/zz_moto_live_content_chip_edu_content"
+        android:background="@color/zz_moto_live_content_edu_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="9.0dip"
+        android:text="@string/zz_moto_live_content_chip_edu"
+        android:paddingHorizontal="16.0dip"
+        android:paddingVertical="8.0dip" />
+</FrameLayout>

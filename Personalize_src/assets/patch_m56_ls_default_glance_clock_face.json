@@ -1,0 +1,29 @@
+{
+  "default_clock_face_list": [
+    {
+      "cfId": 401,
+      "description": "Glance Clock Face",
+      "fontName": "",
+      "mode": 1005,
+      "clockType": 200,
+      "digitalMainColor": "#FFFFFFFF",
+      "analogMainColor": "#FFFFFFFF",
+      "digitalColorAlphasLight": [],
+      "digitalColorAlphasDark": [],
+      "analogColorAlphasLight": [],
+      "analogColorAlphasDark": [],
+      "pickedColors": [],
+      "designedColors": [],
+      "widgetCells": 0,
+      "maxWidgetCounts": 0,
+      "widgetsArrangement": 1,
+      "widgetList": [],
+      "lastUpdatedTime": 1000,
+      "version": 1,
+      "migrateFields": [],
+      "modernForegroundFileName": "",
+      "modernBackgroundFileName": "",
+      "fontSizeConfig": []
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:id="@id/search_bar_container"
+    android:fitsSystemWindows="true"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_alignParentBottom="true"
+    android:translationZ="@dimen/cast_search_bar_translationZ"
+    android:layout_marginHorizontal="@dimen/cast_search_bar_margin_h"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:layout_gravity="center_horizontal"
+        android:id="@id/search_box"
+        android:background="@drawable/cast_search_bar_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/cast_search_bar_height"
+        android:paddingHorizontal="@dimen/cast_search_bar_search_box_padding_h"
+        android:paddingVertical="@dimen/cast_search_bar_search_box_padding_v">
+        <TextView
+            android:textAppearance="@style/castSearchBarPromptFontStyle"
+            android:textSize="@dimen/cast_search_bar_prompt_text_size"
+            android:textColor="@color/cast_search_bar_prompt_text_color"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:id="@id/search_bar_prompt"
+            android:background="@null"
+            android:scrollbars="vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:maxLines="1"
+            android:singleLine="true"
+            android:layout_centerInParent="true"
+            android:layout_alignWithParentIfMissing="true"
+            android:fontFamily="Rookery-New" />
+        <ImageView
+            android:id="@id/start_button"
+            android:background="@drawable/cast_search_bar_icon_bg"
+            android:layout_width="@dimen/cast_search_bar_icon_size"
+            android:layout_height="@dimen/cast_search_bar_icon_size"
+            android:scaleType="center"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="16.0dip"
+            android:layout_alignParentStart="true" />
+        <ImageView
+            android:id="@id/end_button2"
+            android:background="@drawable/cast_search_bar_icon_bg"
+            android:layout_width="@dimen/cast_search_bar_icon_size"
+            android:layout_height="@dimen/cast_search_bar_icon_size"
+            android:scaleType="center"
+            android:layout_centerVertical="true"
+            android:layout_toStartOf="@id/end_button" />
+        <ImageView
+            android:id="@id/end_button"
+            android:background="@drawable/cast_search_bar_icon_bg"
+            android:layout_width="@dimen/cast_search_bar_icon_size"
+            android:layout_height="@dimen/cast_search_bar_icon_size"
+            android:scaleType="center"
+            android:layout_centerVertical="true"
+            android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</FrameLayout>

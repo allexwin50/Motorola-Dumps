@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.internal.widget.AlertDialogLayout
+    android:gravity="start|center|top"
+    android:orientation="vertical"
+    android:id="@android:id/permissionDialog_description"
+    android:paddingTop="?android:dialogPreferredPadding"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@android:layout/am_compat_mode_dialog" />
+    <FrameLayout
+        android:id="@android:id/content_preview_file_layout"
+        android:paddingTop="4.0dip"
+        android:paddingBottom="16.0dip"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48.0dip"
+        android:paddingStart="?android:dialogPreferredPadding"
+        android:paddingEnd="?android:dialogPreferredPadding">
+        <ScrollView
+            android:id="@android:id/search_src_text"
+            android:clipToPadding="false"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <Space
+                    android:id="@android:id/title_container"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@android:dimen/floating_toolbar_menu_image_button_vertical_padding" />
+                <TextView
+                    android:id="@android:id/message"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    style="@android:style/TextAppearance.SlidingTabActive" />
+                <Space
+                    android:id="@android:id/titleDividerTop"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@android:dimen/floating_toolbar_menu_image_button_vertical_padding" />
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+    <FrameLayout
+        android:id="@android:id/date"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48.0dip"
+        android:paddingStart="?android:dialogPreferredPadding"
+        android:paddingEnd="?android:dialogPreferredPadding">
+        <FrameLayout
+            android:id="@android:id/custom"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+    </FrameLayout>
+    <FrameLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <include
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            layout="@android:layout/alert_dialog_holo" />
+    </FrameLayout>
+</com.android.internal.widget.AlertDialogLayout>

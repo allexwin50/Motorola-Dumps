@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="modern_qs_horizontal_margin">5.0dip</dimen>
+    <dimen name="zz_moto_modern_brightness_topMargin">-7.0dip</dimen>
+    <dimen name="zz_moto_modern_footer_view_topMargin">3.0dip</dimen>
+    <dimen name="zz_moto_modern_media_tile_panel_topMargin">52.0dip</dimen>
+    <dimen name="zz_moto_modern_unfixed_tile_scrollview_topMargin">3.0dip</dimen>
+</resources>

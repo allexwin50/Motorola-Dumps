@@ -1,0 +1,568 @@
+.class public final Lcom/airbnb/lottie/animation/content/FillContent;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Lcom/airbnb/lottie/animation/content/DrawingContent;
+.implements Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation$AnimationListener;
+.implements Lcom/airbnb/lottie/animation/content/KeyPathElementContent;
+
+
+# instance fields
+.field public blurAnimation:Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;
+
+.field public blurMaskFilterRadius:F
+
+.field public colorAnimation:Lcom/airbnb/lottie/animation/keyframe/ColorKeyframeAnimation;
+
+.field public colorFilterAnimation:Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;
+
+.field public dropShadowAnimation:Lcom/airbnb/lottie/animation/keyframe/DropShadowKeyframeAnimation;
+
+.field public hidden:Z
+
+.field public layer:Lcom/airbnb/lottie/model/layer/BaseLayer;
+
+.field public lottieDrawable:Lcom/airbnb/lottie/LottieDrawable;
+
+.field public name:Ljava/lang/String;
+
+.field public opacityAnimation:Lcom/airbnb/lottie/animation/keyframe/IntegerKeyframeAnimation;
+
+.field public paint:Lcom/airbnb/lottie/animation/LPaint;
+
+.field public path:Landroid/graphics/Path;
+
+.field public paths:Ljava/util/List;
+
+
+# virtual methods
+.method public final addValueCallback(Lcom/airbnb/lottie/value/LottieValueCallback;Ljava/lang/Object;)V
+    .locals 4
+
+    iget-object v0, p0, Lcom/airbnb/lottie/animation/content/FillContent;->layer:Lcom/airbnb/lottie/model/layer/BaseLayer;
+
+    iget-object v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->dropShadowAnimation:Lcom/airbnb/lottie/animation/keyframe/DropShadowKeyframeAnimation;
+
+    sget-object v2, Lcom/airbnb/lottie/LottieProperty;->TRANSFORM_ANCHOR_POINT:Landroid/graphics/PointF;
+
+    const/4 v2, 0x1
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    if-ne p2, v2, :cond_0
+
+    iget-object p0, p0, Lcom/airbnb/lottie/animation/content/FillContent;->colorAnimation:Lcom/airbnb/lottie/animation/keyframe/ColorKeyframeAnimation;
+
+    invoke-virtual {p0, p1}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->setValueCallback(Lcom/airbnb/lottie/value/LottieValueCallback;)V
+
+    return-void
+
+    :cond_0
+    const/4 v2, 0x4
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    if-ne p2, v2, :cond_1
+
+    iget-object p0, p0, Lcom/airbnb/lottie/animation/content/FillContent;->opacityAnimation:Lcom/airbnb/lottie/animation/keyframe/IntegerKeyframeAnimation;
+
+    invoke-virtual {p0, p1}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->setValueCallback(Lcom/airbnb/lottie/value/LottieValueCallback;)V
+
+    return-void
+
+    :cond_1
+    sget-object v2, Lcom/airbnb/lottie/LottieProperty;->COLOR_FILTER:Landroid/graphics/ColorFilter;
+
+    const/4 v3, 0x0
+
+    if-ne p2, v2, :cond_4
+
+    iget-object p2, p0, Lcom/airbnb/lottie/animation/content/FillContent;->colorFilterAnimation:Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;
+
+    if-eqz p2, :cond_2
+
+    invoke-virtual {v0, p2}, Lcom/airbnb/lottie/model/layer/BaseLayer;->removeAnimation(Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;)V
+
+    :cond_2
+    if-nez p1, :cond_3
+
+    iput-object v3, p0, Lcom/airbnb/lottie/animation/content/FillContent;->colorFilterAnimation:Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;
+
+    return-void
+
+    :cond_3
+    new-instance p2, Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;
+
+    invoke-direct {p2, p1, v3}, Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;-><init>(Lcom/airbnb/lottie/value/LottieValueCallback;Ljava/lang/Object;)V
+
+    iput-object p2, p0, Lcom/airbnb/lottie/animation/content/FillContent;->colorFilterAnimation:Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;
+
+    invoke-virtual {p2, p0}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->addUpdateListener(Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation$AnimationListener;)V
+
+    iget-object p0, p0, Lcom/airbnb/lottie/animation/content/FillContent;->colorFilterAnimation:Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;
+
+    invoke-virtual {v0, p0}, Lcom/airbnb/lottie/model/layer/BaseLayer;->addAnimation(Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;)V
+
+    return-void
+
+    :cond_4
+    sget-object v2, Lcom/airbnb/lottie/LottieProperty;->BLUR_RADIUS:Ljava/lang/Float;
+
+    if-ne p2, v2, :cond_6
+
+    iget-object p2, p0, Lcom/airbnb/lottie/animation/content/FillContent;->blurAnimation:Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;
+
+    if-eqz p2, :cond_5
+
+    invoke-virtual {p2, p1}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->setValueCallback(Lcom/airbnb/lottie/value/LottieValueCallback;)V
+
+    return-void
+
+    :cond_5
+    new-instance p2, Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;
+
+    invoke-direct {p2, p1, v3}, Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;-><init>(Lcom/airbnb/lottie/value/LottieValueCallback;Ljava/lang/Object;)V
+
+    iput-object p2, p0, Lcom/airbnb/lottie/animation/content/FillContent;->blurAnimation:Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;
+
+    invoke-virtual {p2, p0}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->addUpdateListener(Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation$AnimationListener;)V
+
+    iget-object p0, p0, Lcom/airbnb/lottie/animation/content/FillContent;->blurAnimation:Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;
+
+    invoke-virtual {v0, p0}, Lcom/airbnb/lottie/model/layer/BaseLayer;->addAnimation(Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;)V
+
+    return-void
+
+    :cond_6
+    const/4 p0, 0x5
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    if-ne p2, p0, :cond_7
+
+    if-eqz v1, :cond_7
+
+    iget-object p0, v1, Lcom/airbnb/lottie/animation/keyframe/DropShadowKeyframeAnimation;->color:Lcom/airbnb/lottie/animation/keyframe/ColorKeyframeAnimation;
+
+    invoke-virtual {p0, p1}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->setValueCallback(Lcom/airbnb/lottie/value/LottieValueCallback;)V
+
+    return-void
+
+    :cond_7
+    sget-object p0, Lcom/airbnb/lottie/LottieProperty;->DROP_SHADOW_OPACITY:Ljava/lang/Float;
+
+    if-ne p2, p0, :cond_8
+
+    if-eqz v1, :cond_8
+
+    invoke-virtual {v1, p1}, Lcom/airbnb/lottie/animation/keyframe/DropShadowKeyframeAnimation;->setOpacityCallback(Lcom/airbnb/lottie/value/LottieValueCallback;)V
+
+    return-void
+
+    :cond_8
+    sget-object p0, Lcom/airbnb/lottie/LottieProperty;->DROP_SHADOW_DIRECTION:Ljava/lang/Float;
+
+    if-ne p2, p0, :cond_9
+
+    if-eqz v1, :cond_9
+
+    iget-object p0, v1, Lcom/airbnb/lottie/animation/keyframe/DropShadowKeyframeAnimation;->direction:Lcom/airbnb/lottie/animation/keyframe/FloatKeyframeAnimation;
+
+    invoke-virtual {p0, p1}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->setValueCallback(Lcom/airbnb/lottie/value/LottieValueCallback;)V
+
+    return-void
+
+    :cond_9
+    sget-object p0, Lcom/airbnb/lottie/LottieProperty;->DROP_SHADOW_DISTANCE:Ljava/lang/Float;
+
+    if-ne p2, p0, :cond_a
+
+    if-eqz v1, :cond_a
+
+    iget-object p0, v1, Lcom/airbnb/lottie/animation/keyframe/DropShadowKeyframeAnimation;->distance:Lcom/airbnb/lottie/animation/keyframe/FloatKeyframeAnimation;
+
+    invoke-virtual {p0, p1}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->setValueCallback(Lcom/airbnb/lottie/value/LottieValueCallback;)V
+
+    return-void
+
+    :cond_a
+    sget-object p0, Lcom/airbnb/lottie/LottieProperty;->DROP_SHADOW_RADIUS:Ljava/lang/Float;
+
+    if-ne p2, p0, :cond_b
+
+    if-eqz v1, :cond_b
+
+    iget-object p0, v1, Lcom/airbnb/lottie/animation/keyframe/DropShadowKeyframeAnimation;->radius:Lcom/airbnb/lottie/animation/keyframe/FloatKeyframeAnimation;
+
+    invoke-virtual {p0, p1}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->setValueCallback(Lcom/airbnb/lottie/value/LottieValueCallback;)V
+
+    :cond_b
+    return-void
+.end method
+
+.method public final draw(Landroid/graphics/Canvas;Landroid/graphics/Matrix;I)V
+    .locals 9
+
+    iget-object v0, p0, Lcom/airbnb/lottie/animation/content/FillContent;->paint:Lcom/airbnb/lottie/animation/LPaint;
+
+    iget-boolean v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->hidden:Z
+
+    if-eqz v1, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->colorAnimation:Lcom/airbnb/lottie/animation/keyframe/ColorKeyframeAnimation;
+
+    iget-object v2, v1, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->keyframesWrapper:Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation$KeyframesWrapper;
+
+    invoke-interface {v2}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation$KeyframesWrapper;->getCurrentKeyframe()Lcom/airbnb/lottie/value/Keyframe;
+
+    move-result-object v2
+
+    invoke-virtual {v1}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->getInterpolatedCurrentKeyframeProgress()F
+
+    move-result v3
+
+    invoke-virtual {v1, v2, v3}, Lcom/airbnb/lottie/animation/keyframe/ColorKeyframeAnimation;->getIntValue(Lcom/airbnb/lottie/value/Keyframe;F)I
+
+    move-result v1
+
+    int-to-float p3, p3
+
+    const/high16 v2, 0x437f0000    # 255.0f
+
+    div-float/2addr p3, v2
+
+    iget-object v3, p0, Lcom/airbnb/lottie/animation/content/FillContent;->opacityAnimation:Lcom/airbnb/lottie/animation/keyframe/IntegerKeyframeAnimation;
+
+    invoke-virtual {v3}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->getValue()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/Integer;
+
+    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
+
+    move-result v3
+
+    int-to-float v3, v3
+
+    mul-float/2addr v3, p3
+
+    const/high16 v4, 0x42c80000    # 100.0f
+
+    div-float/2addr v3, v4
+
+    mul-float/2addr v3, v2
+
+    float-to-int v3, v3
+
+    sget-object v4, Lcom/airbnb/lottie/utils/MiscUtils;->pathFromDataCurrentPoint:Landroid/graphics/PointF;
+
+    const/16 v4, 0xff
+
+    invoke-static {v4, v3}, Ljava/lang/Math;->min(II)I
+
+    move-result v4
+
+    const/4 v5, 0x0
+
+    invoke-static {v5, v4}, Ljava/lang/Math;->max(II)I
+
+    move-result v4
+
+    shl-int/lit8 v4, v4, 0x18
+
+    const v6, 0xffffff
+
+    and-int/2addr v1, v6
+
+    or-int/2addr v1, v4
+
+    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
+
+    iget-object v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->colorFilterAnimation:Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Lcom/airbnb/lottie/animation/keyframe/ValueCallbackKeyframeAnimation;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/graphics/ColorFilter;
+
+    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
+
+    :cond_1
+    iget-object v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->blurAnimation:Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;
+
+    if-eqz v1, :cond_5
+
+    invoke-virtual {v1}, Lcom/airbnb/lottie/animation/keyframe/BaseKeyframeAnimation;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Float;
+
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+
+    move-result v1
+
+    const/4 v4, 0x0
+
+    cmpl-float v4, v1, v4
+
+    if-nez v4, :cond_2
+
+    const/4 v4, 0x0
+
+    invoke-virtual {v0, v4}, Landroid/graphics/Paint;->setMaskFilter(Landroid/graphics/MaskFilter;)Landroid/graphics/MaskFilter;
+
+    goto :goto_1
+
+    :cond_2
+    iget v4, p0, Lcom/airbnb/lottie/animation/content/FillContent;->blurMaskFilterRadius:F
+
+    cmpl-float v4, v1, v4
+
+    if-eqz v4, :cond_4
+
+    iget-object v4, p0, Lcom/airbnb/lottie/animation/content/FillContent;->layer:Lcom/airbnb/lottie/model/layer/BaseLayer;
+
+    iget v6, v4, Lcom/airbnb/lottie/model/layer/BaseLayer;->blurMaskFilterRadius:F
+
+    cmpl-float v6, v6, v1
+
+    if-nez v6, :cond_3
+
+    iget-object v4, v4, Lcom/airbnb/lottie/model/layer/BaseLayer;->blurMaskFilter:Landroid/graphics/BlurMaskFilter;
+
+    goto :goto_0
+
+    :cond_3
+    new-instance v6, Landroid/graphics/BlurMaskFilter;
+
+    const/high16 v7, 0x40000000    # 2.0f
+
+    div-float v7, v1, v7
+
+    sget-object v8, Landroid/graphics/BlurMaskFilter$Blur;->NORMAL:Landroid/graphics/BlurMaskFilter$Blur;
+
+    invoke-direct {v6, v7, v8}, Landroid/graphics/BlurMaskFilter;-><init>(FLandroid/graphics/BlurMaskFilter$Blur;)V
+
+    iput-object v6, v4, Lcom/airbnb/lottie/model/layer/BaseLayer;->blurMaskFilter:Landroid/graphics/BlurMaskFilter;
+
+    iput v1, v4, Lcom/airbnb/lottie/model/layer/BaseLayer;->blurMaskFilterRadius:F
+
+    move-object v4, v6
+
+    :goto_0
+    invoke-virtual {v0, v4}, Landroid/graphics/Paint;->setMaskFilter(Landroid/graphics/MaskFilter;)Landroid/graphics/MaskFilter;
+
+    :cond_4
+    :goto_1
+    iput v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->blurMaskFilterRadius:F
+
+    :cond_5
+    iget-object v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->dropShadowAnimation:Lcom/airbnb/lottie/animation/keyframe/DropShadowKeyframeAnimation;
+
+    if-eqz v1, :cond_6
+
+    sget-object v4, Lcom/airbnb/lottie/utils/Utils;->threadLocalPathMeasure:Lcom/airbnb/lottie/utils/Utils$1;
+
+    int-to-float v3, v3
+
+    mul-float/2addr p3, v3
+
+    div-float/2addr p3, v2
+
+    mul-float/2addr p3, v2
+
+    float-to-int p3, p3
+
+    invoke-virtual {v1, v0, p2, p3}, Lcom/airbnb/lottie/animation/keyframe/DropShadowKeyframeAnimation;->applyTo(Lcom/airbnb/lottie/animation/LPaint;Landroid/graphics/Matrix;I)V
+
+    :cond_6
+    iget-object p3, p0, Lcom/airbnb/lottie/animation/content/FillContent;->path:Landroid/graphics/Path;
+
+    invoke-virtual {p3}, Landroid/graphics/Path;->reset()V
+
+    :goto_2
+    iget-object p3, p0, Lcom/airbnb/lottie/animation/content/FillContent;->paths:Ljava/util/List;
+
+    check-cast p3, Ljava/util/ArrayList;
+
+    invoke-virtual {p3}, Ljava/util/ArrayList;->size()I
+
+    move-result p3
+
+    iget-object v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->path:Landroid/graphics/Path;
+
+    if-ge v5, p3, :cond_7
+
+    iget-object p3, p0, Lcom/airbnb/lottie/animation/content/FillContent;->paths:Ljava/util/List;
+
+    check-cast p3, Ljava/util/ArrayList;
+
+    invoke-virtual {p3, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p3
+
+    check-cast p3, Lcom/airbnb/lottie/animation/content/PathContent;
+
+    invoke-interface {p3}, Lcom/airbnb/lottie/animation/content/PathContent;->getPath()Landroid/graphics/Path;
+
+    move-result-object p3
+
+    invoke-virtual {v1, p3, p2}, Landroid/graphics/Path;->addPath(Landroid/graphics/Path;Landroid/graphics/Matrix;)V
+
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_2
+
+    :cond_7
+    invoke-virtual {p1, v1, v0}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final getBounds(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
+    .locals 3
+
+    iget-object p3, p0, Lcom/airbnb/lottie/animation/content/FillContent;->path:Landroid/graphics/Path;
+
+    invoke-virtual {p3}, Landroid/graphics/Path;->reset()V
+
+    const/4 p3, 0x0
+
+    move v0, p3
+
+    :goto_0
+    iget-object v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->paths:Ljava/util/List;
+
+    check-cast v1, Ljava/util/ArrayList;
+
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    iget-object v2, p0, Lcom/airbnb/lottie/animation/content/FillContent;->path:Landroid/graphics/Path;
+
+    if-ge v0, v1, :cond_0
+
+    iget-object v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->paths:Ljava/util/List;
+
+    check-cast v1, Ljava/util/ArrayList;
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/airbnb/lottie/animation/content/PathContent;
+
+    invoke-interface {v1}, Lcom/airbnb/lottie/animation/content/PathContent;->getPath()Landroid/graphics/Path;
+
+    move-result-object v1
+
+    invoke-virtual {v2, v1, p2}, Landroid/graphics/Path;->addPath(Landroid/graphics/Path;Landroid/graphics/Matrix;)V
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v2, p1, p3}, Landroid/graphics/Path;->computeBounds(Landroid/graphics/RectF;Z)V
+
+    iget p0, p1, Landroid/graphics/RectF;->left:F
+
+    const/high16 p2, 0x3f800000    # 1.0f
+
+    sub-float/2addr p0, p2
+
+    iget p3, p1, Landroid/graphics/RectF;->top:F
+
+    sub-float/2addr p3, p2
+
+    iget v0, p1, Landroid/graphics/RectF;->right:F
+
+    add-float/2addr v0, p2
+
+    iget v1, p1, Landroid/graphics/RectF;->bottom:F
+
+    add-float/2addr v1, p2
+
+    invoke-virtual {p1, p0, p3, v0, v1}, Landroid/graphics/RectF;->set(FFFF)V
+
+    return-void
+.end method
+
+.method public final getName()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/airbnb/lottie/animation/content/FillContent;->name:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public final onValueChanged()V
+    .locals 0
+
+    iget-object p0, p0, Lcom/airbnb/lottie/animation/content/FillContent;->lottieDrawable:Lcom/airbnb/lottie/LottieDrawable;
+
+    invoke-virtual {p0}, Lcom/airbnb/lottie/LottieDrawable;->invalidateSelf()V
+
+    return-void
+.end method
+
+.method public final resolveKeyPath(Lcom/airbnb/lottie/model/KeyPath;ILjava/util/List;Lcom/airbnb/lottie/model/KeyPath;)V
+    .locals 0
+
+    invoke-static {p1, p2, p3, p4, p0}, Lcom/airbnb/lottie/utils/MiscUtils;->resolveKeyPath(Lcom/airbnb/lottie/model/KeyPath;ILjava/util/List;Lcom/airbnb/lottie/model/KeyPath;Lcom/airbnb/lottie/animation/content/KeyPathElementContent;)V
+
+    return-void
+.end method
+
+.method public final setContents(Ljava/util/List;Ljava/util/List;)V
+    .locals 2
+
+    const/4 p1, 0x0
+
+    :goto_0
+    invoke-interface {p2}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    if-ge p1, v0, :cond_1
+
+    invoke-interface {p2, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/airbnb/lottie/animation/content/Content;
+
+    instance-of v1, v0, Lcom/airbnb/lottie/animation/content/PathContent;
+
+    if-eqz v1, :cond_0
+
+    iget-object v1, p0, Lcom/airbnb/lottie/animation/content/FillContent;->paths:Ljava/util/List;
+
+    check-cast v0, Lcom/airbnb/lottie/animation/content/PathContent;
+
+    invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    :cond_0
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    return-void
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_label_entries">
+        <item>2 แถว</item>
+        <item>1 แถว</item>
+        <item>ไม่ต้องแสดง</item>
+    </string-array>
+</resources>

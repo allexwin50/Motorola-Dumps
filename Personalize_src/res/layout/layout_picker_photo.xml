@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_gravity="center_horizontal"
+    android:tag="layout/layout_picker_photo_0"
+    android:layout_width="@dimen/m_364dp"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:layout_gravity="center_horizontal"
+        android:id="@id/card"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/m_16dp"
+        app:cardBackgroundColor="@color/sensi_surface_continer"
+        app:cardCornerRadius="@dimen/m_24dp"
+        app:cardElevation="0.0dip">
+        <RelativeLayout
+            android:id="@id/circle_palette_container"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:id="@id/circle_picker_highlighter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentTop="true"
+                android:layout_centerHorizontal="true"
+                android:layout_marginVertical="@dimen/m_24dp">
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+                    android:id="@id/highlighter_light"
+                    android:visibility="gone"
+                    android:layout_width="@dimen/m_36dp"
+                    android:layout_height="@dimen/m_36dp"
+                    android:src="@drawable/ic_light_mode"
+                    android:scaleType="center"
+                    android:layout_marginHorizontal="@dimen/m_4dp"
+                    app:shapeAppearanceOverlay="@style/highlighterIconSmall" />
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+                    android:id="@id/highlighter_dark"
+                    android:visibility="gone"
+                    android:layout_width="@dimen/m_36dp"
+                    android:layout_height="@dimen/m_36dp"
+                    android:src="@drawable/ic_dark_mode"
+                    android:scaleType="center"
+                    android:layout_marginHorizontal="@dimen/m_4dp"
+                    app:shapeAppearanceOverlay="@style/highlighterIconSmall" />
+            </LinearLayout>
+            <RelativeLayout
+                android:id="@id/photo_palette_view_container"
+                android:clipChildren="false"
+                android:layout_width="@dimen/m_364dp"
+                android:layout_height="@dimen/m_364dp">
+                <com.motorola.personalize.view.PhotoColorPickerView
+                    android:id="@id/photo_palette_view"
+                    android:layout_width="@dimen/m_364dp"
+                    android:layout_height="@dimen/m_364dp"
+                    app:previewRadius="@dimen/m_24dp"
+                    app:previewSize="@dimen/m_88dp" />
+                <RelativeLayout
+                    android:clipChildren="false"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/m_88dp"
+                    android:layout_alignParentTop="true"
+                    android:paddingHorizontal="@dimen/m_92dp"
+                    android:paddingVertical="@dimen/m_4dp">
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@id/color_start_top"
+                        android:padding="1.0dip"
+                        android:layout_width="@dimen/m_36dp"
+                        android:layout_height="@dimen/m_36dp"
+                        android:src="@drawable/color_preview_fg_light"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentStart="true"
+                        app:contentPadding="@dimen/m_3dp"
+                        app:shapeAppearance="@style/CircleShapeImageViewStyle"
+                        app:strokeColor="#ffffffff"
+                        app:strokeWidth="2.0dip" />
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@id/color_start_bottom"
+                        android:padding="1.0dip"
+                        android:layout_width="@dimen/m_36dp"
+                        android:layout_height="@dimen/m_36dp"
+                        android:src="@drawable/ic_dark_mode_preview"
+                        android:layout_alignParentBottom="true"
+                        android:layout_alignParentStart="true"
+                        app:contentPadding="@dimen/m_7dp"
+                        app:shapeAppearance="@style/CircleShapeImageViewStyle"
+                        app:strokeColor="#ffffffff"
+                        app:strokeWidth="2.0dip" />
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@id/color_end_top"
+                        android:padding="1.0dip"
+                        android:layout_width="@dimen/m_36dp"
+                        android:layout_height="@dimen/m_36dp"
+                        android:src="@drawable/color_preview_fg_light"
+                        android:layout_alignParentTop="true"
+                        android:layout_alignParentEnd="true"
+                        app:contentPadding="@dimen/m_3dp"
+                        app:shapeAppearance="@style/CircleShapeImageViewStyle"
+                        app:strokeColor="#ffffffff"
+                        app:strokeWidth="2.0dip" />
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@id/color_end_bottom"
+                        android:padding="1.0dip"
+                        android:layout_width="@dimen/m_36dp"
+                        android:layout_height="@dimen/m_36dp"
+                        android:src="@drawable/ic_dark_mode_preview"
+                        android:layout_alignParentBottom="true"
+                        android:layout_alignParentEnd="true"
+                        app:contentPadding="@dimen/m_7dp"
+                        app:shapeAppearance="@style/CircleShapeImageViewStyle"
+                        app:strokeColor="#ffffffff"
+                        app:strokeWidth="2.0dip" />
+                </RelativeLayout>
+                <TextView
+                    android:textColor="@color/color_picker_tip_text"
+                    android:id="@id/photo_palette_tip"
+                    android:paddingTop="@dimen/m_8dp"
+                    android:paddingBottom="@dimen/m_15dp"
+                    android:layout_width="@dimen/m_210dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="@dimen/m_20dp"
+                    android:text="@string/color_picker_gallery_tip"
+                    android:layout_above="@id/center_arch"
+                    android:layout_centerHorizontal="true"
+                    android:paddingHorizontal="@dimen/m_16dp" />
+                <View
+                    android:id="@id/center_arch"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip"
+                    android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <TextView
+        android:gravity="center_horizontal"
+        android:id="@id/text"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/color_picker_gallery_toast"
+        android:layout_below="@id/card"
+        style="@style/photoPickerTip" />
+</RelativeLayout>

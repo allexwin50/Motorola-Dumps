@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="bottom|center"
+    android:id="@id/root_view"
+    android:background="@android:color/transparent"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:id="@id/dialog"
+        android:background="@drawable/list_preference_dialog"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:textSize="@dimen/custom_list_preference_title"
+            android:textColor="@color/custom_list_preference_title"
+            android:id="@id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/custom_list_preference_title_margin"
+            android:layout_marginBottom="@dimen/custom_list_preference_title_margin_bottom"
+            android:text="Dot Style"
+            android:layout_marginStart="@dimen/custom_list_preference_title_margin"
+            android:textFontWeight="700" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@id/recycler_view"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/title" />
+        <TextView
+            android:textSize="@dimen/custom_list_preference_cancel"
+            android:textColor="@color/custom_list_preference_cancel"
+            android:gravity="center"
+            android:id="@id/cancel"
+            android:background="@drawable/custom_list_preference_cancel_bg"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/custom_list_preference_cancel_height"
+            android:layout_margin="@dimen/custom_list_preference_cancel_margin"
+            android:text="@string/custom_list_preference_cancel"
+            android:layout_below="@id/recycler_view"
+            android:layout_alignParentEnd="true"
+            android:textFontWeight="700" />
+    </RelativeLayout>
+</LinearLayout>

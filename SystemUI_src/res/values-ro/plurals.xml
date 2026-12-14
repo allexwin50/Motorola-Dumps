@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">Acum %d de zile</item>
+        <item quantity="one">Acum %d zi</item>
+        <item quantity="few">Acum %d zile</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">Acum %d de minute</item>
+        <item quantity="one">Acum %d minut</item>
+        <item quantity="few">Acum %d minute</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">Acum %d de ani</item>
+        <item quantity="one">Acum %d an</item>
+        <item quantity="few">Acum %d ani</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Codul PIN pentru cartela SIM %1$s este incorect, au mai rămas %2$d încercări.</item>
+        <item quantity="one">Codul PIN pentru cartela SIM %1$s este incorect, a mai rămas %2$d încercare înainte ca introducerea codului PUK al cartelei SIM să fie necesară pentru deblocarea dispozitivului.</item>
+        <item quantity="few">Codul PIN pentru cartela SIM %1$s este incorect, au mai rămas %2$d încercări.</item>
+    </plurals>
+</resources>

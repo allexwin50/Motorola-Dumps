@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Codesc PIN dla SIM %1$s falé. Al te resta ciamó %2$d tentatifs.</item>
+        <item quantity="one">"Codesc PIN dla SIM %1$s falé. T'as ciamó %2$d n tentatif denanco messëi dé ite le codesc PUK dla SIM por desbloché l'aparat."</item>
+    </plurals>
+</resources>

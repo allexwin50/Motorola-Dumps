@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="center_horizontal"
+        android:height="12.399994dip"
+        android:width="18.599976dip">
+        <vector
+            android:height="4.0dip"
+            android:width="6.0dip"
+            android:autoMirrored="true"
+            android:viewportWidth="12.0"
+            android:viewportHeight="8.0">
+            <path
+                android:fillColor="#03bbbbbb"
+                android:pathData="M7.664,6.504C6.872,7.691 5.128,7.691 4.336,6.504L0,-0L12,0L7.664,6.504Z" />
+        </vector>
+    </item>
+    <item
+        android:gravity="center_horizontal"
+        android:height="11.199982dip"
+        android:width="16.199982dip">
+        <vector
+            android:height="4.0dip"
+            android:width="6.0dip"
+            android:autoMirrored="true"
+            android:viewportWidth="12.0"
+            android:viewportHeight="8.0">
+            <path
+                android:fillColor="#14bbbbbb"
+                android:pathData="M7.664,6.504C6.872,7.691 5.128,7.691 4.336,6.504L0,-0L12,0L7.664,6.504Z" />
+        </vector>
+    </item>
+    <item
+        android:gravity="center_horizontal"
+        android:height="9.799988dip"
+        android:width="14.699982dip">
+        <vector
+            android:height="4.0dip"
+            android:width="6.0dip"
+            android:autoMirrored="true"
+            android:viewportWidth="12.0"
+            android:viewportHeight="8.0">
+            <path
+                android:fillColor="#26bbbbbb"
+                android:pathData="M7.664,6.504C6.872,7.691 5.128,7.691 4.336,6.504L0,-0L12,0L7.664,6.504Z" />
+        </vector>
+    </item>
+    <item
+        android:gravity="center_horizontal"
+        android:height="8.799988dip"
+        android:width="13.199982dip">
+        <vector
+            android:height="4.0dip"
+            android:width="6.0dip"
+            android:autoMirrored="true"
+            android:viewportWidth="12.0"
+            android:viewportHeight="8.0">
+            <path
+                android:fillColor="#38bbbbbb"
+                android:pathData="M7.664,6.504C6.872,7.691 5.128,7.691 4.336,6.504L0,-0L12,0L7.664,6.504Z" />
+        </vector>
+    </item>
+    <item
+        android:gravity="center_horizontal"
+        android:height="8.0dip"
+        android:width="12.0dip">
+        <vector
+            android:height="4.0dip"
+            android:width="6.0dip"
+            android:autoMirrored="true"
+            android:viewportWidth="12.0"
+            android:viewportHeight="8.0">
+            <path
+                android:fillColor="@color/ls_widget_preview_pop_bg"
+                android:pathData="M7.664,6.504C6.872,7.691 5.128,7.691 4.336,6.504L0,-0L12,0L7.664,6.504Z" />
+        </vector>
+    </item>
+</layer-list>

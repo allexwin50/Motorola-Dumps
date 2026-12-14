@@ -1,0 +1,12 @@
+        Third-Party Software for MotoPlugin_Sdk (aar), v3.1.1
+
+The following 3rd-party software packages may be used by or distributed with MotoPlugin_Sdk aar package. Any information relevant to third-party vendors listed below are collected using common, reasonable means.
+
+Date generated: 2024-10-11
+Revision ID: 2368a2556d870b4b964661fef1c9850a938e7752
+FOSSA：https://fossa.mot.com/projects/custom%2B1%2FMotoPlugin_Sdk/refs/branch/main/2368a2556d870b4b964661fef1c9850a938e7752
+--------------------------------------------------------------------------------
+LICENSE: Motorola Mobility LLC Confidential and Restricted
+--------------------------------------------------------------------------------
+
+

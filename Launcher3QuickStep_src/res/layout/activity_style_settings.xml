@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    android:id="@id/content_parent"
+    android:background="@color/home_settings_bg"
+    android:paddingTop="@dimen/home_setting_main_page_padding"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout
+        android:theme="@style/HomeSettings.CollapsingToolbar"
+        android:id="@id/app_bar"
+        android:background="@color/home_settings_bg"
+        android:fitsSystemWindows="true"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/appbar_layout_height"
+        android:outlineSpotShadowColor="@android:color/transparent"
+        android:outlineAmbientShadowColor="@android:color/transparent">
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@id/collapsing_toolbar"
+            android:background="@color/home_settings_bg"
+            android:clipToPadding="false"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            app:collapsedTitleGravity="start"
+            app:collapsedTitleTextAppearance="@style/collapseText"
+            app:contentScrim="@color/home_settings_bg"
+            app:expandedTitleGravity="start|bottom|center"
+            app:expandedTitleMarginBottom="14.0dip"
+            app:expandedTitleMarginEnd="24.0dip"
+            app:expandedTitleMarginStart="@dimen/collapsing_toolbar_expanded_title_margin_start"
+            app:expandedTitleMarginTop="8.0dip"
+            app:expandedTitleTextAppearance="@style/expendText"
+            app:layout_scrollFlags="exitUntilCollapsed|scroll|snap"
+            app:maxLines="5"
+            app:scrimAnimationDuration="50"
+            app:statusBarScrim="@color/home_settings_bg"
+            app:title="@string/home_screen_app_organization"
+            app:titleCollapseMode="fade"
+            app:toolbarId="@id/action_bar">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                app:layout_collapseMode="pin">
+                <android.widget.Toolbar
+                    android:id="@id/action_bar"
+                    android:background="@android:color/transparent"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/home_setting_tool_bar_height"
+                    android:transitionName="shared_element_view"
+                    app:buttonGravity="center_vertical"
+                    style="@style/HomeSetting.Toolbar.WithBackButton" />
+                <View
+                    android:id="@id/divider"
+                    android:background="@color/home_setting_divider"
+                    android:layout_width="fill_parent"
+                    android:layout_height="1.0dip" />
+            </LinearLayout>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/root_view"
+        android:background="@color/home_settings_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@id/settings_content"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:id="@id/subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/home_screen_app_organization_subtitle"
+                android:layout_marginStart="@dimen/collapsing_toolbar_expanded_title_margin_start"
+                android:layout_marginEnd="24.0dip"
+                style="@style/homeSettingSubtitle" />
+            <LinearLayout
+                android:gravity="center_horizontal"
+                android:orientation="horizontal"
+                android:id="@id/preview_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content" />
+            <LinearLayout
+                android:gravity="center"
+                android:orientation="vertical"
+                android:id="@id/setting_item_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

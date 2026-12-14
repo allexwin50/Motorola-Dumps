@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.navgesture.tutorial.TutorialView
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/contentContainer"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@id/hintText"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/cli_recents_tutorial_view_padding_horizontal"
+            android:layout_marginVertical="@dimen/cli_recents_tutorial_view_padding_vertical"
+            app:layout_constraintBottom_toTopOf="@id/actionNext"
+            app:layout_constraintEnd_toStartOf="@id/closeButton"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <ImageView
+            android:id="@id/closeButton"
+            android:padding="@dimen/cli_recents_tutorial_close_button_padding"
+            android:layout_width="@dimen/cli_recents_tutorial_close_button_size"
+            android:layout_height="@dimen/cli_recents_tutorial_close_button_size"
+            android:src="@drawable/zz_moto_cli_close_tutorial"
+            android:scaleType="fitCenter"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/hintText"
+            app:layout_constraintTop_toTopOf="parent" />
+        <TextView
+            android:id="@id/progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/cli_recents_tutorial_view_padding_horizontal"
+            android:layout_marginStart="@dimen/cli_recents_tutorial_view_padding_vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/actionNext"
+            app:layout_constraintHorizontal_chainStyle="spread_inside"
+            app:layout_constraintStart_toStartOf="parent" />
+        <TextView
+            android:id="@id/actionNext"
+            android:paddingBottom="@dimen/cli_recents_tutorial_view_padding_vertical"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/cli_recents_tutorial_view_padding_horizontal"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/progress"
+            app:layout_constraintTop_toBottomOf="@id/hintText" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View
+        android:id="@id/arrowView"
+        android:layout_width="@dimen/cli_recents_tutorial_arrow_width"
+        android:layout_height="@dimen/cli_recents_tutorial_arrow_height" />
+</com.motorola.systemui.cli.navgesture.tutorial.TutorialView>

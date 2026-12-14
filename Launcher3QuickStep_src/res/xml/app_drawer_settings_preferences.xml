@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.launcher3.widget.CustomSwitchPreference
+        android:persistent="true"
+        android:title="@string/all_apps_suggestions_title"
+        android:key="pref_appSuggestions"
+        android:defaultValue="@bool/all_apps_suggestions_default"
+        app:allowDividerAbove="false"
+        app:singleLineTitle="false" />
+    <com.android.launcher3.widget.CustomSwitchPreference
+        android:persistent="true"
+        android:title="@string/hotseat_suggestions_title"
+        android:key="pref_hotseatSuggestions"
+        android:summary="@string/hotseat_suggestions_summary"
+        android:defaultValue="@bool/hotseat_suggestions_default"
+        app:allowDividerAbove="false"
+        app:singleLineTitle="false" />
+    <com.android.launcher3.widget.CustomSwitchPreference
+        android:persistent="true"
+        android:title="@string/auto_add_shortcuts_label"
+        android:key="pref_add_icon_to_home"
+        android:summary="@string/auto_add_shortcuts_description"
+        android:defaultValue="@bool/add_icon_preference_default"
+        app:allowDividerAbove="false"
+        app:singleLineTitle="false" />
+</androidx.preference.PreferenceScreen>

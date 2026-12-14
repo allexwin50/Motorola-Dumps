@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.personalize.app.sound.CheckedListItem
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/m_72dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <CheckedTextView
+        android:textSize="@dimen/m_20sp"
+        android:ellipsize="marquee"
+        android:gravity="center_vertical"
+        android:id="@id/checked_text_view"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:minHeight="?android:listPreferredItemHeightSmall"
+        android:maxLines="2"
+        android:maxLength="20"
+        android:drawablePadding="@dimen/m_20dp"
+        android:layout_weight="1.0"
+        android:drawableStart="?android:listChoiceIndicatorSingle"
+        android:paddingStart="@dimen/m_20dp"
+        android:paddingEnd="?android:dialogPreferredPadding"
+        android:drawableTint="@color/checked_textview_tint"
+        android:layout_marginVertical="@dimen/m_4dp"
+        android:textFontWeight="500"
+        style="@style/RingtoneTitleText" />
+    <ImageView
+        android:id="@id/work_icon"
+        android:layout_width="@dimen/m_18dp"
+        android:layout_height="@dimen/m_18dp"
+        android:scaleType="centerCrop"
+        android:layout_marginEnd="@dimen/m_20dp" />
+    <com.motorola.personalize.app.sound.CirclePlayer
+        android:gravity="center_vertical"
+        android:id="@id/player"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/m_15dp"
+        android:layout_marginBottom="@dimen/m_15dp"
+        android:contentDescription="@string/cd_player_button"
+        android:layout_marginEnd="@dimen/m_28dp"
+        app:outside_radius="@dimen/m_10dp"
+        app:progress_width="@dimen/m_2dp" />
+</com.motorola.personalize.app.sound.CheckedListItem>

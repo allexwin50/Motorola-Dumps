@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.CliNotificationShadeWindowView
+    android:fitsSystemWindows="true"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:sysui="http://schemas.android.com/apk/res-auto">
+    <include
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        layout="@layout/cli_panel_container" />
+    <com.motorola.systemui.cli.notification.CliHorizontalSlideView
+        android:id="@id/cli_headsup"
+        android:visibility="gone"
+        android:clickable="true"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />- <com.motorola.systemui.cli.CliWallpaperUnlockView
+        android:id="@id/cli_depth_unlock_scrim"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <ViewStub
+        android:id="@id/cli_bouncer_static_blur_view_stub"
+        android:layout="@layout/cli_bouncer_static_blur_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <FrameLayout
+        android:id="@id/cli_keyguard_bouncer_container"
+        android:background="@android:color/transparent"
+        android:visibility="invisible"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <com.android.systemui.statusbar.LightRevealScrim
+        android:id="@id/front_light_reveal_scrim"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <View
+        android:id="@id/unlocking_scrim_in_front"
+        android:background="@android:color/black"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <View
+        android:id="@id/cli_logo_view"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</com.motorola.systemui.cli.CliNotificationShadeWindowView>

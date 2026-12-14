@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.smartplugins.ui.ExtraActionView
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@id/extra_action"
+    android:background="@drawable/sp_extra_action_bg"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/sp_extra_action_height"
+    style="?android:borderlessButtonStyle"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/image"
+        android:paddingTop="@dimen/sp_extra_action_icon_padding_top"
+        android:layout_width="@dimen/sp_extra_action_icon_size"
+        android:layout_height="@dimen/sp_extra_action_icon_size"
+        android:layout_marginEnd="@dimen/sp_extra_action_icon_gap" />
+    <TextView
+        android:textSize="@dimen/sp_extra_action_text_size"
+        android:textColor="@color/sp_extra_action_font_color"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@id/text"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent" />
+</com.android.launcher3.smartplugins.ui.ExtraActionView>

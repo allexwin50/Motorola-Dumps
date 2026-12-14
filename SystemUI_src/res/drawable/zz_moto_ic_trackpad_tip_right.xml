@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="12.0dip"
+    android:width="9.0dip"
+    android:viewportWidth="9.0"
+    android:viewportHeight="12.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/trackpad_guide_background"
+        android:pathData="M0,12L0,0L6.5147,4.3242C7.4338,4.9343 7.6821,6.1706 7.0694,7.0856C6.9244,7.3021 6.7383,7.4883 6.5214,7.6335L0,12Z"
+        android:strokeColor="#00000000"
+        android:strokeWidth="1.0"
+        android:fillType="evenOdd" />
+</vector>

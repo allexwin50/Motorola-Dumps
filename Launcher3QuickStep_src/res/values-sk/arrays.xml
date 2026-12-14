@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_label_entries">
+        <item>2 riadky</item>
+        <item>1 riadok</item>
+        <item>Nezobrazovať</item>
+    </string-array>
+</resources>

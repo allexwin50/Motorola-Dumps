@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_label_entries">
+        <item>2 पंक्त्या</item>
+        <item>1 पंक्ती</item>
+        <item>दर्शवू नका</item>
+    </string-array>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="24.0dip"
+    android:width="48.0dip"
+    android:viewportWidth="48.0"
+    android:viewportHeight="24.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/split_suggest_close_btn_color"
+        android:pathData="M19.003,5.628L23.999,10.625L28.997,5.628L30.371,7.003L25.374,11.999L30.371,16.997L28.997,18.371L23.999,13.374L19.003,18.371L17.628,16.997L22.625,11.999L17.628,7.003L19.003,5.628Z"
+        android:fillType="evenOdd" />
+</vector>

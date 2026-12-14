@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">ᏂᏚᏳᎪᏛᎾ SIM %1$s PIN ᎠᏍᏓᏩᏛᏍᏙᏗ, ᏂᎯ ᏣᎭ %2$d ᎤᏓᎷᎳ ᏂᏗᏨᏁᏗ.</item>
+        <item quantity="one">ᏂᏚᏳᎪᏛᎾ SIM %1$s PIN ᎠᏍᏓᏩᏛᏍᏙᏗ, ᏂᎯ ᏣᎭ %2$d ᎤᏓᎷᎳ ᏂᏗᏨᏁᏗ ᎤᏓᎷᎸ ᏂᎯ ᎠᏎ ᎦᏬᎯᎵᏴᏓ SIM PUK ᎠᏍᏓᏩᏛᏍᏙᏗ ᎾᎢ ᎦᏐᎭᎾᎳᎩᏍᏗ ᏣᏤᎵ ᏥᏂᎬᏅᏗᏓᎾ.</item>
+    </plurals>
+</resources>

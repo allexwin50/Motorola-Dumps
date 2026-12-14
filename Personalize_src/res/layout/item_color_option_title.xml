@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/item_color_option_title_0"
+    android:focusable="false"
+    android:clickable="false"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:gravity="start|center"
+        android:id="@id/title"
+        android:focusable="false"
+        android:clickable="false"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/m_48dp"
+        android:text="@string/color_source_basic"
+        android:layout_marginHorizontal="@dimen/m_4dp"
+        style="@style/colorSourceTitle" />
+</RelativeLayout>

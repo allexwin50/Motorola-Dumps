@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.personalize.view.ControlPanel
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:id="@id/content"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginVertical="@dimen/m_8dp"
+        app:cardBackgroundColor="@color/control_panel_bg_color"
+        app:cardCornerRadius="@dimen/control_panel_bg_radius"
+        app:cardElevation="@dimen/m_2dp">
+        <RelativeLayout
+            android:focusable="true"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <RelativeLayout
+                android:id="@id/title_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/m_56dp"
+                android:layout_marginTop="@dimen/m_10dp"
+                android:layout_alignParentTop="true"
+                android:paddingHorizontal="@dimen/m_12dp">
+                <include
+                    layout="@layout/lock_control_panel_title_layout" />
+            </RelativeLayout>
+            <androidx.core.widget.NestedScrollView
+                android:id="@id/content_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:layout_below="@id/title_layout"
+                android:layout_alignParentBottom="true">
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:paddingTop="@dimen/m_12dp"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/cp_list"
+                        android:fadingEdgeLength="@dimen/m_16dp"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:requiresFadingEdge="horizontal" />
+                    <View
+                        android:background="@color/ls_panel_divider_color"
+                        android:layout_width="fill_parent"
+                        android:layout_height="@dimen/m_1dp"
+                        android:layout_marginHorizontal="@dimen/m_24dp"
+                        android:layout_marginVertical="@dimen/m_18dp" />
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@id/cp_sub_list"
+                        android:background="@drawable/bg_lock_cp"
+                        android:fadingEdgeLength="@dimen/m_16dp"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:requiresFadingEdge="horizontal" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+</com.motorola.personalize.view.ControlPanel>

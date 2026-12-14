@@ -1,0 +1,112 @@
+.class public final synthetic Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# instance fields
+.field public final synthetic $r8$classId:I
+
+.field public synthetic f$0:Lcom/android/compose/animation/scene/content/ContentScopeImpl;
+
+.field public synthetic f$1:Lcom/android/compose/animation/scene/ElementKey;
+
+.field public synthetic f$2:Landroidx/compose/ui/Modifier;
+
+.field public synthetic f$3:Lkotlin/jvm/functions/Function3;
+
+.field public synthetic f$4:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->$r8$classId:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 14
+
+    iget v0, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->$r8$classId:I
+
+    sget-object v1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-object v2, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->f$0:Lcom/android/compose/animation/scene/content/ContentScopeImpl;
+
+    iget-object v3, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->f$1:Lcom/android/compose/animation/scene/ElementKey;
+
+    iget-object v4, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->f$2:Landroidx/compose/ui/Modifier;
+
+    iget-object v5, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->f$3:Lkotlin/jvm/functions/Function3;
+
+    iget p0, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->f$4:I
+
+    move-object v6, p1
+
+    check-cast v6, Landroidx/compose/runtime/Composer;
+
+    move-object/from16 v0, p2
+
+    check-cast v0, Ljava/lang/Integer;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    or-int/lit8 p0, p0, 0x1
+
+    invoke-static {p0}, Landroidx/compose/runtime/RecomposeScopeImplKt;->updateChangedFlags(I)I
+
+    move-result v7
+
+    invoke-virtual/range {v2 .. v7}, Lcom/android/compose/animation/scene/content/ContentScopeImpl;->Element(Lcom/android/compose/animation/scene/ElementKey;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)V
+
+    return-object v1
+
+    :pswitch_0
+    iget-object v8, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->f$0:Lcom/android/compose/animation/scene/content/ContentScopeImpl;
+
+    iget-object v9, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->f$1:Lcom/android/compose/animation/scene/ElementKey;
+
+    iget-object v10, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->f$2:Landroidx/compose/ui/Modifier;
+
+    iget-object v11, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->f$3:Lkotlin/jvm/functions/Function3;
+
+    iget p0, p0, Lcom/android/compose/animation/scene/content/ContentScopeImpl$$ExternalSyntheticLambda0;->f$4:I
+
+    move-object v12, p1
+
+    check-cast v12, Landroidx/compose/runtime/Composer;
+
+    move-object/from16 v0, p2
+
+    check-cast v0, Ljava/lang/Integer;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    or-int/lit8 p0, p0, 0x1
+
+    invoke-static {p0}, Landroidx/compose/runtime/RecomposeScopeImplKt;->updateChangedFlags(I)I
+
+    move-result v13
+
+    invoke-virtual/range {v8 .. v13}, Lcom/android/compose/animation/scene/content/ContentScopeImpl;->ElementWithValues(Lcom/android/compose/animation/scene/ElementKey;Landroidx/compose/ui/Modifier;Lkotlin/jvm/functions/Function3;Landroidx/compose/runtime/Composer;I)V
+
+    return-object v1
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

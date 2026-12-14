@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/my_action_menu_item_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/menu_icon"
+        android:layout_width="@dimen/m_32dp"
+        android:layout_height="@dimen/m_32dp"
+        android:layout_marginTop="@dimen/m_19dp"
+        android:layout_centerHorizontal="true"
+        app:tint="@color/ma_menu_icon_color" />
+    <TextView
+        android:id="@id/menu_title"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/m_32dp"
+        android:layout_marginTop="@dimen/m_8dp"
+        android:layout_below="@id/menu_icon"
+        android:layout_centerHorizontal="true"
+        android:layout_marginHorizontal="@dimen/m_2dp"
+        style="@style/MyActionMenuText" />
+</RelativeLayout>

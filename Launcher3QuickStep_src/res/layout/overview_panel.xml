@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.quickstep.views.LauncherRecentsView
+        android:id="@id/overview_panel"
+        android:visibility="invisible"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:accessibilityPaneTitle="@string/accessibility_recent_apps" />
+    <include
+        android:id="@id/overview_layout_select_tab_view"
+        layout="@layout/overview_layout_selector_container" />
+    <include
+        android:id="@id/overview_actions_view"
+        layout="@layout/overview_actions_container" />
+    <TextView
+        android:textSize="14.0dip"
+        android:textColor="@color/n1_20"
+        android:layout_gravity="bottom|center"
+        android:id="@id/gesture_hint"
+        android:visibility="invisible"
+        android:layout_width="wrap_content"
+        android:layout_height="20.0dip"
+        android:text="@string/gesture_hint_msg"
+        android:alpha="0.5"
+        android:lineHeight="20.0dip"
+        android:textFontWeight="400" />
+</merge>

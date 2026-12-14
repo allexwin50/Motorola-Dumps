@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">%d ημ. πριν</item>
+        <item quantity="one">%d ημ. πριν</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">%d λ. πριν</item>
+        <item quantity="one">%d λ. πριν</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">%d έτη πριν</item>
+        <item quantity="one">%d έτος πριν</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Λανθασμένος κωδικός PIN κάρτας SIM %1$s, απομένουν %2$d προσπάθειες.</item>
+        <item quantity="one">Εσφαλμένος κωδικός ΡΙΝ της SIM %1$s, απομένει %2$d προσπάθεια προτού χρειαστεί να εισαγάγετε τον κωδικό PUK της SIM για ξεκλείδωμα της συσκευής σας.</item>
+    </plurals>
+</resources>

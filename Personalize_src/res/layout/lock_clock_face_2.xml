@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/lock_clock_face_2_0"
+    android:clickable="false"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/m_296dp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:id="@id/clock_container"
+        android:clickable="false"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/m_168dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true">
+        <ImageView
+            android:id="@id/clock_container_bg"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/m_168dp" />
+        <com.motorola.personalize.plugin.StrokeTextClock
+            android:id="@id/cf_time"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/m_160dp"
+            android:layout_marginTop="-6.0dip"
+            android:layout_centerHorizontal="true"
+            android:format12Hour="hh:mm"
+            android:format24Hour="HH:mm"
+            android:layout_marginHorizontal="@dimen/m_16dp"
+            android:fontVariationSettings="'wght' 300"
+            style="@style/LockScreenTime.Clock2" />
+    </RelativeLayout>
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@id/cf_weather"
+        android:clickable="false"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/m_14dp"
+        android:layout_alignBottom="@id/clock_container"
+        android:layout_centerHorizontal="true">
+        <TextView
+            android:textSize="@dimen/m_16dp"
+            android:id="@id/cf_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/LockScreenShadow" />
+        <ImageView
+            android:id="@id/weather_icon"
+            android:clickable="false"
+            android:layout_width="@dimen/m_24dp"
+            android:layout_height="@dimen/m_24dp"
+            android:src="@drawable/ls_weather_icon"
+            android:layout_marginStart="@dimen/m_16dp"
+            android:layout_marginEnd="@dimen/m_5dp" />
+        <TextView
+            android:textSize="@dimen/m_16dp"
+            android:id="@id/weather_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/ls_fake_weather_info"
+            style="@style/LockScreenShadow" />
+    </LinearLayout>
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/m_86dp"
+        android:layout_marginTop="@dimen/m_8dp"
+        android:layout_below="@id/clock_container"
+        android:layout_centerHorizontal="true">
+        <ImageView
+            android:id="@id/widget_container_bg"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+        <RelativeLayout
+            android:id="@id/widget_container"
+            android:clickable="false"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/m_72dp"
+            android:layout_marginHorizontal="@dimen/m_16dp"
+            android:layout_marginVertical="@dimen/m_7dp" />
+    </RelativeLayout>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@id/aod_lock_screen_extra_views_container"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:layout_below="@id/clock_container"
+        android:layout_centerHorizontal="true" />
+</RelativeLayout>

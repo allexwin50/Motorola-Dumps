@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/shape_icon1"
+        android:layout_width="@dimen/m_76dp"
+        android:layout_height="@dimen/m_76dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true" />
+    <ImageView
+        android:id="@id/shape_icon2"
+        android:layout_width="@dimen/m_76dp"
+        android:layout_height="@dimen/m_76dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true" />
+    <ImageView
+        android:id="@id/shape_icon3"
+        android:layout_width="@dimen/m_76dp"
+        android:layout_height="@dimen/m_76dp"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true" />
+    <ImageView
+        android:id="@id/shape_icon4"
+        android:layout_width="@dimen/m_76dp"
+        android:layout_height="@dimen/m_76dp"
+        android:layout_centerVertical="true"
+        android:layout_alignParentStart="true" />
+    <ImageView
+        android:id="@id/shape_icon5"
+        android:layout_width="@dimen/m_76dp"
+        android:layout_height="@dimen/m_76dp"
+        android:layout_centerInParent="true" />
+    <ImageView
+        android:id="@id/shape_icon6"
+        android:layout_width="@dimen/m_76dp"
+        android:layout_height="@dimen/m_76dp"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true" />
+    <ImageView
+        android:id="@id/shape_icon7"
+        android:layout_width="@dimen/m_76dp"
+        android:layout_height="@dimen/m_76dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true" />
+    <ImageView
+        android:id="@id/shape_icon8"
+        android:layout_width="@dimen/m_76dp"
+        android:layout_height="@dimen/m_76dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true" />
+    <ImageView
+        android:id="@id/shape_icon9"
+        android:layout_width="@dimen/m_76dp"
+        android:layout_height="@dimen/m_76dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

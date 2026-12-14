@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.taskbar.allapps.TaskbarAllAppsContainerView
+    android:theme="?allAppsTheme"
+    android:focusable="false"
+    android:saveEnabled="false"
+    android:clipChildren="true"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:background="@color/mini_app_tray_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <include
+        android:visibility="gone"
+        layout="@layout/all_apps_bottom_sheet_background" />
+    <include
+        android:visibility="gone"
+        layout="@layout/search_results_rv_layout" />
+    <include
+        android:visibility="gone"
+        layout="@layout/all_apps_rv_layout" />
+    <FrameLayout
+        android:id="@id/search_container"
+        android:fitsSystemWindows="true"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true">
+        <include
+            layout="@layout/search_container_all_apps" />
+    </FrameLayout>
+    <com.android.launcher3.allapps.FloatingHeaderView
+        android:orientation="vertical"
+        android:id="@id/all_apps_header"
+        android:clipToPadding="false"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <include
+            layout="@layout/taskbar_all_apps_personal_work_tabs" />
+    </com.android.launcher3.allapps.FloatingHeaderView>
+    <include
+        layout="@layout/all_apps_fast_scroller" />
+    <ImageView
+        android:id="@id/clear"
+        android:background="@drawable/all_apps_clear_input_button"
+        android:visibility="gone"
+        android:layout_width="@dimen/all_apps_search_container_height"
+        android:layout_height="@dimen/all_apps_search_container_height"
+        android:src="@drawable/ic_clear"
+        android:scaleType="centerInside"
+        android:layout_alignTop="@id/search_container"
+        android:contentDescription="@string/clear_all_input"
+        android:layout_marginEnd="@dimen/search_bar_padding_start"
+        android:layout_alignEnd="@id/search_container" />
+</com.android.launcher3.taskbar.allapps.TaskbarAllAppsContainerView>

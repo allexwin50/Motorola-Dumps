@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:theme="@style/PopupItem"
+    android:orientation="horizontal"
+    android:id="@id/menu_item_container"
+    android:background="@drawable/task_action_menu_item_bg"
+    android:paddingTop="@dimen/overview_action_menu_item_vertical_padding"
+    android:paddingBottom="@dimen/overview_action_menu_item_vertical_padding"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:layout_gravity="center"
+        android:id="@id/icon"
+        android:layout_width="@dimen/task_action_menu_option_icon_size"
+        android:layout_height="@dimen/task_action_menu_option_icon_size"
+        android:layout_marginStart="@dimen/task_action_menu_option_start_margin"
+        android:backgroundTint="?materialColorOnSurface" />
+    <LinearLayout
+        android:gravity="start"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12.0dip">
+        <com.android.quickstep.views.MarqueeTextView
+            android:textSize="16.0sp"
+            android:textColor="@color/overview_action_menu_item_title_color"
+            android:id="@id/title"
+            android:focusable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineHeight="24.0sp"
+            android:textFontWeight="400" />
+        <com.android.quickstep.views.MarqueeTextView
+            android:textSize="12.0sp"
+            android:textColor="@color/overview_action_menu_item_summary_color"
+            android:id="@id/summary"
+            android:focusable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lineHeight="16.0sp"
+            android:textFontWeight="400" />
+    </LinearLayout>
+</LinearLayout>

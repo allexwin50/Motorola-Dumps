@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="fastmemo_arrow_margin_horizontal">26.099976dip</dimen>
+    <dimen name="fastmemo_camera_memo_margin_bottom">220.5dip</dimen>
+    <dimen name="fastmemo_camera_memo_margin_bottom_expanded">249.29999dip</dimen>
+    <dimen name="fastmemo_memo_icon_size">24.299988dip</dimen>
+    <dimen name="fastmemo_memo_info_margin_top">369.0dip</dimen>
+    <dimen name="fastmemo_memo_info_text_size">16.199982dip</dimen>
+    <dimen name="fastmemo_memo_margin_expanded">58.5dip</dimen>
+    <dimen name="fastmemo_memo_present_margin_top">405.0dip</dimen>
+    <dimen name="fastmemo_memo_present_size">72.899994dip</dimen>
+    <dimen name="fastmemo_side_bar_height">97.19998dip</dimen>
+    <dimen name="fastmemo_side_bar_margin_bottom">160.19998dip</dimen>
+    <dimen name="fastmemo_side_bar_width">2.6999817dip</dimen>
+    <dimen name="fastmemo_text_memo_margin_bottom">171.9dip</dimen>
+    <dimen name="fastmemo_text_memo_margin_bottom_expanded">144.0dip</dimen>
+    <dimen name="fastmemo_voice_memo_margin_bottom">196.19998dip</dimen>
+    <dimen name="fastmemo_voice_memo_margin_horizontal">63.0dip</dimen>
+</resources>

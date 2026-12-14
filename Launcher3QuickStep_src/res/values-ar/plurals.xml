@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="num_items_selected">
+        <item quantity="other">تم تحديد ⁦%1$d⁩ من العناصر</item>
+        <item quantity="zero">تم تحديد ⁦%1$d⁩ من العناصر</item>
+        <item quantity="one">تم تحديد ⁦%1$d⁩ من العناصر</item>
+        <item quantity="two">تم تحديد ⁦%1$d⁩ من العناصر</item>
+        <item quantity="few">تم تحديد ⁦%1$d⁩ من العناصر</item>
+        <item quantity="many">تم تحديد ⁦%1$d⁩ من العناصر</item>
+    </plurals>
+</resources>

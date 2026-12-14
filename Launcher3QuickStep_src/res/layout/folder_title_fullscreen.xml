@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/folder_footer"
+        android:paddingBottom="@dimen/fullscreen_folder_padding"
+        android:clipChildren="false"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/folder_content_padding_left_right">
+        <com.android.launcher3.folder.FolderNameEditText
+            android:textAppearance="?android:textAppearanceMedium"
+            android:textColor="?fullscreenFolderTextColor"
+            android:textColorHighlight="?android:colorControlHighlight"
+            android:textColorHint="?fullscreenFolderTextColor"
+            android:id="@id/folder_name"
+            android:background="@android:color/transparent"
+            android:fadingEdge="horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/folder_hint_text"
+            android:singleLine="true"
+            android:maxLength="@integer/folder_name_max_length"
+            android:requiresFadingEdge="horizontal"
+            android:importantForAutofill="no"
+            style="@style/TextHeadline" />
+    </LinearLayout>
+</merge>

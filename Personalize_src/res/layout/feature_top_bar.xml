@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:theme="@style/ThemeOverlay.AppCompat.DayNight.ActionBar"
+    android:id="@id/toolbar_layout"
+    android:tag="layout/feature_top_bar_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:animateLayoutChanges="true"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center_vertical"
+        android:id="@id/back_icon"
+        android:background="?android:actionBarItemBackground"
+        android:padding="@dimen/m_8dp"
+        android:clickable="true"
+        android:layout_width="@dimen/m_40dp"
+        android:layout_height="@dimen/m_40dp"
+        android:src="@drawable/ic_back_arrow"
+        android:contentDescription="@string/toolbar_back_arrow"
+        android:layout_marginStart="@dimen/m_8dp"
+        android:layout_marginVertical="@dimen/m_12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:ellipsize="end"
+        android:gravity="start|center"
+        android:id="@id/toolbar_title"
+        android:layout_width="0.0dip"
+        android:layout_height="fill_parent"
+        android:singleLine="true"
+        android:paddingStart="@dimen/m_24dp"
+        android:paddingEnd="@dimen/m_4dp"
+        android:layout_marginEnd="@dimen/m_4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/menu_icon"
+        app:layout_constraintStart_toEndOf="@id/back_icon"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_goneMarginEnd="@dimen/m_60dp"
+        style="@style/feature_toolbar_title" />
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/menu_icon"
+        android:background="?android:actionBarItemBackground"
+        android:padding="@dimen/m_8dp"
+        android:visibility="gone"
+        android:clickable="true"
+        android:layout_width="@dimen/m_40dp"
+        android:layout_height="@dimen/m_40dp"
+        android:src="@drawable/ic_menu"
+        android:layout_marginEnd="@dimen/dp_8"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

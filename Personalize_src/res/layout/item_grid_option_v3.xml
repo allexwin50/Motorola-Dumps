@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:theme="@style/Theme.MaterialComponents.DayNight"
+    android:id="@id/grid_card"
+    android:tag="layout/item_grid_option_v3_0"
+    android:layout_width="@dimen/m_82dp"
+    android:layout_height="@dimen/m_82dp"
+    android:layout_marginHorizontal="@dimen/m_6dp"
+    app:cardBackgroundColor="@color/transparent"
+    app:cardCornerRadius="@dimen/m_16dp"
+    app:cardElevation="0.0dip"
+    app:cardUseCompatPadding="false"
+    app:strokeWidth="@dimen/m_2dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/grid_bg_view"
+        android:background="@color/card_background_color"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        app:shapeAppearance="@style/MyActionShape16" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/grid_option_animation_container"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@id/grid_icon"
+            android:tag="binding_1"
+            android:layout_width="@dimen/m_24dp"
+            android:layout_height="@dimen/m_24dp"
+            android:layout_marginTop="@dimen/m_16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/tint_grid_icon" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:gravity="center"
+            android:id="@id/grid_title"
+            android:tag="binding_2"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_2dp"
+            android:maxLines="1"
+            android:includeFontPadding="false"
+            android:autoSizeTextType="uniform"
+            android:autoSizeStepGranularity="1.0sp"
+            android:autoSizeMinTextSize="@dimen/m_8sp"
+            android:layout_marginHorizontal="@dimen/m_8dp"
+            android:autoSizeMaxTextSize="@dimen/m_16sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/grid_icon"
+            style="@style/grid_option_unselect" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

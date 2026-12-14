@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:tag="layout/layout_cf_irregularity_time_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView
+        android:id="@id/ls_layout_edit_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:contentPadding="@dimen/m_6dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/LsMaterialCardContainer">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/content_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+            <com.motorola.personalize.plugin.StrokeTextClock
+                android:textSize="@dimen/m_180dp"
+                android:textColor="#cbffffff"
+                android:id="@id/ls_num_clock"
+                android:tag="clock_face_time"
+                android:padding="0.0dip"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:format12Hour="hh"
+                android:format24Hour="HH"
+                app:layout_constraintEnd_toStartOf="@id/container"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+            <com.motorola.personalize.plugin.StrokeTextClock
+                android:textSize="@dimen/m_100dp"
+                android:textColor="#cbffffff"
+                android:id="@id/ls_num_clock_sub"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/m_10dp"
+                android:format12Hour="mm"
+                android:format24Hour="mm"
+                app:layout_constraintBaseline_toBaselineOf="@id/ls_num_clock"
+                app:layout_constraintStart_toEndOf="@id/ls_num_clock" />
+            <LinearLayout
+                android:gravity="end|bottom|center"
+                android:orientation="vertical"
+                android:id="@id/container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/m_4dp"
+                app:layout_constraintBottom_toTopOf="@id/ls_num_clock_sub"
+                app:layout_constraintEnd_toEndOf="@id/ls_num_clock_sub"
+                app:layout_constraintHorizontal_bias="1.0"
+                app:layout_constraintStart_toEndOf="@id/ls_num_clock">
+                <androidx.appcompat.widget.AppCompatTextView
+                    android:textSize="@dimen/m_16dp"
+                    android:textColor="#ccffffff"
+                    android:id="@id/ls_weather_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="27°" />
+                <TextClock
+                    android:textSize="@dimen/m_16dp"
+                    android:textColor="#ccffffff"
+                    android:gravity="end"
+                    android:id="@id/ls_date_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:format12Hour="EEE MM/dd"
+                    android:format24Hour="EEE MM/dd" />
+                <TextView
+                    android:textSize="@dimen/m_16dp"
+                    android:textColor="#ccffffff"
+                    android:gravity="end"
+                    android:id="@id/ls_lunar_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <FrameLayout
+        android:id="@id/ls_widget_edit_indicator"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ls_layout_edit_indicator">
+        <com.motorola.personalize.app.lockscreen.view.widget.ClassicWidgetView
+            android:layout_gravity="center_horizontal"
+            android:id="@id/ls_widget_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/m_16dp"
+            app:contentPadding="@dimen/m_8dp" />
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:layout_gravity="center|top"
+            android:orientation="horizontal"
+            android:id="@id/aod_ls_extra_views_container"
+            android:visibility="invisible"
+            android:clickable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/extra_views_container_height"
+            android:layout_marginHorizontal="@dimen/m_16dp" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

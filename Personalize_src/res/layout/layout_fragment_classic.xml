@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:theme="@style/Theme.MaterialComponents.DayNight"
+    android:layout_gravity="center"
+    android:id="@id/root_card_view"
+    android:tag="layout/layout_fragment_classic_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:layout_marginHorizontal="@dimen/m_4dp"
+    app:cardBackgroundColor="@color/transparent"
+    app:cardCornerRadius="@dimen/m_25dp"
+    app:cardElevation="0.0dip"
+    app:cardUseCompatPadding="false"
+    app:contentPadding="@dimen/m_1dp"
+    app:strokeColor="@color/lock_screen_mode_card_stroke_color"
+    app:strokeWidth="@dimen/m_1dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/wallpaper_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="centerCrop" />
+    <View
+        android:id="@id/wallpaper_blur_mask_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:foreground="#4d333333" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <com.motorola.personalize.app.lockscreen.view.LockScreenToolBar
+            android:id="@id/ls_tool_bar"
+            android:visibility="gone"
+            android:fitsSystemWindows="true"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <com.motorola.personalize.app.lockscreen.view.clockface.ClassicClockFaceView
+            android:id="@id/classic_clock_face_view"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            app:ccf_show_wallpaper="true"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@id/wallpaper_button_image_view"
+            android:background="#65fbf9f7"
+            android:layout_width="@dimen/m_64dp"
+            android:layout_height="@dimen/m_64dp"
+            android:layout_marginBottom="@dimen/m_8dp"
+            android:src="@drawable/ic_ls_wallpaper"
+            app:contentPadding="@dimen/m_18dp"
+            app:layout_constraintBottom_toTopOf="@id/wallpaper_button_text_view"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:shapeAppearance="@style/CircleShapeImageViewStyle" />
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="@dimen/m_12sp"
+            android:textColor="#ffffffff"
+            android:gravity="center"
+            android:id="@id/wallpaper_button_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/m_52dp"
+            android:text="@string/text_for_wallpaper_button"
+            android:shadowColor="@color/ba_1_900"
+            android:shadowRadius="2.0"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+        <androidx.constraintlayout.widget.Group
+            android:id="@id/showWhileExpandedGroup"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:constraint_referenced_ids="wallpaper_button_group" />
+        <androidx.constraintlayout.widget.Group
+            android:id="@id/wallpaper_button_group"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:constraint_referenced_ids="wallpaper_button_image_view, wallpaper_button_text_view" />
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@id/clock_face_edit_bt_container"
+            android:background="@null"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@id/clock_face_edit_bt"
+                android:layout_width="@dimen/m_64dp"
+                android:layout_height="@dimen/m_64dp"
+                android:layout_marginBottom="@dimen/m_174dp"
+                android:src="@drawable/ic_ls_edit"
+                app:contentPadding="@dimen/m_12dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:shapeAppearance="@style/CircleShapeImageViewStyle" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

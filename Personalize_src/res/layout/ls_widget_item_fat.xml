@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:tag="layout/ls_widget_item_fat_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/m_16dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:layout_gravity="center_horizontal"
+        android:orientation="vertical"
+        android:layout_width="@dimen/m_162dp"
+        android:layout_height="wrap_content">
+        <com.google.android.material.card.MaterialCardView
+            android:theme="@style/Theme.MaterialComponents.DayNight"
+            android:id="@id/selected_card"
+            android:clickable="false"
+            android:layout_width="@dimen/m_162dp"
+            android:layout_height="@dimen/m_72dp"
+            app:cardCornerRadius="@dimen/m_18dp"
+            app:cardElevation="0.0dip"
+            app:cardPreventCornerOverlap="false"
+            app:strokeColor="@color/ls_clock_face_select_color"
+            app:strokeWidth="0.0dip">
+            <ImageView
+                android:id="@id/widget_icon_bg"
+                android:background="@drawable/round_rect_fill_bg_16"
+                android:clickable="false"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:scaleType="fitCenter" />
+            <FrameLayout
+                android:id="@id/layout_widget_container"
+                android:clickable="false"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+        </com.google.android.material.card.MaterialCardView>
+        <TextView
+            android:textSize="@dimen/m_14sp"
+            android:textColor="@color/ls_widget_preview_name"
+            android:ellipsize="end"
+            android:gravity="center_horizontal"
+            android:id="@id/widget_name"
+            android:clickable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_8dp"
+            android:maxLines="1"
+            android:includeFontPadding="false"
+            android:hyphenationFrequency="full" />
+    </LinearLayout>
+</FrameLayout>

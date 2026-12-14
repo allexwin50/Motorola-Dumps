@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.AppCompatTextView
+    android:textSize="14.0sp"
+    android:textColor="@color/n_1_20"
+    android:id="@id/debug_tv"
+    android:tag="layout/layout_debug_0"
+    android:background="#ff43a047"
+    android:padding="@dimen/dp_10"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.charging.WiredTurboChargingLayout
+    android:id="@id/wired_turbo_charging_layout"
+    android:visibility="invisible"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.systemui.charging.CircleProgressView
+        android:id="@id/circle_progress_view"
+        android:background="@android:color/transparent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/wire_turbo_bg_imageview"
+        android:visibility="invisible"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:src="@drawable/zz_moto_normal_power_bg"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="h,1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/charging_icon"
+        android:layout_width="@dimen/charging_turbo_icon_width"
+        android:layout_height="@dimen/charging_turbo_icon_height"
+        android:src="@drawable/zz_moto_ic_charging_turbo_flash"
+        app:layout_constraintCircle="@id/circle_progress_view"
+        app:layout_constraintCircleAngle="180.0"
+        app:layout_constraintCircleRadius="@dimen/charging_turbo_icon_margin_top" />
+    <TextView
+        android:textSize="@dimen/charging_level_text_size"
+        android:id="@id/level"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/ChargingText" />
+    <TextView
+        android:textSize="@dimen/charging_level_percent_size"
+        android:id="@id/percent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/charging_percent_margin_top"
+        android:text="@string/charging_decimal_percent"
+        app:layout_constraintLeft_toRightOf="@id/level"
+        app:layout_constraintTop_toTopOf="@id/level"
+        style="@style/ChargingText" />
+</com.android.systemui.charging.WiredTurboChargingLayout>

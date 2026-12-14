@@ -1,0 +1,26 @@
+.class public final Lcom/android/systemui/screencapture/ScreenCaptureCoreStartable$showUi$2$2;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# instance fields
+.field public synthetic $dialog:Lcom/android/systemui/statusbar/phone/ComponentSystemUIDialog;
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Ljava/lang/Throwable;
+
+    iget-object p0, p0, Lcom/android/systemui/screencapture/ScreenCaptureCoreStartable$showUi$2$2;->$dialog:Lcom/android/systemui/statusbar/phone/ComponentSystemUIDialog;
+
+    invoke-virtual {p0}, Lcom/android/systemui/statusbar/phone/SystemUIDialog;->dismiss()V
+
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p0
+.end method

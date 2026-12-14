@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.allapps.LauncherAllAppsContainerView
+    android:theme="?allAppsTheme"
+    android:id="@id/apps_view"
+    android:background="?allAppBg"
+    android:focusable="false"
+    android:saveEnabled="false"
+    android:clipChildren="true"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:visibility="gone"
+        layout="@layout/all_apps_bottom_sheet_background" />
+    <include
+        android:visibility="gone"
+        layout="@layout/search_results_rv_layout" />
+    <include
+        android:visibility="gone"
+        layout="@layout/all_apps_rv_layout" />
+    <include
+        android:id="@id/cast_search_bar"
+        android:visibility="gone"
+        layout="@layout/cast_search_bar" />
+    <include
+        layout="@layout/all_apps_branch_search_result" />
+    <com.android.launcher3.allapps.FloatingHeaderView
+        android:orientation="vertical"
+        android:id="@id/all_apps_header"
+        android:paddingTop="@dimen/all_apps_header_top_padding"
+        android:paddingBottom="@dimen/all_apps_header_bottom_padding"
+        android:clipToPadding="false"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <include
+            layout="@layout/floating_header_content" />
+        <include
+            layout="@layout/all_apps_personal_work_tabs" />
+    </com.android.launcher3.allapps.FloatingHeaderView>
+    <include
+        layout="@layout/search_container_all_apps" />
+    <include
+        layout="@layout/all_apps_fast_scroller" />
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/overlay_tabs"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/all_apps_search_container_height"
+        android:layout_marginStart="@dimen/overlay_tabs_margin_start"
+        android:layout_marginEnd="@dimen/all_apps_search_container_height" />
+    <com.android.launcher3.BubbleTextView
+        android:id="@id/all_apps_menu"
+        android:background="@drawable/all_apps_menu_button"
+        android:visibility="gone"
+        android:layout_width="@dimen/all_apps_search_container_height"
+        android:layout_height="@dimen/all_apps_search_container_height"
+        android:onClick="onMenuClick"
+        android:contentDescription="@string/more_options"
+        android:layout_marginEnd="@dimen/all_apps_options_margin_end"
+        android:layout_alignParentEnd="true" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/all_apps_options"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/all_apps_search_container_height"
+        android:layout_marginEnd="@dimen/all_apps_options_margin_end"
+        android:layout_alignParentEnd="true" />
+    <ImageView
+        android:id="@id/clear"
+        android:background="@drawable/all_apps_clear_input_button"
+        android:visibility="gone"
+        android:layout_width="@dimen/all_apps_search_container_height"
+        android:layout_height="@dimen/all_apps_search_container_height"
+        android:src="@drawable/ic_clear"
+        android:scaleType="centerInside"
+        android:layout_alignTop="@id/search_container_all_apps"
+        android:onClick="clearInput"
+        android:contentDescription="@string/clear_all_input"
+        android:layout_alignEnd="@id/search_container_all_apps" />
+</com.android.launcher3.allapps.LauncherAllAppsContainerView>

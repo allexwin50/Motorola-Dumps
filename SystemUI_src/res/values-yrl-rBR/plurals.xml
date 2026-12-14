@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Yupinimasawa PIN SIM yara (xipi) %1$s uikú ereĩma. Ĩdé rerikú %2$d píri saásawa.</item>
+        <item quantity="one">Yupinimasawa PIN SIM yara (xipi) %1$s uikú ereĩma. Ĩdé rerikú %2$d saásawa píri repuraĩ remburi renũdé yupinimasawa PUK pirí mupirari dispusitiwo.</item>
+    </plurals>
+</resources>

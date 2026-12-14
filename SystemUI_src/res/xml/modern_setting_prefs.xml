@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    android:title="@string/modern_setting_title"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <PreferenceCategory
+        android:title="@string/modern_setting_description"
+        android:key="key_title_divider" />
+    <com.android.settingslib.widget.SelectorWithWidgetPreference
+        android:key="key_left_notification"
+        android:summary="@string/modern_left_notification" />
+    <com.android.settingslib.widget.SelectorWithWidgetPreference
+        android:key="key_left_qs"
+        android:summary="@string/modern_left_qs" />
+</PreferenceScreen>

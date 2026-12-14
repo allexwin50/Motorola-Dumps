@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:theme="@style/Theme.MaterialComponents.DayNight"
+    android:id="@id/font_card_view"
+    android:tag="layout/layout_font_item_0"
+    android:layout_width="wrap_content"
+    android:layout_height="fill_parent"
+    app:cardBackgroundColor="@android:color/transparent"
+    app:cardCornerRadius="@dimen/m_100dp"
+    app:cardElevation="0.0dip"
+    app:strokeWidth="@dimen/m_2dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:textSize="@dimen/m_36sp"
+        android:textColor="@color/ls_font_item_text_color"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@id/fontTv"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:minWidth="@dimen/m_76dp"
+        android:minHeight="@dimen/m_44dp"
+        android:text="@string/text_for_lock_screen_font"
+        android:letterSpacing="0.1"
+        android:paddingHorizontal="@dimen/m_12dp"
+        android:paddingVertical="@dimen/m_8dp" />
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@id/analogClockIv"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="center"
+        android:minWidth="@dimen/m_42dp"
+        android:minHeight="@dimen/m_58dp"
+        android:paddingHorizontal="@dimen/m_7dp"
+        android:paddingVertical="@dimen/m_5dp" />
+</com.google.android.material.card.MaterialCardView>

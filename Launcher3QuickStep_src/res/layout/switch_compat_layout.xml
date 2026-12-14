@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center"
+    android:id="@id/checkbox_container"
+    android:clickable="false"
+    android:layout_width="64.0dip"
+    android:layout_height="32.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.launcher3.CustomSwitchCompat
+        android:id="@id/switchCompat"
+        android:background="@null"
+        android:scrollbars="none"
+        android:clickable="false"
+        android:layout_width="64.0dip"
+        android:layout_height="32.0dip"
+        android:thumb="@drawable/setting_switchbar_thumb"
+        app:track="@drawable/setting_switchbar_track" />
+</LinearLayout>

@@ -1,0 +1,58 @@
+.class public final Lcom/android/systemui/battery/BatteryMeterViewController$SettingObserver;
+.super Landroid/database/ContentObserver;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+
+# instance fields
+.field public final synthetic this$0:Lcom/android/systemui/battery/BatteryMeterViewController;
+
+
+# direct methods
+.method public constructor <init>(Lcom/android/systemui/battery/BatteryMeterViewController;Landroid/os/Handler;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/systemui/battery/BatteryMeterViewController$SettingObserver;->this$0:Lcom/android/systemui/battery/BatteryMeterViewController;
+
+    invoke-direct {p0, p2}, Landroid/database/ContentObserver;-><init>(Landroid/os/Handler;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onChange(ZLandroid/net/Uri;)V
+    .locals 0
+
+    invoke-super {p0, p1, p2}, Landroid/database/ContentObserver;->onChange(ZLandroid/net/Uri;)V
+
+    iget-object p1, p0, Lcom/android/systemui/battery/BatteryMeterViewController$SettingObserver;->this$0:Lcom/android/systemui/battery/BatteryMeterViewController;
+
+    iget-object p1, p1, Lcom/android/systemui/util/ViewController;->mView:Landroid/view/View;
+
+    check-cast p1, Lcom/android/systemui/battery/BatteryMeterView;
+
+    invoke-virtual {p1}, Lcom/android/systemui/battery/BatteryMeterView;->updateShowPercent()V
+
+    invoke-virtual {p2}, Landroid/net/Uri;->getLastPathSegment()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string p2, "battery_estimates_last_update_time"
+
+    invoke-static {p1, p2}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    iget-object p0, p0, Lcom/android/systemui/battery/BatteryMeterViewController$SettingObserver;->this$0:Lcom/android/systemui/battery/BatteryMeterViewController;
+
+    iget-object p0, p0, Lcom/android/systemui/util/ViewController;->mView:Landroid/view/View;
+
+    check-cast p0, Lcom/android/systemui/battery/BatteryMeterView;
+
+    invoke-virtual {p0}, Lcom/android/systemui/battery/BatteryMeterView;->updatePercentText()V
+
+    :cond_0
+    return-void
+.end method

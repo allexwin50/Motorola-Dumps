@@ -1,0 +1,16 @@
+{
+    "Argentina": ["amxar", "tefar", "perar", "retar"],
+    "United Kingdom": ["retgb", "o2gb", "eegb", "tescogb", "3gb"],
+    "Germany": ["o2de"],
+    "Spain": ["yoigo", "tefes"],
+    "France": ["altice", "bouyfr"],
+    "Poland": ["pluspl"],
+    "Italy": ["timit", "windit"],
+    "Australia": ["telstra", "vfau", "optus"],
+    "Ukraine": ["veoneu"],
+    "Serbia": ["vipeu"],
+    "Japan": ["retjp", "softbank", "ymobile"],
+    "Ireland": ["tescoie", "3ie"],
+    "Hungary": ["telhu"],
+    "Common channel for multiple EU countries": ["reteu", "vfeu", "oraeu", "altice"]
+}

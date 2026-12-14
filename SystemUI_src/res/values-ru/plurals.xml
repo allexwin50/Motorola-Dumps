@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">%d дня назад</item>
+        <item quantity="one">%d день назад</item>
+        <item quantity="few">%d дня назад</item>
+        <item quantity="many">%d дней назад</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">%d минуты назад</item>
+        <item quantity="one">%d минуту назад</item>
+        <item quantity="few">%d минуты назад</item>
+        <item quantity="many">%d минут назад</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">%d года назад</item>
+        <item quantity="one">%d год назад</item>
+        <item quantity="few">%d года назад</item>
+        <item quantity="many">%d лет назад</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Неверный PIN-код SIM %1$s. Осталось попыток: %2$d.</item>
+        <item quantity="one">Неверный PIN-код SIM %1$s. Осталась %2$d попытка, затем потребуется ввести PUK-код SIM для разблокировки устройства.</item>
+        <item quantity="few">Неверный PIN-код SIM %1$s. Осталось попыток: %2$d.</item>
+        <item quantity="many">Неверный PIN-код SIM %1$s. Осталось попыток: %2$d.</item>
+    </plurals>
+</resources>

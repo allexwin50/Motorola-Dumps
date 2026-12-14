@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@id/title_row"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/sp_smart_card_opaque_title_row_height"
+    android:layout_marginTop="@dimen/sp_smart_card_opaque_title_row_margin_top"
+    android:layoutDirection="locale"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/display_icon"
+        android:paddingTop="@dimen/sp_smart_card_opaque_display_icon_padding_top"
+        android:visibility="gone"
+        android:layout_width="@dimen/sp_smart_card_opaque_display_icon_size"
+        android:layout_height="@dimen/sp_smart_card_opaque_display_icon_size"
+        android:layout_marginEnd="@dimen/sp_smart_card_opaque_display_icon_gap" />
+    <TextView
+        android:textAppearance="@style/spSmartCardTitleOpaqueStyle"
+        android:id="@id/display_title"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:textAlignment="viewStart" />
+</LinearLayout>

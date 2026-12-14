@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:padding="12.0dip"
+    android:layout_width="250.0dip"
+    android:layout_height="wrap_content"
+    android:minHeight="48.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textAppearance="?android:textAppearanceMedium"
+        android:textSize="14.0sp"
+        android:textColor="@color/materialColorOnSecondaryContainer"
+        android:layout_gravity="center_vertical"
+        android:id="@id/screen_recording_dialog_source_text"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="variable-label-large" />
+    <TextView
+        android:textAppearance="?android:textAppearanceSmall"
+        android:textSize="12.0sp"
+        android:textColor="@color/materialColorOnSecondaryContainer"
+        android:id="@id/screen_recording_dialog_source_description"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="variable-body-small" />
+</LinearLayout>

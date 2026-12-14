@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/start_icon"
+        android:text="@string/ls_panel_title_shortcut"
+        android:layout_marginStart="@dimen/m_24dp"
+        android:layout_marginEnd="@dimen/m_8dp"
+        app:icon="@drawable/ls_app_shortcut"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/end_icon"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintHorizontal_weight="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/IconButtonStyle" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@id/end_icon"
+        android:text="@string/ls_panel_title_noti_style"
+        android:layout_marginStart="@dimen/m_48dp"
+        android:layout_marginEnd="@dimen/m_24dp"
+        app:icon="@drawable/ls_notifications"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_chainStyle="packed"
+        app:layout_constraintHorizontal_weight="1.0"
+        app:layout_constraintStart_toEndOf="@id/start_icon"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/IconButtonStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

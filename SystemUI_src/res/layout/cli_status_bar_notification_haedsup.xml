@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.notification.CliMaxHeightHeadsUpView
+    android:id="@null"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        android:id="@id/cli_hun_sensitive"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        layout="@layout/zz_moto_cli_layout_hun_sensitive" />
+    <com.android.systemui.statusbar.notification.row.NotificationContentView
+        android:id="@id/expanded"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+</com.motorola.systemui.cli.notification.CliMaxHeightHeadsUpView>

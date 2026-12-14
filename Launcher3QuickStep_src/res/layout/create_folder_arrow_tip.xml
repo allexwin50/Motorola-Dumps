@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/arrow"
+        android:layout_width="@dimen/create_folder_tip_arrow_width"
+        android:layout_height="@dimen/create_folder_tip_arrow_height" />
+    <com.android.launcher3.views.ShadowLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:offsetX="@dimen/create_folder_tip_shadow_offset_x"
+        app:offsetY="@dimen/create_folder_tip_shadow_offset_y"
+        app:shadowColor="@color/create_folder_shadow_color"
+        app:shadowCornerRadius="@dimen/create_folder_tip_shadow_corner_radius"
+        app:shadowRadius="@dimen/create_folder_tip_shadow_radius"
+        app:showInBottom="true">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:background="@drawable/arrow_toast_rounded_background"
+            android:layout_width="@dimen/create_folder_tip_content_width"
+            android:layout_height="wrap_content"
+            android:paddingStart="@dimen/create_folder_tip_content_margin_Start">
+            <TextView
+                android:textSize="@dimen/create_folder_tip_text_size"
+                android:textColor="@color/moto_accents_on_primary"
+                android:gravity="start"
+                android:layout_gravity="start"
+                android:id="@id/text"
+                android:paddingTop="@dimen/create_folder_tip_text_padding_top"
+                android:paddingBottom="@dimen/create_folder_tip_text_padding_bottom"
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                android:layout_weight="1.0" />
+            <ImageView
+                android:layout_gravity="top"
+                android:id="@id/dismiss"
+                android:background="?android:selectableItemBackgroundBorderless"
+                android:layout_width="@dimen/create_folder_dismiss_btn_width"
+                android:layout_height="@dimen/create_folder_dismiss_btn_height"
+                android:layout_marginTop="@dimen/create_folder_dismiss_btn_margin"
+                android:src="@drawable/ic_tip_view_remove_no_shadow"
+                android:contentDescription="@string/accessibility_close"
+                android:layout_marginStart="@dimen/create_folder_dismiss_btn_margin"
+                android:layout_marginEnd="@dimen/create_folder_dismiss_btn_margin"
+                app:tint="@android:color/white" />
+        </LinearLayout>
+    </com.android.launcher3.views.ShadowLayout>
+</merge>

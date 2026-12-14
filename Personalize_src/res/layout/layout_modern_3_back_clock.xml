@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/modern_layout_holder_bg"
+    android:tag="layout/layout_modern_3_back_clock_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextClock
+        android:textSize="@dimen/m_32dp"
+        android:textColor="#80ffffff"
+        android:gravity="center"
+        android:id="@id/modern_date_clock"
+        android:visibility="invisible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textAllCaps="true"
+        android:format12Hour="@string/date_format_with_week"
+        android:format24Hour="@string/date_format_with_week"
+        android:textFontWeight="500"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.motorola.personalize.app.lockscreen.view.clockface.ColorfulTextClock
+        android:textSize="@dimen/m_230dp"
+        android:gravity="center"
+        android:id="@id/modern_bg_clock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/m_20dp"
+        android:format12Hour="hh"
+        android:format24Hour="HH"
+        android:letterSpacing="0.05"
+        app:char1Color="#80ffffff"
+        app:char2Color="#ffffffff"
+        app:char3Color="@color/transparent"
+        app:char4Color="@color/transparent"
+        app:char5Color="@color/transparent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/modern_date_clock" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">%d gün önce</item>
+        <item quantity="one">%d gün önce</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">%d dk. önce</item>
+        <item quantity="one">%d dk. önce</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">%d yıl önce</item>
+        <item quantity="one">%d yıl önce</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Yanlış SIM %1$s PIN kodu. %2$d deneme hakkınız kaldı.</item>
+        <item quantity="one">Yanlış SIM %1$s PIN kodu. %2$d deneme hakkınız kaldı; sonrasında cihazınızın kilidini açmak için SIM PUK kodu girmeniz gerekecek.</item>
+    </plurals>
+</resources>

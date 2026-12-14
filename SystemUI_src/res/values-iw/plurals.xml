@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">לפני %d ימים</item>
+        <item quantity="one">לפני יום אחד (%d)</item>
+        <item quantity="two">לפני יומיים (%d)</item>
+        <item quantity="many">לפני %d ימים</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">לפני %d דקות</item>
+        <item quantity="one">לפני דקה (%d)</item>
+        <item quantity="two">לפני %d דקות</item>
+        <item quantity="many">לפני %d דקות</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">לפני %d שנים</item>
+        <item quantity="one">לפני שנה (%d)</item>
+        <item quantity="two">לפני %d שנים</item>
+        <item quantity="many">לפני %d שנים</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">קוד PIN שגוי של כרטיס SIM %1$s, נותרו %2$d ניסיונות.</item>
+        <item quantity="one">קוד PIN של כרטיס SIM %1$s שגוי, נותרו %2$d ניסיונות לפני שתצטרך להזין קוד PUK של כרטיס ה-SIM כדי לבטל את נעילת המכשיר.</item>
+        <item quantity="two">קוד PIN שגוי של כרטיס SIM %1$s, נותרו %2$d ניסיונות.</item>
+        <item quantity="many">קוד PIN שגוי של כרטיס SIM %1$s, נותרו %2$d ניסיונות.</item>
+    </plurals>
+</resources>

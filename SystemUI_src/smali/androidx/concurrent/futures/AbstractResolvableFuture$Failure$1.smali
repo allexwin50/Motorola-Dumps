@@ -1,0 +1,25 @@
+.class Landroidx/concurrent/futures/AbstractResolvableFuture$Failure$1;
+.super Ljava/lang/Throwable;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Ljava/lang/Throwable;-><init>(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final declared-synchronized fillInStackTrace()Ljava/lang/Throwable;
+    .locals 0
+
+    monitor-enter p0
+
+    monitor-exit p0
+
+    return-object p0
+.end method

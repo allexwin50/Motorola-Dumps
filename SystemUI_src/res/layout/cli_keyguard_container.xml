@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.motorola.systemui.media.MotoMediaViewPager
+        android:id="@id/cli_clock_media_panel"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <com.android.systemui.qs.PageIndicator
+        android:layout_gravity="bottom|center"
+        android:id="@id/cli_clock_media_panel_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/cli_kg_media_indicator_marginBottom" />
+</FrameLayout>

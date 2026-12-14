@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    android:textSize="14.0sp"
+    android:textColor="@color/materialColorOnSurfaceVariant"
+    android:gravity="center_vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="@android:dimen/notification_text_height"
+    android:layout_marginStart="@android:dimen/notification_collapsed_metric_margin"
+    android:layout_marginEnd="@android:dimen/notification_collapsed_metric_margin"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:androidprv="http://schemas.android.com/apk/prv/res/android" />

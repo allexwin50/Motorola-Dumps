@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="preloaded_themes">
+        <item>मोटो</item>
+        <item>नौमार्ग</item>
+        <item>मखीर</item>
+        <item>मेरलॉट</item>
+    </string-array>
+</resources>

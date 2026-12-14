@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.keyguard.CliKeyguardClockSwitch
+    android:id="@id/cli_keyguard_clock_switch"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/cli_lock_icon"
+        android:visibility="invisible"
+        android:layout_width="@dimen/cli_kg_lock_icon_size"
+        android:layout_height="@dimen/cli_kg_lock_icon_size"
+        android:layout_marginTop="@dimen/cli_kg_lock_icon_marginTop"
+        android:src="@drawable/cli_stat_sys_lock"
+        android:layout_centerHorizontal="true" />
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:id="@id/default_clock_view"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/cli_kg_time_margin_top"
+        android:layout_below="@id/cli_lock_icon">
+        <TextClock
+            android:textColor="@color/cli_clock_switch_hour_color"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center_horizontal"
+            android:id="@id/default_clock_hh_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:format12Hour="hh"
+            android:format24Hour="HH"
+            android:elegantTextHeight="false"
+            style="@style/default_clock_face_text_style" />
+        <TextClock
+            android:textColor="@color/cli_clock_switch_minute_color"
+            android:gravity="center_horizontal"
+            android:layout_gravity="center_horizontal"
+            android:id="@id/default_clock_mm_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:format12Hour="mm"
+            android:format24Hour="mm"
+            android:elegantTextHeight="false"
+            style="@style/default_clock_face_text_style" />
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/cli_kg_weather_date_margin_top"
+        android:layout_below="@id/default_clock_view">
+        <com.motorola.systemui.cli.keyguard.CliDateView
+            android:textSize="@dimen/cli_weather_date_text_size"
+            android:textColor="@color/cli_clock_switch_date_color"
+            android:id="@id/date_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/cli_weather_date_margin_end"
+            style="@style/CliKeyguard_TextShadow" />
+        <com.motorola.systemui.cli.keyguard.weather.WeatherView
+            android:textSize="@dimen/cli_weather_date_text_size"
+            android:textColor="@color/cli_clock_switch_temperature_color"
+            android:id="@id/weather_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/CliKeyguard_TextShadow" />
+    </LinearLayout>
+    <include
+        android:id="@id/carousel_icon_indicator"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/cli_notification_indicator_bottom"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        layout="@layout/cli_notification_indicator" />
+</com.motorola.systemui.cli.keyguard.CliKeyguardClockSwitch>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="21.0dip"
+    android:width="16.0dip"
+    android:viewportWidth="16.0"
+    android:viewportHeight="21.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/overview_button_prc"
+        android:pathData="M7,17V13H9V17H7Z" />
+    <path
+        android:fillColor="@color/overview_button_prc"
+        android:pathData="M2.682,5.318C2.682,2.381 5.063,0 8,0C10.937,0 13.318,2.381 13.318,5.318V9H14C15.105,9 16,9.895 16,11V19C16,20.105 15.105,21 14,21H2C0.895,21 0,20.105 0,19V11C0,9.895 0.895,9 2,9H11.318V5.318C11.318,3.486 9.832,2 8,2C6.167,2 4.682,3.486 4.682,5.318V7H2.682V5.318ZM2,19V11H14V19H2Z"
+        android:fillType="evenOdd" />
+</vector>

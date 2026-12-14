@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/container"
+    android:tag="layout-sw540dp/fragment_shortcuts_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/wallpaper_background"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="centerCrop" />
+    <View
+        android:id="@id/wallpaper_mask_view"
+        android:background="@color/blur_wallpaper_mask_color_static"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <com.motorola.personalize.app.lockscreen.view.LockScreenToolBar
+        android:id="@id/top_bar"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/m_80dp"
+        app:centerTitle="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navIcon="@drawable/ic_close_white" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/option_list"
+        android:fadingEdgeLength="@dimen/m_12dp"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:requiresFadingEdge="vertical"
+        android:layout_marginHorizontal="@dimen/m_40dp"
+        android:layout_marginVertical="@dimen/m_16dp"
+        app:layoutManager="androidx.recyclerview.widget.GridLayoutManager"
+        app:layout_constraintBottom_toTopOf="@id/bottom_bar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/top_bar" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/bottom_bar"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <FrameLayout
+            android:id="@id/shortcut_start"
+            android:layout_width="@dimen/m_80dp"
+            android:layout_height="@dimen/m_80dp"
+            android:layout_marginBottom="@dimen/m_12dp"
+            android:layout_marginStart="@dimen/m_28dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_gravity="center"
+                android:id="@id/shortcut_start_bg"
+                android:tag="binding_1"
+                android:background="@drawable/round_shortcut_bg_select"
+                android:clickable="false"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_gravity="center"
+                android:id="@id/image_start"
+                android:clickable="false"
+                android:layout_width="@dimen/m_56dp"
+                android:layout_height="@dimen/m_56dp" />
+        </FrameLayout>
+        <FrameLayout
+            android:id="@id/shortcut_end"
+            android:layout_width="@dimen/m_80dp"
+            android:layout_height="@dimen/m_80dp"
+            android:layout_marginBottom="@dimen/m_12dp"
+            android:layout_marginEnd="@dimen/m_28dp"
+            android:layout_alignParentEnd="true"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_gravity="center"
+                android:id="@id/shortcut_end_bg"
+                android:tag="binding_2"
+                android:background="@drawable/round_shortcut_bg"
+                android:clickable="false"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+            <androidx.appcompat.widget.AppCompatImageView
+                android:layout_gravity="center"
+                android:id="@id/image_end"
+                android:clickable="false"
+                android:layout_width="@dimen/m_56dp"
+                android:layout_height="@dimen/m_56dp" />
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

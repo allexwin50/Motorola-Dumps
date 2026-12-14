@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">El código PIN de la tarjeta SIM %1$s es incorrecto. Te quedan %2$d intentos.</item>
+        <item quantity="one">El código PIN de la tarjeta SIM %1$s es incorrecto. Te queda %2$d intento antes de que debas ingresar el código PUK para desbloquear el dispositivo.</item>
+    </plurals>
+</resources>

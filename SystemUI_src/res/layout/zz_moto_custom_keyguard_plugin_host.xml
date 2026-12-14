@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.lockscreen.MediaPluginContainerView
+    android:gravity="bottom"
+    android:orientation="vertical"
+    android:id="@id/custom_keyguard_media_plugin_container"
+    android:clipToPadding="false"
+    android:layout_width="0.0dip"
+    android:layout_height="0.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout
+        android:id="@id/custom_keyguard_media_host"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+    <FrameLayout
+        android:id="@id/custom_keyguard_carrier_plugin_host"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/notification_panel_margin_horizontal" />
+    <com.motorola.systemui.notification.livecontent.ui.view.LiveContentLockscreenHost
+        android:id="@id/custom_keyguard_live_content_host"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+</com.motorola.systemui.lockscreen.MediaPluginContainerView>

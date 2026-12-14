@@ -1,0 +1,56 @@
+.class public final Lcom/bumptech/glide/load/data/AssetFileDescriptorLocalUriFetcher;
+.super Lcom/bumptech/glide/load/data/LocalUriFetcher;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+
+# virtual methods
+.method public final close(Ljava/lang/Object;)V
+    .locals 0
+
+    check-cast p1, Landroid/content/res/AssetFileDescriptor;
+
+    invoke-virtual {p1}, Landroid/content/res/AssetFileDescriptor;->close()V
+
+    return-void
+.end method
+
+.method public final getDataClass()Ljava/lang/Class;
+    .locals 0
+
+    const-class p0, Landroid/content/res/AssetFileDescriptor;
+
+    return-object p0
+.end method
+
+.method public final loadResource(Landroid/content/ContentResolver;Landroid/net/Uri;)Ljava/lang/Object;
+    .locals 1
+
+    const-string p0, "r"
+
+    invoke-virtual {p1, p2, p0}, Landroid/content/ContentResolver;->openAssetFileDescriptor(Landroid/net/Uri;Ljava/lang/String;)Landroid/content/res/AssetFileDescriptor;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    return-object p0
+
+    :cond_0
+    new-instance p0, Ljava/io/FileNotFoundException;
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v0, "FileDescriptor is null for: "
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method

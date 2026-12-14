@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.launcher3.discovery.DiscoveryRecyclerView
+        android:orientation="horizontal"
+        android:id="@id/hint"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layoutManager="LinearLayoutManager" />
+    <com.android.launcher3.discovery.DiscoveryBox
+        android:orientation="vertical"
+        android:id="@id/branch_box"
+        android:background="@drawable/branch_box_bg"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/discovery_box_margin_top"
+        android:layout_marginHorizontal="8.0dip"
+        android:paddingHorizontal="24.0dip">
+        <RelativeLayout
+            android:gravity="center_vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8.0dip">
+            <TextView
+                android:textSize="20.0sp"
+                android:textColor="@color/discovery_text"
+                android:gravity="center_vertical"
+                android:id="@id/title"
+                android:layout_width="280.0dip"
+                android:layout_height="wrap_content"
+                android:maxHeight="35.0dip"
+                android:text="@string/discovery_privacy_title"
+                android:autoSizeTextType="uniform"
+                android:autoSizeMinTextSize="15.0sp" />
+            <ImageView
+                android:id="@id/close"
+                android:layout_width="@dimen/discovery_box_close_size"
+                android:layout_height="@dimen/discovery_box_close_size"
+                android:src="@drawable/branch_close"
+                android:layout_centerVertical="true"
+                android:contentDescription="@string/discovery_box_close"
+                android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <TextView
+            android:textSize="14.0sp"
+            android:textColor="@color/discovery_box_content"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3.0dip"
+            android:maxHeight="200.0dip"
+            android:text="@string/discovery_box_content"
+            android:autoSizeTextType="uniform"
+            android:autoSizeMinTextSize="10.0sp" />
+        <TextView
+            android:textSize="14.0sp"
+            android:textColor="@color/discovery_privacy_btn"
+            android:id="@id/turn_on"
+            android:layout_width="103.0dip"
+            android:layout_height="wrap_content"
+            android:text="@string/discovery_privacy_turn_on"
+            android:layout_marginVertical="12.0dip" />
+    </com.android.launcher3.discovery.DiscoveryBox>
+    <com.android.launcher3.smartplugins.ui.AllAppsAppRecommendationsView
+        android:orientation="vertical"
+        android:id="@id/all_apps_app_recommendations"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@id/all_apps_app_recommendations_view_pager"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content" />
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:id="@id/app_recommendations_page_indicator_container"
+            android:clipChildren="false"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/sp_app_recommendations_page_indicator_height"
+            android:paddingHorizontal="@dimen/sp_app_recommendations_page_indicator_padding">
+            <com.android.launcher3.pageindicators.PageIndicatorDots
+                android:id="@id/page_indicator"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+    </com.android.launcher3.smartplugins.ui.AllAppsAppRecommendationsView>
+    <com.android.launcher3.appprediction.PredictionRowView
+        android:id="@id/prediction_row"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:accessibilityPaneTitle="@string/title_app_suggestions" />
+    <com.android.launcher3.discovery.DiscoveryRecyclerView
+        android:id="@id/zero_state"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layoutManager="LinearLayoutManager" />
+    <com.android.launcher3.appprediction.AppsDividerView
+        android:id="@id/apps_divider_view"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+</merge>

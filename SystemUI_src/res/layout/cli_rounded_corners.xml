@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.RegionInterceptingFrameLayout
+    android:id="@id/cli_rounded_corners_top"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/cli_decor_privacy_dot_height"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout
+        android:layout_gravity="end|center|top"
+        android:id="@id/cli_privacy_dot_right_container"
+        android:paddingTop="@dimen/cli_dot_padding_top"
+        android:visibility="invisible"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/cli_decor_privacy_dot_height"
+        android:paddingEnd="@dimen/cli_dot_padding_right">
+        <ImageView
+            android:layout_gravity="center|left"
+            android:id="@id/cli_privacy_dot"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/system_animation_ongoing_dot" />
+    </FrameLayout>
+</com.android.systemui.RegionInterceptingFrameLayout>

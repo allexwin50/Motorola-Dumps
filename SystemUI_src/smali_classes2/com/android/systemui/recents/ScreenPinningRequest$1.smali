@@ -1,0 +1,22 @@
+.class public final Lcom/android/systemui/recents/ScreenPinningRequest$1;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Lcom/android/systemui/settings/UserTracker$Callback;
+
+
+# instance fields
+.field public synthetic this$0:Lcom/android/systemui/recents/ScreenPinningRequest;
+
+
+# virtual methods
+.method public final onUserChanged(ILandroid/content/Context;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/systemui/recents/ScreenPinningRequest$1;->this$0:Lcom/android/systemui/recents/ScreenPinningRequest;
+
+    invoke-virtual {p0}, Lcom/android/systemui/recents/ScreenPinningRequest;->clearPrompt()V
+
+    return-void
+.end method

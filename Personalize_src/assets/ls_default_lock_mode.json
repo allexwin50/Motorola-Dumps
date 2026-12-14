@@ -1,0 +1,54 @@
+{
+  "default_lock_mode_list": [
+    {
+      "mode": 1001,
+      "cfId": 1,
+      "modeApplied": true,
+      "title": "",
+      "packageName": "",
+      "wallpaperFileName": "",
+      "wallpaperComponent": "",
+      "updatedTimeStamp": -1
+    },
+    {
+      "mode": 1002,
+      "cfId": 103,
+      "modeApplied": false,
+      "title": "",
+      "packageName": "",
+      "wallpaperFileName": "",
+      "wallpaperComponent": "",
+      "updatedTimeStamp": -1
+    },
+    {
+      "mode": 1003,
+      "cfId": 201,
+      "modeApplied": false,
+      "title": "",
+      "packageName": "",
+      "wallpaperFileName": "",
+      "wallpaperComponent": "",
+      "updatedTimeStamp": -1
+    },
+    {
+      "mode": 1004,
+      "cfId": 301,
+      "modeApplied": false,
+      "title": "",
+      "packageName": "",
+      "wallpaperFileName": "",
+      "wallpaperComponent": "",
+      "updatedTimeStamp": -1
+    },
+    {
+      "mode": 1005,
+      "cfId": 401,
+      "title":"",
+      "packageName": "",
+      "modeApplied": false,
+      "wallpaperFileName": "",
+      "wallpaperComponent": "",
+      "updatedTimeStamp": -1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="16.0dip"
+    android:width="16.0dip"
+    android:viewportWidth="16.0"
+    android:viewportHeight="16.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/discovery_thumb_tick"
+        android:pathData="M15.185,4.476L7.381,12.28C7.121,12.541 6.699,12.541 6.439,12.28L1.947,7.788L2.889,6.846L6.91,10.866L14.243,3.533L15.185,4.476Z"
+        android:fillType="evenOdd" />
+</vector>

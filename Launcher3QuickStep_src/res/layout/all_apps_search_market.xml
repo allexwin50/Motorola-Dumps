@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    android:textSize="14.0sp"
+    android:textColor="@color/all_apps_search_market"
+    android:gravity="center"
+    android:id="@id/search_market_text"
+    android:background="@drawable/all_apps_search_for_more_bg"
+    android:focusable="true"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/all_apps_search_market_height"
+    android:text="@string/all_apps_search_market_message"
+    android:fontFamily="Rookery-New"
+    android:layout_marginHorizontal="@dimen/all_apps_search_market_horizontal"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

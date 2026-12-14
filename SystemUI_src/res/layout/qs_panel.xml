@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.qs.QSContainerImpl
+    android:id="@id/quick_settings_container"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.systemui.qs.NonInterceptingScrollView
+        android:id="@id/expanded_qs_scroll_view"
+        android:scrollbars="none"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.0"
+        android:importantForAccessibility="no"
+        android:elevation="@dimen/qs_panel_elevation">
+        <include
+            layout="@layout/zz_moto_custom_panel" />
+    </com.android.systemui.qs.NonInterceptingScrollView>
+    <include
+        layout="@layout/quick_status_bar_expanded_header" />
+    <androidx.compose.ui.platform.ComposeView
+        android:layout_gravity="bottom"
+        android:id="@id/qs_footer_actions"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/footer_actions_height"
+        android:elevation="@dimen/qs_panel_elevation" />
+    <include
+        android:id="@id/qs_customize"
+        android:visibility="gone"
+        layout="@layout/qs_customize_panel" />
+</com.android.systemui.qs.QSContainerImpl>

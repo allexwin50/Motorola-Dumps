@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/custom_list_preference_list_item"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioButton
+        android:id="@id/radio_check"
+        android:background="@null"
+        android:focusable="false"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:button="@null"
+        android:drawableStart="@drawable/home_style_radio_btn"
+        android:layout_marginStart="@dimen/custom_list_preference_title_margin" />
+    <TextView
+        android:textSize="@dimen/custom_list_preference_list_item_title"
+        android:textColor="@color/custom_list_preference_list_item_title"
+        android:id="@id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="dot only"
+        android:singleLine="true"
+        android:layout_marginStart="@dimen/custom_list_preference_list_item_gap"
+        android:textFontWeight="500" />
+</LinearLayout>

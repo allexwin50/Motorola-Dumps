@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="cf_1_text_clock_time_size">120.0sp</dimen>
+    <dimen name="cf_2_text_clock_time_size">75.0sp</dimen>
+    <item type="dimen" name="cf_text_size_100dp">@dimen/m_80dp</item>
+    <item type="dimen" name="cf_text_size_110dp">@dimen/m_88dp</item>
+    <item type="dimen" name="cf_text_size_116dp">@dimen/m_92dp</item>
+    <item type="dimen" name="cf_text_size_120dp">@dimen/m_96dp</item>
+    <item type="dimen" name="cf_text_size_140dp">@dimen/m_112dp</item>
+    <item type="dimen" name="cf_text_size_142dp">@dimen/m_114dp</item>
+    <item type="dimen" name="cf_text_size_150dp">@dimen/m_120dp</item>
+    <item type="dimen" name="cf_text_size_152dp">@dimen/m_122dp</item>
+    <item type="dimen" name="cf_text_size_160dp">@dimen/m_128dp</item>
+    <item type="dimen" name="cf_text_size_170dp">@dimen/m_136dp</item>
+    <item type="dimen" name="cf_text_size_180dp">@dimen/m_144dp</item>
+    <item type="dimen" name="cf_text_size_50dp">@dimen/m_40dp</item>
+    <item type="dimen" name="cf_text_size_60dp">@dimen/m_45dp</item>
+    <item type="dimen" name="cf_text_size_70dp">@dimen/m_56dp</item>
+    <item type="dimen" name="cf_text_size_80dp">@dimen/m_64dp</item>
+    <item type="dimen" name="cf_text_size_86dp">@dimen/m_68dp</item>
+    <item type="dimen" name="cf_text_size_90dp">@dimen/m_72dp</item>
+    <item type="dimen" name="expanded_title_text_size">@dimen/m_24sp</item>
+    <item type="dimen" name="expanded_title_text_size_tablet">@dimen/m_24sp</item>
+    <item type="dimen" name="ts_12dp">@dimen/m_9dp</item>
+    <item type="dimen" name="ts_12sp">@dimen/m_9sp</item>
+    <item type="dimen" name="ts_14sp">@dimen/m_11sp</item>
+    <item type="dimen" name="ts_16dp">@dimen/m_12dp</item>
+    <item type="dimen" name="ts_16sp">@dimen/m_12sp</item>
+    <item type="dimen" name="ts_18dp">@dimen/m_13dp</item>
+    <item type="dimen" name="ts_20sp">@dimen/m_16sp</item>
+    <item type="dimen" name="ts_22sp">@dimen/m_18sp</item>
+    <item type="dimen" name="ts_24dp">@dimen/m_19dp</item>
+    <item type="dimen" name="ts_36sp">@dimen/m_28sp</item>
+</resources>

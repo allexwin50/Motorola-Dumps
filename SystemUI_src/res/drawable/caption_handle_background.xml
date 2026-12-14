@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset
+    android:insetLeft="5.0dip"
+    android:insetRight="5.0dip"
+    android:insetTop="3.0dip"
+    android:insetBottom="3.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <scale
+        android:scaleWidth="100%"
+        android:scaleHeight="100%"
+        android:scaleGravity="center">
+        <shape
+            android:shape="rectangle">
+            <corners
+                android:radius="30.0dip" />
+            <solid
+                android:color="@color/caption_handle_background_color" />
+        </shape>
+    </scale>
+</inset>

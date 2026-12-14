@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_quick_settings_user">Connecté en tant que %s</string>
+    <string name="media_projection_entry_app_permission_dialog_warning_single_app">"Lorsque vous partagez une appli, tout ce qui s'y affiche ou s'y joue est visible par %s. Par conséquent, soyez prudent avec les mots de passe, les détails de paiement, les messages, les photos et les contenus audio et vidéo."</string>
+    <string name="media_projection_entry_cast_permission_dialog_warning_single_app">"Lorsque vous diffusez une appli, tout ce qui s'y affiche ou s'y joue est visible. Par conséquent, soyez prudent avec des renseignements tels que les mots de passe, les détails de paiement, les messages, les photos et les contenus audio et vidéo."</string>
+    <string name="screenrecord_permission_dialog_warning_entire_screen">"Lorsque vous enregistrez l'intégralité de votre écran, tout ce qui s'affiche sur votre écran est enregistré. Par conséquent, soyez prudent avec les mots de passe, les détails de modes de paiement, les messages, les photos et les contenus audio et vidéo."</string>
+    <string name="screenrecord_permission_dialog_warning_single_app">Lorsque vous enregistrez une appli, tout ce qui est affiché ou lu dans cette appli est enregistré. Par conséquent, soyez prudent avec les mots de passe, les détails de modes de paiement, les messages, les photos et les contenus audio et vidéo.</string>
+</resources>

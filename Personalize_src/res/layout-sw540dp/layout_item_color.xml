@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout-sw540dp/layout_item_color_0"
+    android:focusable="true"
+    android:clickable="true"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layoutDirection="ltr"
+    android:paddingHorizontal="4.0dip"
+    style="@style/shadowStyle"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:id="@id/car_container"
+        android:focusable="false"
+        android:clickable="false"
+        android:layout_width="@dimen/m_104dp"
+        android:layout_height="@dimen/m_104dp"
+        android:layout_marginBottom="@dimen/m_12dp"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        app:cardBackgroundColor="@android:color/transparent"
+        app:cardCornerRadius="@dimen/m_16dp"
+        app:cardElevation="0.0dip">
+        <View
+            android:id="@id/selected_border_view"
+            android:background="@drawable/option_border_16"
+            android:focusable="false"
+            android:clickable="false"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_gravity="center"
+            android:id="@id/selected_bg_view"
+            android:background="@color/card_selected"
+            android:focusable="false"
+            android:visibility="visible"
+            android:clickable="false"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_margin="@dimen/m_4dp"
+            app:shapeAppearance="@style/RoundCorner16" />
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_gravity="center"
+            android:focusable="false"
+            android:clickable="false"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <FrameLayout
+                android:id="@id/image_container"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toTopOf="@id/color_title"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_gravity="center"
+                    android:id="@id/color_icon"
+                    android:focusable="false"
+                    android:clickable="false"
+                    android:layout_width="@dimen/m_48dp"
+                    android:layout_height="@dimen/m_48dp"
+                    android:src="@drawable/color_round_icon" />
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:layout_gravity="center"
+                    android:id="@id/source_icon"
+                    android:focusable="false"
+                    android:clickable="false"
+                    android:layout_width="@dimen/m_18dp"
+                    android:layout_height="@dimen/m_18dp" />
+            </FrameLayout>
+            <TextView
+                android:ellipsize="end"
+                android:gravity="center|top"
+                android:id="@id/color_title"
+                android:focusable="false"
+                android:clickable="false"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/m_16dp"
+                android:layout_marginTop="@dimen/m_4dp"
+                android:includeFontPadding="false"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/image_container"
+                style="@style/option_item_title" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/delete_icon"
+        android:layout_width="@dimen/m_24dp"
+        android:layout_height="@dimen/m_24dp"
+        android:layout_marginTop="@dimen/m_n_8dp"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="@dimen/m_n_5dp"
+        android:layout_alignParentStart="true"
+        app:contentPadding="@dimen/m_2dp" />
+</RelativeLayout>

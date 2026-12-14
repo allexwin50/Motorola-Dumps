@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.folder.Folder
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:elevation="1.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/folder_title_fullscreen" />
+    <include
+        layout="@layout/folder_content_fullscreen" />
+</com.android.launcher3.folder.Folder>

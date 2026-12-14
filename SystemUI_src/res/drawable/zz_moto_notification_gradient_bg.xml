@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    android:color="?android:colorControlHighlight"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <gradient
+                android:startColor="@color/zz_moto_notification_gradient_start"
+                android:endColor="@color/zz_moto_notification_gradient_end"
+                android:angle="315.0"
+                android:centerColor="@color/zz_moto_notification_gradient_start" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid
+                android:color="@color/notification_state_color_default" />
+        </shape>
+    </item>
+    <item
+        android:id="@id/notification_focus_overlay">
+        <shape>
+            <stroke
+                android:width="@dimen/notification_focus_stroke_width"
+                android:color="@color/notification_focus_overlay_color" />
+        </shape>
+    </item>
+</layer-list>

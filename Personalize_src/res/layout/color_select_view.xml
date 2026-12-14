@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/round_color_container"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.motorola.personalize.view.RoundColorIcon
+        android:layout_width="@dimen/color_icon_size"
+        android:layout_height="@dimen/color_icon_size"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true" />
+    <com.motorola.personalize.view.RoundColorIcon
+        android:layout_width="@dimen/color_icon_size"
+        android:layout_height="@dimen/color_icon_size"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true" />
+    <com.motorola.personalize.view.RoundColorIcon
+        android:layout_width="@dimen/color_icon_size"
+        android:layout_height="@dimen/color_icon_size"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true" />
+    <com.motorola.personalize.view.RoundColorIcon
+        android:layout_width="@dimen/color_icon_size"
+        android:layout_height="@dimen/color_icon_size"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true" />
+    <com.motorola.personalize.view.RoundColorIcon
+        android:layout_width="@dimen/color_icon_size"
+        android:layout_height="@dimen/color_icon_size"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true" />
+    <com.motorola.personalize.view.RoundColorIcon
+        android:layout_width="@dimen/color_icon_size"
+        android:layout_height="@dimen/color_icon_size"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true" />
+</RelativeLayout>

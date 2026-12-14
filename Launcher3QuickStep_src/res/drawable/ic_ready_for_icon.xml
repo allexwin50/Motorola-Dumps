@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="72.0dip"
+    android:width="72.0dip"
+    android:viewportWidth="72.0"
+    android:viewportHeight="72.0"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path
+            android:pathData="M0,36C0,24.817 0,19.226 1.827,14.816C4.263,8.935 8.935,4.263 14.816,1.827C19.226,0 24.817,0 36,0C47.183,0 52.774,0 57.184,1.827C63.065,4.263 67.737,8.935 70.173,14.816C72,19.226 72,24.817 72,36C72,47.183 72,52.774 70.173,57.184C67.737,63.065 63.065,67.737 57.184,70.173C52.774,72 47.183,72 36,72C24.817,72 19.226,72 14.816,70.173C8.935,67.737 4.263,63.065 1.827,57.184C0,52.774 0,47.183 0,36Z" />
+        <path
+            android:fillColor="@drawable/$ic_ready_for_icon__0"
+            android:pathData="M-18,-18h108v108h-108z" />
+        <path
+            android:fillColor="@drawable/$ic_ready_for_icon__1"
+            android:pathData="M22,56C18.686,56 16,53.314 16,50V44C16,40.686 18.686,38 22,38H28C31.314,38 34,40.686 34,44V50C34,53.314 31.314,56 28,56H22ZM22,52C20.895,52 20,51.105 20,50V44C20,42.895 20.895,42 22,42H28C29.105,42 30,42.895 30,44V50C30,51.105 29.105,52 28,52H22Z"
+            android:fillType="evenOdd" />
+        <path
+            android:fillColor="@drawable/$ic_ready_for_icon__2"
+            android:pathData="M44,56C40.686,56 38,53.314 38,50V44C38,40.686 40.686,38 44,38H50C53.314,38 56,40.686 56,44V50C56,53.314 53.314,56 50,56H44ZM44,52C42.895,52 42,51.105 42,50V44C42,42.895 42.895,42 44,42H50C51.105,42 52,42.895 52,44V50C52,51.105 51.105,52 50,52H44Z"
+            android:fillType="evenOdd" />
+        <path
+            android:fillColor="@drawable/$ic_ready_for_icon__3"
+            android:pathData="M44,34C40.686,34 38,31.314 38,28V22C38,18.686 40.686,16 44,16H50C53.314,16 56,18.686 56,22V28C56,31.314 53.314,34 50,34H44ZM44,30C42.895,30 42,29.105 42,28V22C42,20.895 42.895,20 44,20H50C51.105,20 52,20.895 52,22V28C52,29.105 51.105,30 50,30H44Z"
+            android:fillType="evenOdd" />
+        <path
+            android:fillColor="@drawable/$ic_ready_for_icon__4"
+            android:pathData="M22,34C18.686,34 16,31.314 16,28V22C16,18.686 18.686,16 22,16H28C31.314,16 34,18.686 34,22V28C34,31.314 31.314,34 28,34H22ZM22,30C20.895,30 20,29.105 20,28V22C20,20.895 20.895,20 22,20H28C29.105,20 30,20.895 30,22V28C30,29.105 29.105,30 28,30H22Z"
+            android:fillType="evenOdd" />
+    </group>
+</vector>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    android:theme="@style/Theme.MaterialComponents.DayNight"
+    android:id="@id/analog_clock_card_view"
+    android:tag="layout/layout_item_analog_clock_0"
+    android:layout_width="wrap_content"
+    android:layout_height="fill_parent"
+    app:cardBackgroundColor="@android:color/transparent"
+    app:cardCornerRadius="@dimen/m_12dp"
+    app:cardElevation="0.0dip"
+    app:contentPaddingLeft="@dimen/m_8dp"
+    app:contentPaddingRight="@dimen/m_8dp"
+    app:strokeWidth="@dimen/m_2dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:id="@id/analogClockIv"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:src="@drawable/ic_analog_clock_simple"
+        android:scaleType="center"
+        android:maxWidth="@dimen/m_78dp"
+        android:maxHeight="@dimen/m_55dp" />
+</com.google.android.material.card.MaterialCardView>

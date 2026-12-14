@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    android:enterFadeDuration="100"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_pressed="false"
+        android:id="@id/unpressed">
+        <shape
+            android:shape="oval">
+            <solid
+                android:color="@color/recent_btn_bg" />
+        </shape>
+    </item>
+    <item
+        android:state_pressed="true"
+        android:id="@id/pressed">
+        <layer-list>
+            <item>
+                <shape
+                    android:shape="oval">
+                    <solid
+                        android:color="@color/recent_btn_bg" />
+                </shape>
+            </item>
+            <item>
+                <shape
+                    android:shape="oval">
+                    <solid
+                        android:color="@color/recent_btn_bg_pressed" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

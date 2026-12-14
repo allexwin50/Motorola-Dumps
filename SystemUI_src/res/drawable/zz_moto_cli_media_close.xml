@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="15.0dip"
+    android:width="15.0dip"
+    android:viewportWidth="15.0"
+    android:viewportHeight="15.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/cli_qs_media_close_icon_tint"
+        android:pathData="M11.1833,4.5892l-0.8225,-0.8225l-3.2608,3.2608l-3.2608,-3.2608l-0.8225,0.8225l3.2608,3.2608l-3.2608,3.2608l0.8225,0.8225l3.2608,-3.2608l3.2608,3.2608l0.8225,-0.8225l-3.2608,-3.2608z"
+        android:strokeColor="#00000000"
+        android:strokeWidth="1.0"
+        android:fillType="nonZero" />
+</vector>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_label_entries">
+        <item>2 rida</item>
+        <item>1 rida</item>
+        <item>Ära kuva</item>
+    </string-array>
+</resources>

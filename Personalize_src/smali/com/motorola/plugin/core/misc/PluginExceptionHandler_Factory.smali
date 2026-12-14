@@ -1,0 +1,124 @@
+.class public final Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lw3/c;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lw3/c;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final mPluginEventProvider:Lx3/a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lx3/a;"
+        }
+    .end annotation
+.end field
+
+.field private final mPluginSubscriberProvider:Lx3/a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lx3/a;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lx3/a;Lx3/a;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lx3/a;",
+            "Lx3/a;",
+            ")V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;->mPluginEventProvider:Lx3/a;
+
+    iput-object p2, p0, Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;->mPluginSubscriberProvider:Lx3/a;
+
+    return-void
+.end method
+
+.method public static create(Lx3/a;Lx3/a;)Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lx3/a;",
+            "Lx3/a;",
+            ")",
+            "Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;"
+        }
+    .end annotation
+
+    new-instance v0, Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;
+
+    invoke-direct {v0, p0, p1}, Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;-><init>(Lx3/a;Lx3/a;)V
+
+    return-object v0
+.end method
+
+.method public static newInstance(Lcom/motorola/plugin/core/components/PluginEvent;Lcom/motorola/plugin/core/components/PluginSubscriber;)Lcom/motorola/plugin/core/misc/PluginExceptionHandler;
+    .locals 1
+
+    new-instance v0, Lcom/motorola/plugin/core/misc/PluginExceptionHandler;
+
+    invoke-direct {v0, p0, p1}, Lcom/motorola/plugin/core/misc/PluginExceptionHandler;-><init>(Lcom/motorola/plugin/core/components/PluginEvent;Lcom/motorola/plugin/core/components/PluginSubscriber;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public get()Lcom/motorola/plugin/core/misc/PluginExceptionHandler;
+    .locals 1
+
+    .line 2
+    iget-object v0, p0, Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;->mPluginEventProvider:Lx3/a;
+
+    invoke-interface {v0}, Lx3/a;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/motorola/plugin/core/components/PluginEvent;
+
+    iget-object p0, p0, Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;->mPluginSubscriberProvider:Lx3/a;
+
+    invoke-interface {p0}, Lx3/a;->get()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/motorola/plugin/core/components/PluginSubscriber;
+
+    invoke-static {v0, p0}, Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;->newInstance(Lcom/motorola/plugin/core/components/PluginEvent;Lcom/motorola/plugin/core/components/PluginSubscriber;)Lcom/motorola/plugin/core/misc/PluginExceptionHandler;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic get()Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lcom/motorola/plugin/core/misc/PluginExceptionHandler_Factory;->get()Lcom/motorola/plugin/core/misc/PluginExceptionHandler;
+
+    move-result-object p0
+
+    return-object p0
+.end method

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="24.0dip"
+    android:width="24.0dip"
+    android:viewportWidth="24.0"
+    android:viewportHeight="24.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/recent_locked_app_btn_prc"
+        android:pathData="M17.318,6.318V9H18C19.105,9 20,9.895 20,11V19C20,20.105 19.105,21 18,21H6C4.895,21 4,20.105 4,19V11C4,9.895 4.895,9 6,9H6.682V6.318C6.682,3.381 9.063,1 12,1C14.937,1 17.318,3.381 17.318,6.318ZM8.682,9H15.318V6.318C15.318,4.486 13.833,3 12,3C10.167,3 8.682,4.486 8.682,6.318V9ZM11,17V13H13V17H11Z"
+        android:fillType="evenOdd" />
+</vector>

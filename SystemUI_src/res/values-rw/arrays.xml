@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Buri gihe ujye ugaragaza ijanisha</item>
+        <item>Kugaragaza ijanisha igihe winjiza umuriro (ibisanzwe)</item>
+        <item>"Ntibizongere kugaragara "</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>"Garagaza amasaha, iminota n'amasegonda"</item>
+        <item>"Garagaza amasaha n'iminota (ibisanzwe)"</item>
+        <item>"Ntibizongere kugaragara "</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>Ububikokoporora</item>
+        <item>Kodi ngenderwaho</item>
+        <item>Kwemeza gucurika, guhinduranya clavier</item>
+        <item>Nta na kimwe</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Bisanzwe</item>
+        <item>Bifashe</item>
+        <item>Ujya ibumoso</item>
+        <item>kujya ibiryo</item>
+    </string-array>
+    <string-array name="tile_states_airplane">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_alarm">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_battery">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_bt">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_cameratoggle">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_cast">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_cell">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_color_correction">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_controls">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_dark">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_dnd">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_flashlight">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_font_scaling">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_hotspot">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_internet">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_inversion">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_location">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_mictoggle">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_night">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_onehanded">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_qr_code_scanner">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_reduce_brightness">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_reverse">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_rotation">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_saver">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_screenrecord">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_wallet">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_wifi">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="tile_states_work">
+        <item>Ntabwo ibonetse</item>
+        <item>Kuzimya</item>
+        <item>Kwatsa</item>
+    </string-array>
+    <string-array name="wifitrackerlib_wifi_status">
+        <item></item>
+        <item>gushakisha…</item>
+        <item>guhuza…</item>
+        <item>Kwemeza…</item>
+        <item>Kubona aderesi ya IP…</item>
+        <item>Yahujwe</item>
+        <item>yahagaritswe</item>
+        <item>Kuvanaho…</item>
+        <item>yakuweho</item>
+        <item>ntibyakunze</item>
+        <item>Yazitiwe</item>
+        <item>Kwirinda byagateganyo itumanaho ribi</item>
+    </string-array>
+</resources>

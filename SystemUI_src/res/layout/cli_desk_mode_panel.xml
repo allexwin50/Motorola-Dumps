@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@android:color/black"
+    android:visibility="gone"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:systemui="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/cli_snippet_placeholder_top"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/cli_snippet_height" />
+    <FrameLayout
+        android:id="@id/cli_desk_mode_content_container"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:layout_weight="1.0">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@id/cli_desk_mode_text_container"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <com.motorola.systemui.cli.deskmode.DeskModeTextView
+                android:id="@id/cli_desk_mode_text"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25.0px"
+                android:includeFontPadding="false"
+                android:layout_marginHorizontal="72.0px" />
+        </LinearLayout>
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:orientation="vertical"
+            android:id="@id/cli_desk_mode_suppress_reason_container"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="20.0dip">
+            <TextView
+                android:textSize="16.0sp"
+                android:textColor="@color/cli_desk_mode_info_color"
+                android:id="@id/cli_desk_mode_suppress_reason"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/cli_continue_tent_mode_suppress_batter_low" />
+        </LinearLayout>
+        <FrameLayout
+            android:id="@id/cli_desk_mode_pixel_mode_container"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <com.motorola.systemui.cli.deskmode.MusicAlbumImageView
+                android:id="@id/cli_desk_mode_album_image_container"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+            <ImageView
+                android:id="@id/cli_desk_mode_picture"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+        </FrameLayout>
+        <TextView
+            android:textSize="16.0sp"
+            android:textColor="@android:color/white"
+            android:id="@id/cli_desk_mode_time_and_battery"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:shadowColor="#40000000"
+            android:shadowDx="0.0"
+            android:shadowDy="4.0"
+            android:shadowRadius="4.0" />
+    </FrameLayout>
+    <View
+        android:id="@id/cli_snippet_placeholder_bottom"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/cli_snippet_height" />
+</LinearLayout>

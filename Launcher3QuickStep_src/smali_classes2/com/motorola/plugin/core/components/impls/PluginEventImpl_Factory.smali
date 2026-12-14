@@ -1,0 +1,78 @@
+.class public final Lcom/motorola/plugin/core/components/impls/PluginEventImpl_Factory;
+.super Ljava/lang/Object;
+.source "PluginEventImpl_Factory.java"
+
+# interfaces
+.implements Ldagger/internal/Factory;
+
+
+# instance fields
+.field private final appContextProvider:Ljavax/inject/Provider;
+
+
+# direct methods
+.method public constructor <init>(Ljavax/inject/Provider;)V
+    .locals 0
+
+    .line 21
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 22
+    iput-object p1, p0, Lcom/motorola/plugin/core/components/impls/PluginEventImpl_Factory;->appContextProvider:Ljavax/inject/Provider;
+
+    return-void
+.end method
+
+.method public static create(Ljavax/inject/Provider;)Lcom/motorola/plugin/core/components/impls/PluginEventImpl_Factory;
+    .locals 1
+
+    .line 31
+    new-instance v0, Lcom/motorola/plugin/core/components/impls/PluginEventImpl_Factory;
+
+    invoke-direct {v0, p0}, Lcom/motorola/plugin/core/components/impls/PluginEventImpl_Factory;-><init>(Ljavax/inject/Provider;)V
+
+    return-object v0
+.end method
+
+.method public static newInstance(Landroid/content/Context;)Lcom/motorola/plugin/core/components/impls/PluginEventImpl;
+    .locals 1
+
+    .line 35
+    new-instance v0, Lcom/motorola/plugin/core/components/impls/PluginEventImpl;
+
+    invoke-direct {v0, p0}, Lcom/motorola/plugin/core/components/impls/PluginEventImpl;-><init>(Landroid/content/Context;)V
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public get()Lcom/motorola/plugin/core/components/impls/PluginEventImpl;
+    .locals 0
+
+    .line 27
+    iget-object p0, p0, Lcom/motorola/plugin/core/components/impls/PluginEventImpl_Factory;->appContextProvider:Ljavax/inject/Provider;
+
+    invoke-interface {p0}, Ljavax/inject/Provider;->get()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/content/Context;
+
+    invoke-static {p0}, Lcom/motorola/plugin/core/components/impls/PluginEventImpl_Factory;->newInstance(Landroid/content/Context;)Lcom/motorola/plugin/core/components/impls/PluginEventImpl;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic get()Ljava/lang/Object;
+    .locals 0
+
+    .line 11
+    invoke-virtual {p0}, Lcom/motorola/plugin/core/components/impls/PluginEventImpl_Factory;->get()Lcom/motorola/plugin/core/components/impls/PluginEventImpl;
+
+    move-result-object p0
+
+    return-object p0
+.end method

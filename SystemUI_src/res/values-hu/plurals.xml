@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">%d napja</item>
+        <item quantity="one">%d napja</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">%d perccel ezelőtt</item>
+        <item quantity="one">%d perccel ezelőtt</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">%d éve</item>
+        <item quantity="one">%d éve</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">A(z) %1$s SIM-kártya PIN-kódja helytelen. %2$d próbálkozás maradt.</item>
+        <item quantity="one">Hibás SIM %1$s PIN-kód, még %2$d próbálkozás maradt. Ezután meg kell adnia a SIM PUK-kódját a készülék feloldásához.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:tag="layout/card_wallpaper_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout
+        android:background="@color/card_background_color"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <ProgressBar
+            android:layout_gravity="center"
+            android:id="@id/wallpaper_preview_progress_bar"
+            android:layout_width="@dimen/m_36dp"
+            android:layout_height="@dimen/m_36dp"
+            android:indeterminateTint="@color/wallpaper_preview_progress_bar_color" />
+    </FrameLayout>
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@id/wallpaper_pager_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="@dimen/m_16dp"
+        android:layout_alignParentBottom="true">
+        <com.motorola.personalize.view.PageIndicator
+            android:id="@id/card_wallpaper_indicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:layout_marginVertical="@dimen/m_16dp" />
+    </RelativeLayout>
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/lock_screen_wallpaper_reverse"
+        android:padding="0.5dip"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        app:shapeAppearanceOverlay="@style/RoundCorner22"
+        app:strokeColor="@color/n_1_40"
+        app:strokeWidth="1.0dip" />
+</RelativeLayout>

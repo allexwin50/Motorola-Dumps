@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.folder.Folder
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/folder_title_fullscreen" />
+    <ScrollView
+        android:scrollbarStyle="outsideInset"
+        android:id="@id/scroll_content"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <include
+                layout="@layout/folder_content_fullscreen" />
+            <include
+                android:id="@id/app_picks_card"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/fullscreen_smart_folder_content_padding"
+                layout="@layout/sp_smart_card_opaque_folder" />
+            <include
+                android:id="@id/instant_games_card"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_smart_folder_section_margin"
+                layout="@layout/sp_smart_card_opaque_folder" />
+            <include
+                android:id="@id/extra_action"
+                android:visibility="gone"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/sp_extra_action_height"
+                android:layout_marginTop="@dimen/sp_smart_folder_section_margin"
+                layout="@layout/sp_extra_action" />
+        </LinearLayout>
+    </ScrollView>
+</com.android.launcher3.folder.Folder>

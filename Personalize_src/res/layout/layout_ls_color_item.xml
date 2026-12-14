@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:tag="layout/layout_ls_color_item_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginVertical="@dimen/m_5dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView
+        android:id="@id/color_view_container"
+        android:layout_width="@dimen/m_50dp"
+        android:layout_height="@dimen/m_50dp"
+        app:cardBackgroundColor="@color/transparent"
+        app:cardElevation="0.0dip"
+        app:cardUseCompatPadding="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearance="@style/CircleShapeImageViewStyle"
+        app:strokeWidth="@dimen/m_2dp">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_gravity="center"
+            android:id="@id/color_view"
+            android:layout_width="@dimen/m_40dp"
+            android:layout_height="@dimen/m_40dp"
+            app:shapeAppearance="@style/CircleShapeImageViewStyle" />
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_gravity="center"
+            android:id="@id/color_view_mask"
+            android:padding="@dimen/m_2dp"
+            android:layout_width="@dimen/m_42dp"
+            android:layout_height="@dimen/m_42dp"
+            app:shapeAppearance="@style/CircleShapeImageViewStyle"
+            app:strokeWidth="@dimen/m_2dp" />
+    </com.google.android.material.card.MaterialCardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">%d दिन पहले</item>
+        <item quantity="one">%d दिन पहले</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">%d मिनट पहले</item>
+        <item quantity="one">%d मिनट पहले</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">%d साल पहले</item>
+        <item quantity="one">%d साल पहले</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">गलत SIM %1$s पिन कोड, आपके पास %2$d प्रयास बाकी हैं.</item>
+        <item quantity="one">गलत SIM %1$s पिन कोड, अपना उपकरण अनलॉक करने के लिए आवश्यक रूप से SIM PUK कोड इनपुट करने से पहले आपके पास %2$d प्रयास शेष हैं.</item>
+    </plurals>
+</resources>

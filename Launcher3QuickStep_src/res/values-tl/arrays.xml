@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_label_entries">
+        <item>2 row</item>
+        <item>1 row</item>
+        <item>Huwag ipakita</item>
+    </string-array>
+</resources>

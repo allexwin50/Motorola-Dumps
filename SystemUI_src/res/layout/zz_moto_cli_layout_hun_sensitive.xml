@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/cli_hun_sensitive"
+    android:visibility="gone"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingVertical="@android:dimen/notification_collapsed_metric_margin"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.internal.widget.CachingIconView
+        android:id="@id/icon"
+        android:background="@android:drawable/unlock_ring"
+        android:padding="@android:dimen/notification_collapsed_custom_view_max_image_height"
+        android:layout_width="@android:dimen/notification_collapsed_height_with_summarization"
+        android:layout_height="@android:dimen/notification_collapsed_height_with_summarization"
+        android:maxDrawableWidth="@android:dimen/notification_collapsed_height_with_summarization"
+        android:maxDrawableHeight="@android:dimen/notification_collapsed_height_with_summarization"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault.Notification.Reply"
+        android:id="@id/app_name_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:layout_marginStart="@android:dimen/notification_right_icon_big_margin_top"
+        android:layout_marginEnd="@android:dimen/notification_right_icon_big_margin_top"
+        app:layout_constraintStart_toEndOf="@id/icon"
+        app:layout_constraintTop_toTopOf="@id/icon" />
+    <TextView
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault.Notification.Reply"
+        android:id="@id/time_divider"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@android:string/permdesc_accessNetworkState"
+        android:singleLine="true"
+        android:layout_marginStart="@android:dimen/notification_right_icon_big_margin_top"
+        android:layout_marginEnd="@android:dimen/notification_right_icon_big_margin_top"
+        app:layout_constraintStart_toEndOf="@id/app_name_text"
+        app:layout_constraintTop_toTopOf="@id/icon" />
+    <DateTimeView
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault.Subhead"
+        android:id="@id/time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:layout_marginStart="@android:dimen/notification_right_icon_big_margin_top"
+        android:layout_marginEnd="@android:dimen/notification_right_icon_big_margin_top"
+        app:layout_constraintStart_toEndOf="@id/time_divider"
+        app:layout_constraintTop_toTopOf="@id/icon" />
+    <TextView
+        android:layout_gravity="center_horizontal"
+        android:id="@id/sensitive_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@android:dimen/notification_collapsed_metric_margin"
+        android:text="@string/cli_sensitive_text"
+        android:singleLine="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/icon"
+        app:layout_constraintTop_toBottomOf="@id/app_name_text"
+        style="@android:style/TextAppearance.Material.Notification" />
+</androidx.constraintlayout.widget.ConstraintLayout>

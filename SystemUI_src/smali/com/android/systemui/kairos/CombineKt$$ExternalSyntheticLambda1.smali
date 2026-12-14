@@ -1,0 +1,344 @@
+.class public final synthetic Lcom/android/systemui/kairos/CombineKt$$ExternalSyntheticLambda1;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# instance fields
+.field public synthetic f$0:Lcom/android/systemui/kairos/util/NameData;
+
+.field public synthetic f$1:Lcom/android/systemui/kairos/State;
+
+.field public synthetic f$2:Lcom/android/systemui/kairos/State;
+
+.field public synthetic f$3:Lkotlin/jvm/functions/Function3;
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 11
+
+    iget-object v0, p0, Lcom/android/systemui/kairos/CombineKt$$ExternalSyntheticLambda1;->f$0:Lcom/android/systemui/kairos/util/NameData;
+
+    iget-object v1, p0, Lcom/android/systemui/kairos/CombineKt$$ExternalSyntheticLambda1;->f$1:Lcom/android/systemui/kairos/State;
+
+    iget-object v2, p0, Lcom/android/systemui/kairos/CombineKt$$ExternalSyntheticLambda1;->f$2:Lcom/android/systemui/kairos/State;
+
+    iget-object p0, p0, Lcom/android/systemui/kairos/CombineKt$$ExternalSyntheticLambda1;->f$3:Lkotlin/jvm/functions/Function3;
+
+    check-cast p1, Lcom/android/systemui/kairos/internal/NetworkScope;
+
+    invoke-virtual {v1}, Lcom/android/systemui/kairos/State;->getInit$frameworks__base__packages__SystemUI__utils__kairos__android_common__kairos()Lcom/android/systemui/kairos/internal/Init;
+
+    move-result-object p1
+
+    invoke-virtual {v2}, Lcom/android/systemui/kairos/State;->getInit$frameworks__base__packages__SystemUI__utils__kairos__android_common__kairos()Lcom/android/systemui/kairos/internal/Init;
+
+    move-result-object v1
+
+    new-instance v2, Lcom/android/systemui/kairos/CombineKt$$ExternalSyntheticLambda4;
+
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    iput-object p0, v2, Lcom/android/systemui/kairos/CombineKt$$ExternalSyntheticLambda4;->f$0:Lkotlin/jvm/functions/Function3;
+
+    invoke-static {}, Ljava/lang/invoke/VarHandle;->storeStoreFence()V
+
+    new-instance p0, Lcom/android/systemui/kairos/internal/DerivedZipped2;
+
+    invoke-direct {p0}, Lcom/android/systemui/kairos/internal/StateDerived;-><init>()V
+
+    iput-object v0, p0, Lcom/android/systemui/kairos/internal/DerivedZipped2;->nameData:Lcom/android/systemui/kairos/util/NameData;
+
+    iput-object p1, p0, Lcom/android/systemui/kairos/internal/DerivedZipped2;->sa:Lcom/android/systemui/kairos/internal/Init;
+
+    iput-object v1, p0, Lcom/android/systemui/kairos/internal/DerivedZipped2;->sb:Lcom/android/systemui/kairos/internal/Init;
+
+    iput-object v2, p0, Lcom/android/systemui/kairos/internal/DerivedZipped2;->transform:Lcom/android/systemui/kairos/CombineKt$$ExternalSyntheticLambda4;
+
+    invoke-static {v0}, Lcom/android/systemui/kairos/util/TaggingKt;->forceInit(Lcom/android/systemui/kairos/util/NameData;)V
+
+    invoke-static {}, Ljava/lang/invoke/VarHandle;->storeStoreFence()V
+
+    const-string/jumbo v3, "mergedChanges"
+
+    filled-new-array {v3}, [Ljava/lang/String;
+
+    move-result-object v3
+
+    sget-boolean v4, Lcom/android/systemui/kairos/util/TaggingKt;->TaggingEnabled:Z
+
+    const/4 v5, 0x0
+
+    sget-object v6, Lcom/android/systemui/kairos/util/NameTaggingDisabled;->INSTANCE:Lcom/android/systemui/kairos/util/NameTaggingDisabled;
+
+    if-nez v4, :cond_0
+
+    move-object v7, v6
+
+    goto :goto_0
+
+    :cond_0
+    instance-of v7, v0, Lcom/android/systemui/kairos/util/NameTaggingDisabled;
+
+    if-eqz v7, :cond_1
+
+    move-object v7, v0
+
+    goto :goto_0
+
+    :cond_1
+    instance-of v7, v0, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    if-eqz v7, :cond_b
+
+    new-instance v7, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    sget-object v8, Lkotlin/LazyThreadSafetyMode;->PUBLICATION:Lkotlin/LazyThreadSafetyMode;
+
+    new-instance v9, Lcom/android/systemui/kairos/util/TaggingKt$appendNames$$inlined$mapName$1;
+
+    invoke-direct {v9, v0, v3}, Lcom/android/systemui/kairos/util/TaggingKt$appendNames$$inlined$mapName$1;-><init>(Lcom/android/systemui/kairos/util/NameData;[Ljava/lang/String;)V
+
+    invoke-static {v8, v9}, Lkotlin/LazyKt__LazyJVMKt;->lazy(Lkotlin/LazyThreadSafetyMode;Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+
+    move-result-object v3
+
+    move-object v8, v0
+
+    check-cast v8, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    iget-object v8, v8, Lcom/android/systemui/kairos/util/FullNameTag;->operatorName:Ljava/lang/String;
+
+    invoke-direct {v7, v3, v8}, Lcom/android/systemui/kairos/util/FullNameTag;-><init>(Lkotlin/Lazy;Ljava/lang/String;)V
+
+    :goto_0
+    new-instance v3, Lcom/android/systemui/kairos/internal/StateImplKt$$ExternalSyntheticLambda4;
+
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, v3, Lcom/android/systemui/kairos/internal/StateImplKt$$ExternalSyntheticLambda4;->f$0:Lcom/android/systemui/kairos/internal/Init;
+
+    iput-object v1, v3, Lcom/android/systemui/kairos/internal/StateImplKt$$ExternalSyntheticLambda4;->f$1:Lcom/android/systemui/kairos/internal/Init;
+
+    invoke-static {}, Ljava/lang/invoke/VarHandle;->storeStoreFence()V
+
+    new-instance v8, Lcom/android/systemui/kairos/internal/StateImplKt$$ExternalSyntheticLambda1;
+
+    invoke-direct {v8}, Ljava/lang/Object;-><init>()V
+
+    new-instance v9, Lcom/android/systemui/kairos/internal/StateImplKt$$ExternalSyntheticLambda5;
+
+    const/4 v10, 0x0
+
+    invoke-direct {v9, v10}, Lcom/android/systemui/kairos/internal/StateImplKt$$ExternalSyntheticLambda5;-><init>(I)V
+
+    iput-object p1, v9, Lcom/android/systemui/kairos/internal/StateImplKt$$ExternalSyntheticLambda5;->f$0:Ljava/lang/Object;
+
+    iput-object v1, v9, Lcom/android/systemui/kairos/internal/StateImplKt$$ExternalSyntheticLambda5;->f$1:Ljava/lang/Object;
+
+    iput-object v2, v9, Lcom/android/systemui/kairos/internal/StateImplKt$$ExternalSyntheticLambda5;->f$2:Ljava/lang/Object;
+
+    invoke-static {}, Ljava/lang/invoke/VarHandle;->storeStoreFence()V
+
+    sget-object p1, Lcom/android/systemui/kairos/internal/store/ArrayMapK$Factory;->INSTANCE:Lcom/android/systemui/kairos/internal/store/ArrayMapK$Factory;
+
+    invoke-static {v7, v3, v8, p1, v9}, Lcom/android/systemui/kairos/internal/MuxDeferredKt;->switchDeferredImpl(Lcom/android/systemui/kairos/util/NameData;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;Lcom/android/systemui/kairos/internal/store/MutableMapK$Factory;Lkotlin/jvm/functions/Function2;)Lcom/android/systemui/kairos/internal/MuxLifecycle;
+
+    move-result-object p1
+
+    const-string v1, "calm"
+
+    filled-new-array {v1}, [Ljava/lang/String;
+
+    move-result-object v1
+
+    if-nez v4, :cond_2
+
+    move-object v2, v6
+
+    goto :goto_1
+
+    :cond_2
+    instance-of v2, v0, Lcom/android/systemui/kairos/util/NameTaggingDisabled;
+
+    if-eqz v2, :cond_3
+
+    move-object v2, v0
+
+    goto :goto_1
+
+    :cond_3
+    instance-of v2, v0, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    if-eqz v2, :cond_a
+
+    new-instance v2, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    sget-object v3, Lkotlin/LazyThreadSafetyMode;->PUBLICATION:Lkotlin/LazyThreadSafetyMode;
+
+    new-instance v7, Lcom/android/systemui/kairos/util/TaggingKt$appendNames$$inlined$mapName$1;
+
+    invoke-direct {v7, v0, v1}, Lcom/android/systemui/kairos/util/TaggingKt$appendNames$$inlined$mapName$1;-><init>(Lcom/android/systemui/kairos/util/NameData;[Ljava/lang/String;)V
+
+    invoke-static {v3, v7}, Lkotlin/LazyKt__LazyJVMKt;->lazy(Lkotlin/LazyThreadSafetyMode;Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+
+    move-result-object v1
+
+    move-object v3, v0
+
+    check-cast v3, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    iget-object v3, v3, Lcom/android/systemui/kairos/util/FullNameTag;->operatorName:Ljava/lang/String;
+
+    invoke-direct {v2, v1, v3}, Lcom/android/systemui/kairos/util/FullNameTag;-><init>(Lkotlin/Lazy;Ljava/lang/String;)V
+
+    :goto_1
+    const-string/jumbo v1, "newValues"
+
+    filled-new-array {v1}, [Ljava/lang/String;
+
+    move-result-object v3
+
+    if-nez v4, :cond_4
+
+    move-object v7, v6
+
+    goto :goto_2
+
+    :cond_4
+    instance-of v7, v2, Lcom/android/systemui/kairos/util/NameTaggingDisabled;
+
+    if-eqz v7, :cond_5
+
+    move-object v7, v2
+
+    goto :goto_2
+
+    :cond_5
+    instance-of v7, v2, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    if-eqz v7, :cond_9
+
+    new-instance v7, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    sget-object v8, Lkotlin/LazyThreadSafetyMode;->PUBLICATION:Lkotlin/LazyThreadSafetyMode;
+
+    new-instance v9, Lcom/android/systemui/kairos/util/TaggingKt$appendNames$$inlined$mapName$1;
+
+    invoke-direct {v9, v2, v3}, Lcom/android/systemui/kairos/util/TaggingKt$appendNames$$inlined$mapName$1;-><init>(Lcom/android/systemui/kairos/util/NameData;[Ljava/lang/String;)V
+
+    invoke-static {v8, v9}, Lkotlin/LazyKt__LazyJVMKt;->lazy(Lkotlin/LazyThreadSafetyMode;Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+
+    move-result-object v3
+
+    move-object v8, v2
+
+    check-cast v8, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    iget-object v8, v8, Lcom/android/systemui/kairos/util/FullNameTag;->operatorName:Ljava/lang/String;
+
+    invoke-direct {v7, v3, v8}, Lcom/android/systemui/kairos/util/FullNameTag;-><init>(Lkotlin/Lazy;Ljava/lang/String;)V
+
+    :goto_2
+    new-instance v3, Lcom/android/systemui/kairos/internal/StateImplKt$distinctChanges$newValues$1;
+
+    invoke-direct {v3, p0}, Lcom/android/systemui/kairos/internal/StateImplKt$distinctChanges$newValues$1;-><init>(Lcom/android/systemui/kairos/internal/CachedStateStore;)V
+
+    new-instance v8, Lcom/android/systemui/kairos/internal/StateImplKt$zipStates$$inlined$distinctChanges$1;
+
+    invoke-direct {v8, v10}, Lcom/android/systemui/kairos/internal/StateImplKt$zipStates$$inlined$distinctChanges$1;-><init>(I)V
+
+    iput-object v7, v8, Lcom/android/systemui/kairos/internal/StateImplKt$zipStates$$inlined$distinctChanges$1;->$nameData$inlined:Lcom/android/systemui/kairos/util/NameData;
+
+    iput-object v3, v8, Lcom/android/systemui/kairos/internal/StateImplKt$zipStates$$inlined$distinctChanges$1;->$transform$inlined:Lcom/android/systemui/kairos/internal/StateImplKt$distinctChanges$newValues$1;
+
+    iput-object p1, v8, Lcom/android/systemui/kairos/internal/StateImplKt$zipStates$$inlined$distinctChanges$1;->$mergedChanges$inlined:Lcom/android/systemui/kairos/internal/MuxLifecycle;
+
+    invoke-static {}, Ljava/lang/invoke/VarHandle;->storeStoreFence()V
+
+    const-string p1, "cached"
+
+    filled-new-array {v1, p1}, [Ljava/lang/String;
+
+    move-result-object p1
+
+    if-nez v4, :cond_6
+
+    goto :goto_3
+
+    :cond_6
+    instance-of v1, v2, Lcom/android/systemui/kairos/util/NameTaggingDisabled;
+
+    if-eqz v1, :cond_7
+
+    move-object v6, v2
+
+    goto :goto_3
+
+    :cond_7
+    instance-of v1, v2, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    if-eqz v1, :cond_8
+
+    new-instance v6, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    sget-object v1, Lkotlin/LazyThreadSafetyMode;->PUBLICATION:Lkotlin/LazyThreadSafetyMode;
+
+    new-instance v3, Lcom/android/systemui/kairos/util/TaggingKt$appendNames$$inlined$mapName$1;
+
+    invoke-direct {v3, v2, p1}, Lcom/android/systemui/kairos/util/TaggingKt$appendNames$$inlined$mapName$1;-><init>(Lcom/android/systemui/kairos/util/NameData;[Ljava/lang/String;)V
+
+    invoke-static {v1, v3}, Lkotlin/LazyKt__LazyJVMKt;->lazy(Lkotlin/LazyThreadSafetyMode;Lkotlin/jvm/functions/Function0;)Lkotlin/Lazy;
+
+    move-result-object p1
+
+    move-object v1, v2
+
+    check-cast v1, Lcom/android/systemui/kairos/util/FullNameTag;
+
+    iget-object v1, v1, Lcom/android/systemui/kairos/util/FullNameTag;->operatorName:Ljava/lang/String;
+
+    invoke-direct {v6, p1, v1}, Lcom/android/systemui/kairos/util/FullNameTag;-><init>(Lkotlin/Lazy;Ljava/lang/String;)V
+
+    :goto_3
+    invoke-static {v8, v6}, Lcom/android/systemui/kairos/internal/PullNodesKt;->cached(Lcom/android/systemui/kairos/internal/EventsImpl;Lcom/android/systemui/kairos/util/NameData;)Lcom/android/systemui/kairos/internal/PullNodesKt$cached$$inlined$EventsImplCheap$1;
+
+    move-result-object p1
+
+    new-instance v1, Lcom/android/systemui/kairos/internal/StateImplKt$distinctChanges$1;
+
+    invoke-direct {v1, p1}, Lcom/android/systemui/kairos/internal/StateImplKt$distinctChanges$1;-><init>(Lcom/android/systemui/kairos/internal/PullNodesKt$cached$$inlined$EventsImplCheap$1;)V
+
+    invoke-static {v2, v1}, Lcom/android/systemui/kairos/internal/FilterNodeKt;->filterPresentImpl(Lcom/android/systemui/kairos/util/NameData;Lkotlin/jvm/functions/Function1;)Lcom/android/systemui/kairos/internal/FilterNodeKt$filterPresentImpl$$inlined$mapImpl$1;
+
+    move-result-object p1
+
+    new-instance v1, Lcom/android/systemui/kairos/internal/StateImpl;
+
+    invoke-direct {v1, v0, p1, p0}, Lcom/android/systemui/kairos/internal/StateImpl;-><init>(Lcom/android/systemui/kairos/util/NameData;Lcom/android/systemui/kairos/internal/EventsImpl;Lcom/android/systemui/kairos/internal/StateStore;)V
+
+    return-object v1
+
+    :cond_8
+    invoke-static {}, Lkotlin/LazyKt__LazyJVMKt$$ExternalSyntheticBUOutline0;->m()V
+
+    return-object v5
+
+    :cond_9
+    invoke-static {}, Lkotlin/LazyKt__LazyJVMKt$$ExternalSyntheticBUOutline0;->m()V
+
+    return-object v5
+
+    :cond_a
+    invoke-static {}, Lkotlin/LazyKt__LazyJVMKt$$ExternalSyntheticBUOutline0;->m()V
+
+    return-object v5
+
+    :cond_b
+    invoke-static {}, Lkotlin/LazyKt__LazyJVMKt$$ExternalSyntheticBUOutline0;->m()V
+
+    return-object v5
+.end method

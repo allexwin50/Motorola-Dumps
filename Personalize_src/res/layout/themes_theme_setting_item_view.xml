@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    android:textSize="@dimen/m_14sp"
+    android:textStyle="bold"
+    android:textColor="@color/sensi_on_surface"
+    android:gravity="center"
+    android:background="@drawable/bg_theme_settings_tv"
+    android:layout_width="wrap_content"
+    android:layout_height="fill_parent"
+    android:includeFontPadding="false"
+    android:layout_marginHorizontal="@dimen/m_5dp"
+    android:paddingHorizontal="@dimen/m_16dp"
+    android:paddingVertical="@dimen/m_6dp"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

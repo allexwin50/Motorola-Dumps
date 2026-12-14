@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">Před %d dny</item>
+        <item quantity="one">Před %d dnem</item>
+        <item quantity="few">Před %d dny</item>
+        <item quantity="many">Před %d dny</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">Před %d min</item>
+        <item quantity="one">Před %d min</item>
+        <item quantity="few">Před %d min</item>
+        <item quantity="many">Před %d min</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">Před %d r.</item>
+        <item quantity="one">Před %d r.</item>
+        <item quantity="few">Před %d r.</item>
+        <item quantity="many">Před %d r.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Nesprávný kód PIN karty SIM %1$s. Zbývá vám %2$d pokusů.</item>
+        <item quantity="one">Nesprávný kód PIN karty SIM %1$s, máte ještě %2$d pokus, než bude nutné odemknout zařízení kódem PUK karty SIM.</item>
+        <item quantity="few">Nesprávný kód PIN karty SIM %1$s. Zbývají vám %2$d pokusy.</item>
+        <item quantity="many">Nesprávný kód PIN karty SIM %1$s. Zbývá vám %2$d pokusů.</item>
+    </plurals>
+</resources>

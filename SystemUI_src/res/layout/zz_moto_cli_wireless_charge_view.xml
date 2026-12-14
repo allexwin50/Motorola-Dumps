@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.systemui.charging.ChargingBackgroundSurfaceView
+        android:id="@id/background_surface_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <FrameLayout
+        android:id="@id/cli_charging_container"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <include
+            layout="@layout/zz_moto_cli_normal_charging" />
+        <include
+            layout="@layout/zz_moto_cli_wireless_turbo_charging" />
+        <include
+            layout="@layout/zz_moto_cli_wireless_super_charging" />
+    </FrameLayout>
+    <FrameLayout
+        android:id="@id/iv_speed_btn"
+        android:visibility="gone"
+        style="@style/CliChargingButtonParent">
+        <ImageView
+            android:background="@drawable/zz_moto_charging_btn_bg"
+            android:src="@drawable/zz_moto_charging_fan_selector"
+            style="@style/ChargingButton" />
+    </FrameLayout>
+    <FrameLayout
+        android:id="@id/iv_light_btn"
+        android:visibility="gone"
+        style="@style/CliChargingButtonParent">
+        <ImageView
+            android:background="@drawable/zz_moto_charging_btn_bg"
+            android:src="@drawable/zz_moto_charging_light_selector"
+            style="@style/ChargingButton" />
+    </FrameLayout>
+    <FrameLayout
+        android:id="@id/iv_settings_btn"
+        style="@style/CliChargingButtonParent">
+        <ImageView
+            android:background="@drawable/zz_moto_charging_btn_bg"
+            android:src="@drawable/zz_moto_ic_charging_setting"
+            style="@style/ChargingButton" />
+    </FrameLayout>
+    <ImageView
+        android:layout_gravity="bottom|center"
+        android:id="@id/turbo_logo"
+        android:visibility="gone"
+        android:layout_width="@dimen/cli_wired_turbo_power_logo_width"
+        android:layout_height="@dimen/cli_wired_turbo_power_logo_height"
+        android:layout_marginBottom="@dimen/cli_charging_button_no_cutout_margin_bottom"
+        android:src="@drawable/zz_moto_ic_turbo_charging"
+        android:scaleType="fitCenter" />
+    <TextView
+        android:id="@id/wireless_charging_tip"
+        style="@style/cli_wireless_charging_tip" />
+</merge>

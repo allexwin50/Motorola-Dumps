@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:tag="layout-sw540dp/layout_item_dark_mode_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView
+        android:theme="@style/Theme.MaterialComponents.DayNight"
+        android:id="@id/car_container"
+        android:layout_width="@dimen/m_113dp"
+        android:layout_height="@dimen/m_113dp"
+        android:layout_marginHorizontal="@dimen/m_6dp"
+        app:cardBackgroundColor="@android:color/transparent"
+        app:cardCornerRadius="@dimen/m_24dp"
+        app:cardElevation="0.0dip"
+        app:cardUseCompatPadding="false"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeWidth="@dimen/m_2dp">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_gravity="center"
+            android:id="@id/selected_bg_view"
+            android:background="@color/card_selected"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            app:shapeAppearance="@style/RoundCorner22" />
+        <com.airbnb.lottie.LottieAnimationView
+            android:layout_gravity="center"
+            android:id="@id/mode_lottie_view"
+            android:layout_width="@dimen/m_32dp"
+            android:layout_height="@dimen/m_32dp"
+            app:lottie_autoPlay="false"
+            app:lottie_loop="false"
+            app:lottie_progress="0.0" />
+    </com.google.android.material.card.MaterialCardView>
+    <TextView
+        android:textSize="@dimen/m_16sp"
+        android:textColor="@color/option_item_text"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@id/theme_title"
+        android:focusable="false"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/m_12dp"
+        android:maxLines="1"
+        android:includeFontPadding="false"
+        android:layout_centerHorizontal="true"
+        android:textFontWeight="500"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/car_container" />
+</androidx.constraintlayout.widget.ConstraintLayout>

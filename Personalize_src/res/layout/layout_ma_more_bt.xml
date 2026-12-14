@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.floatingactionbutton.FloatingActionButton
+    android:layout_gravity="end|bottom|center"
+    android:id="@id/my_action_more_button"
+    android:visibility="gone"
+    android:layout_width="@dimen/m_44dp"
+    android:layout_height="@dimen/m_44dp"
+    android:layout_marginBottom="@dimen/m_16dp"
+    android:tint="@color/color_fab_more"
+    android:layout_marginEnd="@dimen/m_16dp"
+    app:backgroundTint="@color/ma_fab_bg"
+    app:borderWidth="0.0dip"
+    app:elevation="0.0dip"
+    app:fabCustomSize="@dimen/m_44dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" />

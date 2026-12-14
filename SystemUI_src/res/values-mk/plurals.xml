@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">Пред %d дена</item>
+        <item quantity="one">Пред %d ден</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">Пред %d мин.</item>
+        <item quantity="one">Пред %d мин.</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">Пред %d г.</item>
+        <item quantity="one">Пред %d г.</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Погрешен PIN-код на SIM-картичката %1$s, ви преостануваат %2$d обиди.</item>
+        <item quantity="one">Погрешен PIN-код на SIM-картичката %1$s, ви преостануваат %2$d обиди пред да морате да го внесете PUK-кодот на SIM-картичката за да го отклучите уредот.</item>
+    </plurals>
+</resources>

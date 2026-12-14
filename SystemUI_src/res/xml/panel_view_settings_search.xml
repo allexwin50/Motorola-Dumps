@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference
+        android:title="@string/panel_view_setting_title"
+        android:key="key_panel_view"
+        android:summary="@string/panel_view_setting_summary" />
+    <Preference
+        android:title="@string/modern_ratio_button_title"
+        android:key="key_modern_style"
+        android:summary="@string/modern_ratio_button_summary" />
+    <Preference
+        android:title="@string/row_ratio_button_title"
+        android:key="key_classic_style"
+        android:summary="@string/row_ratio_button_summary" />
+</PreferenceScreen>

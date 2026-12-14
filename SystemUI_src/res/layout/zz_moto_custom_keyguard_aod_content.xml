@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@id/aod_extra_view_container"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/custom_keyguard_aod_notif_height"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

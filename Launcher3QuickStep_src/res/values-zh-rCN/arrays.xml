@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_label_entries">
+        <item>2 行</item>
+        <item>1 行</item>
+        <item>不显示</item>
+    </string-array>
+</resources>

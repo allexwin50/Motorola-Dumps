@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ConstraintSet
+    android:id="@id/modern_qs_header_constraint"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Constraint
+        android:id="@id/privacy_container">
+        <Layout
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/large_screen_shade_header_min_height"
+            app:layout_constraintBottom_toTopOf="@id/carrier_group"
+            app:layout_constraintEnd_toEndOf="@id/end_guide"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintTop_toTopOf="parent" />
+    </Constraint>
+    <Constraint
+        android:id="@id/clockanddate_container">
+        <Layout
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/header_clock_and_date_height"
+            android:minHeight="@dimen/header_clock_and_date_height"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+        <PropertySet
+            app:visibilityMode="ignore" />
+    </Constraint>
+    <Constraint
+        android:id="@id/clock">
+        <Layout
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/large_screen_shade_header_min_height"
+            app:layout_constraintBottom_toBottomOf="@id/carrier_group"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/privacy_container" />
+        <PropertySet
+            app:visibilityMode="ignore" />
+    </Constraint>
+    <Constraint
+        android:id="@id/date">
+        <Layout
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/new_qs_header_non_clickable_element_height"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/carrier_group" />
+        <PropertySet
+            app:visibilityMode="ignore" />
+    </Constraint>
+    <Constraint
+        android:id="@id/carrier_group">
+        <Layout
+            android:layout_width="0.0dip"
+            android:layout_height="35.0dip"
+            android:layout_marginBottom="@dimen/new_qs_header_non_clickable_element_height"
+            app:layout_constraintBottom_toTopOf="@id/clockanddate_container"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintWidth_default="wrap"
+            app:layout_constraintWidth_min="48.0dip" />
+        <PropertySet
+            android:alpha="1.0" />
+    </Constraint>
+    <Constraint
+        android:id="@id/shade_header_system_icons">
+        <Layout
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/new_qs_header_non_clickable_element_height"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHeight_min="@dimen/new_qs_header_non_clickable_element_height"
+            app:layout_constraintTop_toBottomOf="@id/carrier_group"
+            app:layout_constraintWidth_default="wrap" />
+    </Constraint>
+</ConstraintSet>

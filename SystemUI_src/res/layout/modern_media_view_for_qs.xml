@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.prc.media.MotoMediaViewForPrcQS
+    android:id="@id/root_view"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:paddingHorizontal="@dimen/zz_moto_modern_fixed_tile_panel_margin_horizontal"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:id="@id/album_art_container"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        app:cardBackgroundColor="#00000000"
+        app:cardCornerRadius="@dimen/modern_qs_mediapanel_bg_radius"
+        app:cardElevation="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:layout_gravity="right"
+            android:id="@id/album_art"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true" />
+    </androidx.cardview.widget.CardView>
+    <com.android.systemui.surfaceeffects.view.ripple.MultiRippleView
+        android:id="@id/touch_ripple_view"
+        android:background="@drawable/qs_media_outline_layout_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:clipToOutline="true" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/icon_songname"
+        android:visibility="visible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/modern_qs_media_song_name_margin_top"
+        android:layout_marginStart="@dimen/modern_qs_media_icon_margin_start"
+        app:layout_constraintStart_toStartOf="@id/album_art_container"
+        app:layout_constraintTop_toTopOf="@id/album_art_container">
+        <ImageView
+            android:layout_gravity="center_vertical"
+            android:id="@id/icon"
+            android:layout_width="@dimen/modern_qs_media_icon_size"
+            android:layout_height="@dimen/modern_qs_media_icon_size" />
+        <com.motorola.systemui.media.ScrollTextView
+            android:layout_gravity="center_vertical"
+            android:id="@id/song_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:maxWidth="@dimen/modern_qs_mediapanel_song_name_max_width"
+            android:layout_marginStart="4.0dip"
+            style="@style/PRCQSMediaSongName" />
+    </LinearLayout>
+    <TextClock
+        android:textColor="?wallpaperTextColor"
+        android:gravity="center_horizontal"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/clock"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:format12Hour="@string/keyguard_widget_12_hours_format"
+        android:format24Hour="@string/keyguard_widget_24_hours_format"
+        android:elegantTextHeight="false"
+        style="@style/widget_big" />
+    <TextView
+        android:id="@id/artist"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/modern_qs_media_artist_margin_top"
+        android:adjustViewBounds="true"
+        android:maxWidth="@dimen/modern_qs_mediapanel_artist_name_max_width"
+        app:layout_constraintStart_toStartOf="@id/icon_songname"
+        app:layout_constraintTop_toBottomOf="@id/icon_songname"
+        style="@style/PRCQSMediaArtist" />
+    <TextView
+        android:textColor="@color/modern_qs_mediapanel_app_name"
+        android:id="@id/app_name"
+        android:visibility="gone"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:textDirection="locale"
+        app:layout_constraintBottom_toBottomOf="@id/media_seamless"
+        app:layout_constraintStart_toEndOf="@id/icon"
+        app:layout_constraintTop_toTopOf="@id/media_seamless" />
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@id/actions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/modern_qs_media_action_margin_top"
+        android:layoutDirection="ltr"
+        android:layout_marginEnd="@dimen/modern_qs_media_action_margin_end"
+        app:layout_constraintEnd_toEndOf="@id/album_art_container"
+        app:layout_constraintTop_toTopOf="@id/album_art_container">
+        <ImageButton
+            android:id="@id/action0"
+            android:layout_width="@dimen/modern_qs_media_action_size"
+            android:layout_height="@dimen/modern_qs_media_action_size"
+            style="@style/PRCQSMediaAction" />
+        <ImageButton
+            android:id="@id/action1"
+            android:layout_width="@dimen/modern_qs_media_action_size"
+            android:layout_height="@dimen/modern_qs_media_action_size"
+            android:src="@android:drawable/ic_media_previous"
+            style="@style/PRCQSMediaAction" />
+        <ImageButton
+            android:id="@id/action2"
+            android:layout_width="@dimen/modern_qs_media_action_size"
+            android:layout_height="@dimen/modern_qs_media_action_size"
+            android:src="@android:drawable/ic_media_play"
+            style="@style/PRCQSMediaAction" />
+        <ImageButton
+            android:id="@id/action3"
+            android:layout_width="@dimen/modern_qs_media_action_size"
+            android:layout_height="@dimen/modern_qs_media_action_size"
+            android:src="@android:drawable/ic_media_next"
+            style="@style/PRCQSMediaAction" />
+        <ImageButton
+            android:id="@id/action4"
+            android:visibility="gone"
+            android:layout_width="@dimen/modern_qs_media_action_size"
+            android:layout_height="@dimen/modern_qs_media_action_size"
+            style="@style/PRCQSMediaAction" />
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="end|center"
+        android:orientation="horizontal"
+        android:id="@id/media_seamless"
+        android:layout_width="110.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6.0dip"
+        android:layout_marginEnd="20.0dip"
+        app:layout_constraintEnd_toEndOf="@id/album_art_container"
+        app:layout_constraintTop_toTopOf="@id/album_art_container">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@id/media_seamless_bg"
+            android:background="@drawable/modern_qs_media_seamless_background"
+            android:visibility="visible"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minWidth="66.0dip"
+            android:minHeight="@dimen/modern_qs_media_seamless_bg_height"
+            android:forceHasOverlappingRendering="false">
+            <ImageView
+                android:layout_gravity="center_vertical"
+                android:id="@id/media_seamless_image"
+                android:layout_width="@dimen/modern_qs_media_seamless_image_width"
+                android:layout_height="@dimen/modern_qs_media_seamless_image_width"
+                android:tint="#ff000000" />
+            <TextView
+                android:textColor="#ff000000"
+                android:gravity="center_vertical"
+                android:layout_gravity="center_vertical"
+                android:id="@id/media_seamless_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@android:string/config_mt_sms_polling_text"
+                android:textDirection="locale"
+                android:layout_marginStart="4.0dip"
+                style="@style/PRCQSMediaSeamlessText" />
+        </LinearLayout>
+    </LinearLayout>
+    <SeekBar
+        android:id="@id/media_progress_bar"
+        android:clickable="true"
+        android:layout_width="0.0dip"
+        android:layout_height="@dimen/modern_qs_media_action_size"
+        android:layout_marginTop="@dimen/modern_qs_media_action_margin_top"
+        android:thumb="@drawable/modern_qs_media_seekbar_thumb"
+        android:thumbOffset="2.0dip"
+        android:paddingStart="2.0dip"
+        android:paddingEnd="2.0dip"
+        android:splitTrack="false"
+        app:layout_constraintLeft_toLeftOf="@id/icon_songname"
+        app:layout_constraintRight_toLeftOf="@id/actions"
+        app:layout_constraintTop_toTopOf="@id/album_art_container"
+        style="@style/PrcQSMediaPlayerSeekbar" />
+    <FrameLayout
+        android:id="@id/media_progress_time_layout"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:forceHasOverlappingRendering="false"
+        android:paddingHorizontal="16.0dip"
+        app:layout_constraintBottom_toBottomOf="@id/media_progress_bar">
+        <TextView
+            android:textSize="@dimen/modern_qs_mediapanel_time_size"
+            android:textColor="@color/modern_qs_mediapanel_time_color"
+            android:gravity="start"
+            android:id="@id/media_elapsed_time"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true" />
+        <TextView
+            android:textSize="@dimen/modern_qs_mediapanel_time_size"
+            android:textColor="@color/modern_qs_mediapanel_time_color"
+            android:gravity="end"
+            android:id="@id/media_total_time"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true" />
+    </FrameLayout>
+</com.motorola.systemui.prc.media.MotoMediaViewForPrcQS>

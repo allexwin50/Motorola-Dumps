@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingEnd="@dimen/zz_moto_flashlight_live_content_expanded_padding"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/zz_moto_flashlight_icon"
+        android:layout_width="@dimen/zz_moto_flashlight_live_content_large_icon_width"
+        android:layout_height="fill_parent"
+        android:src="@mipmap/zz_moto_live_content_flashlight_on"
+        android:scaleType="fitXY" />
+    <TextView
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault.Title"
+        android:textSize="16.0sp"
+        android:textColor="@color/zz_moto_flashlight_live_expanded_text"
+        android:ellipsize="end"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:text="@string/zz_moto_flashlight_live_content_long_description"
+        android:maxLines="1"
+        android:layout_weight="1.0"
+        android:layout_marginStart="@dimen/zz_moto_flashlight_live_content_expanded_icon_overlap"
+        android:layout_marginEnd="@dimen/zz_moto_flashlight_live_content_expanded_padding" />
+    <TextView
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault.Title"
+        android:textSize="14.0sp"
+        android:textColor="@color/zz_moto_flashlight_live_expanded_text"
+        android:gravity="center"
+        android:id="@id/zz_moto_flashlight_turn_off"
+        android:background="@drawable/zz_moto_flashlight_live_content_button_bg"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/zz_moto_flashlight_live_content_button_height"
+        android:text="@string/zz_moto_flashlight_live_content_turn_off"
+        android:layout_marginVertical="@dimen/zz_moto_flashlight_live_content_expanded_padding"
+        android:paddingHorizontal="@dimen/zz_moto_flashlight_live_content_button_padding_horizontal" />
+</LinearLayout>

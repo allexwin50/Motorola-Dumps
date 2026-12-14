@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.statusbar.notification.row.HybridMetricNotificationView
+    android:gravity="start|bottom|center"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@android:dimen/notification_2025_right_icon_vertical_margin"
+    android:paddingEnd="12.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault.Title"
+        android:id="@id/notification_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:paddingEnd="4.0dip" />
+    <TextView
+        android:id="@id/notification_text"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:paddingEnd="4.0dip"
+        style="@android:style/Widget.DeviceDefault.ProgressBar.Large.Inverse" />
+    <TextView
+        android:id="@id/metric_label_0"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:paddingEnd="4.0dip"
+        style="@android:style/Widget.DeviceDefault.ProgressBar.Large.Inverse" />
+    <TextView
+        android:id="@id/metric_value_0"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:paddingEnd="4.0dip"
+        style="@android:style/Widget.DeviceDefault.ProgressBar.Large.Inverse" />
+    <Chronometer
+        android:id="@id/metric_chronometer_0"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:paddingEnd="4.0dip"
+        style="@android:style/Widget.DeviceDefault.ProgressBar.Large.Inverse" />
+</com.android.systemui.statusbar.notification.row.HybridMetricNotificationView>

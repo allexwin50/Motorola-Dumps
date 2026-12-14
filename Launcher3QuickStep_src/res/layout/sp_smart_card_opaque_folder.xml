@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.smartplugins.ui.SmartCardView
+    android:orientation="vertical"
+    android:background="@drawable/sp_smart_card_bg_opaque"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:paddingHorizontal="@dimen/sp_smart_card_opaque_padding_h"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <include
+        layout="@layout/sp_smart_card_opaque_title_row" />
+    <com.android.launcher3.appprediction.FolderPredictionRowView
+        android:id="@id/contents"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+</com.android.launcher3.smartplugins.ui.SmartCardView>

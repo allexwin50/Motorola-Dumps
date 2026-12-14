@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:visibility="gone"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:systemui="http://schemas.android.com/apk/res-auto">
+    <FrameLayout
+        android:id="@id/cli_continue_at_will_pill"
+        android:layout_width="@dimen/cli_full_continue_at_will_content_width"
+        android:layout_height="@dimen/cli_full_continue_at_will_content_height"
+        android:layout_marginBottom="@dimen/cli_full_continue_at_will_margin_bottom"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true">
+        <com.motorola.systemui.cli.continuityatwill.ContinuityAtWillBgView
+            android:id="@id/cli_continue_at_will_bg"
+            android:background="@drawable/cli_full_continue_at_will_content_bg"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+        <com.android.keyguard.AlphaOptimizedLinearLayout
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="40.0px"
+            android:paddingEnd="40.0px">
+            <com.motorola.systemui.cli.continuityatwill.ContinuityAtWillAppIconView
+                android:id="@id/cli_continue_at_will_icon"
+                android:layout_width="@dimen/cli_full_continue_at_will_icon_size"
+                android:layout_height="@dimen/cli_full_continue_at_will_icon_size"
+                android:layout_marginEnd="18.0px" />
+            <TextView
+                android:textSize="36.0px"
+                android:textColor="@android:color/primary_text_default_material_light"
+                android:ellipsize="marquee"
+                android:gravity="center"
+                android:id="@id/cli_continue_at_will_text"
+                android:focusable="true"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxWidth="@dimen/cli_snippet_content_width"
+                android:text="@string/cli_continue_with"
+                android:singleLine="true" />
+        </com.android.keyguard.AlphaOptimizedLinearLayout>
+    </FrameLayout>
+</RelativeLayout>

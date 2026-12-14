@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="18.0dip"
+    android:width="23.0dip"
+    android:viewportWidth="23.0"
+    android:viewportHeight="18.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/cli_pin_button_color"
+        android:pathData="M20.6667,0.75L6.9167,0.75C6.2842,0.75 5.7892,1.0708 5.4592,1.5567L0.5,9L5.4592,16.4342C5.7892,16.92 6.2842,17.25 6.9167,17.25L20.6667,17.25C21.675,17.25 22.5,16.425 22.5,15.4167L22.5,2.5833C22.5,1.575 21.675,0.75 20.6667,0.75ZM20.6667,15.4167L6.9808,15.4167L2.7,9L6.9717,2.5833L20.6667,2.5833L20.6667,15.4167ZM10.0425,13.5833L13.3333,10.2925L16.6242,13.5833L17.9167,12.2908L14.6258,9L17.9167,5.7092L16.6242,4.4167L13.3333,7.7075L10.0425,4.4167L8.75,5.7092L12.0408,9L8.75,12.2908L10.0425,13.5833Z"
+        android:strokeColor="#00000000"
+        android:strokeWidth="1.0"
+        android:fillType="evenOdd" />
+</vector>

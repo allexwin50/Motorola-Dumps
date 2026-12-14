@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.media.MediaViewDefSkin
+    android:id="@id/root_view"
+    android:background="@color/cli_keyguard_mediapanel_default_bg"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <ImageView
+            android:layout_gravity="right"
+            android:id="@id/album_art"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:foreground="@drawable/qs_media_scrim"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true" />
+        <View
+            android:background="@drawable/cli_media_view_on_keyguard_mask"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+    </FrameLayout>
+    <com.android.systemui.surfaceeffects.view.ripple.MultiRippleView
+        android:id="@id/touch_ripple_view"
+        android:background="@drawable/qs_media_outline_layout_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:clipToOutline="true" />
+    <TextClock
+        android:textColor="@color/cli_keyguard_clock_color"
+        android:id="@id/clock"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/cli_keyguard_mediapanel_clock_marginTop"
+        android:singleLine="true"
+        android:fontFamily="moto_time"
+        android:layout_marginStart="@dimen/cli_kg_media_clock_marginStart"
+        android:format12Hour="@string/keyguard_widget_12_hours_format"
+        android:format24Hour="@string/keyguard_widget_24_hours_format"
+        android:elegantTextHeight="false"
+        app:layout_constraintStart_toEndOf="@id/album_art_container"
+        app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/song_and_artist"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/cli_kg_media_song_and_artist_marginBottom"
+        app:layout_constraintBottom_toTopOf="@id/actions"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <TextView
+            android:id="@id/song_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="@dimen/cli_media_view_song_name_width"
+            style="@style/CliSongArtist.ForSong" />
+        <TextView
+            android:textColor="@color/cli_kg_media_song_artist_separator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cli_keyguard_media_song_artist_separator"
+            android:paddingHorizontal="@dimen/cli_kg_media_song_and_artist_separator_padding" />
+        <TextView
+            android:id="@id/artist"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxWidth="@dimen/cli_media_view_artist_name_width"
+            style="@style/CliSongArtist.ForArtist" />
+    </LinearLayout>
+    <TextView
+        android:textSize="@dimen/cli_media_view_app_name_textsize"
+        android:textColor="@color/cli_media_primary_text"
+        android:id="@id/app_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/cli_media_view_app_name_margin_bottom"
+        android:singleLine="true"
+        android:textDirection="locale"
+        app:layout_constraintBottom_toTopOf="@id/song_and_artist"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+    <LinearLayout
+        android:gravity="center"
+        android:background="@drawable/cli_keyguard_media_icon_bg"
+        android:visibility="gone"
+        android:layout_width="@dimen/cli_kg_media_view_icon_bg_size"
+        android:layout_height="@dimen/cli_kg_media_view_icon_bg_size"
+        android:layout_marginTop="@dimen/cli_kg_media_view_icon_marginStart"
+        android:layout_marginStart="@dimen/cli_kg_media_view_icon_marginStart"
+        app:layout_constraintStart_toStartOf="@id/album_art_container"
+        app:layout_constraintTop_toTopOf="@id/album_art_container">
+        <ImageView
+            android:id="@id/icon"
+            android:layout_width="@dimen/cli_kg_media_view_icon_size"
+            android:layout_height="@dimen/cli_kg_media_view_icon_size"
+            android:scaleType="fitXY" />
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:id="@id/actions"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/cli_keyguard_mediapanel_actions_layout_height"
+        android:layout_marginBottom="@dimen/cli_keyguard_mediapanel_actions_layout_marginBottom"
+        android:layoutDirection="ltr"
+        app:layout_constraintBottom_toTopOf="@id/media_progress_bar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <ImageButton
+            android:id="@id/action0"
+            android:layout_width="@dimen/cli_keyguard_mediapanel_action_btn_size"
+            android:layout_height="@dimen/cli_keyguard_mediapanel_action_btn_size"
+            style="@style/CliMediaPlayer.Button.ForKeyguard" />
+        <ImageButton
+            android:id="@id/action1"
+            android:layout_width="@dimen/cli_keyguard_mediapanel_action_btn_size"
+            android:layout_height="@dimen/cli_keyguard_mediapanel_action_btn_size"
+            android:src="@android:drawable/ic_media_previous"
+            style="@style/CliMediaPlayer.Button.ForKeyguard" />
+        <ImageButton
+            android:id="@id/action2"
+            android:layout_width="@dimen/cli_keyguard_mediapanel_action_btn_size"
+            android:layout_height="@dimen/cli_keyguard_mediapanel_action_btn_size"
+            android:src="@android:drawable/ic_media_play"
+            style="@style/CliMediaPlayer.Button.ForKeyguard" />
+        <ImageButton
+            android:id="@id/action3"
+            android:layout_width="@dimen/cli_keyguard_mediapanel_action_btn_size"
+            android:layout_height="@dimen/cli_keyguard_mediapanel_action_btn_size"
+            android:src="@android:drawable/ic_media_next"
+            style="@style/CliMediaPlayer.Button.ForKeyguard" />
+        <ImageButton
+            android:id="@id/action4"
+            android:visibility="gone"
+            android:layout_width="@dimen/cli_keyguard_mediapanel_action_btn_size"
+            android:layout_height="@dimen/cli_keyguard_mediapanel_action_btn_size"
+            style="@style/CliMediaPlayer.Button.ForKeyguard" />
+    </LinearLayout>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/media_seamless"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/cli_media_view_seamless_margin_top"
+        android:foreground="@drawable/qs_media_seamless_background"
+        android:layout_marginEnd="@dimen/cli_media_view_seamless_margin_end"
+        android:forceHasOverlappingRendering="false"
+        android:paddingHorizontal="@dimen/cli_media_view_seamless_paddingHorizontal"
+        android:paddingVertical="@dimen/cli_media_view_seamless_paddingVertical"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:layout_gravity="center_vertical"
+            android:id="@id/media_seamless_image"
+            android:layout_width="@dimen/cli_media_view_seamless_icon_size"
+            android:layout_height="@dimen/cli_media_view_seamless_icon_size"
+            android:src="@android:drawable/progressbar_indeterminate_holo3"
+            android:tint="@color/cli_media_primary_text"
+            android:layout_marginEnd="@dimen/cli_media_view_seamless_image_margin_end" />
+        <TextView
+            android:textSize="@dimen/cli_media_view_seamless_text_size"
+            android:textColor="@color/cli_media_primary_text"
+            android:layout_gravity="center_vertical"
+            android:id="@id/media_seamless_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@android:string/face_error_hw_not_present"
+            android:singleLine="true"
+            android:textDirection="locale" />
+    </LinearLayout>
+    <SeekBar
+        android:id="@id/media_progress_bar"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/cli_kg_media_seekbar_marginBottom"
+        android:maxHeight="@dimen/cli_media_view_seekbar_height"
+        android:thumb="@drawable/ic_retro_seekbar_thumb"
+        android:layout_marginHorizontal="@dimen/cli_media_view_seekbar_margin_Horizontal"
+        android:paddingVertical="10.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        style="@style/CliMediaPlayer.Seekbar.Keyguard" />
+    <FrameLayout
+        android:id="@id/cli_media_progress_time"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:forceHasOverlappingRendering="false"
+        app:layout_constraintBottom_toBottomOf="@id/media_progress_bar"
+        app:layout_constraintStart_toStartOf="parent">
+        <TextView
+            android:textSize="@dimen/cli_media_view_media_progress_time_text_size"
+            android:textColor="@color/cli_media_primary_text"
+            android:gravity="start"
+            android:id="@id/media_elapsed_time"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true" />
+        <TextView
+            android:textSize="@dimen/cli_media_view_media_progress_time_text_size"
+            android:textColor="@color/cli_media_primary_text"
+            android:gravity="end"
+            android:id="@id/media_total_time"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true" />
+    </FrameLayout>
+</com.motorola.systemui.cli.media.MediaViewDefSkin>

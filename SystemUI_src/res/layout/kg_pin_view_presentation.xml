@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.keyguard.PresentationKgPINView
+    android:orientation="vertical"
+    android:id="@id/keyguard_pin_view"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:androidprv="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:id="@id/container"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="0.0dip"
+        android:layoutDirection="ltr">
+        <com.android.keyguard.AlphaOptimizedRelativeLayout
+            android:id="@id/row0"
+            android:paddingBottom="0.0dip"
+            android:layout_width="@dimen/kp_keyguard_security_width"
+            android:layout_height="0.0dip"
+            android:layout_weight="6.6">
+            <com.android.keyguard.PasswordTextView
+                android:textColor="@color/pt_kg_pin_pwd_text_color"
+                android:gravity="center"
+                android:id="@id/pinEntry"
+                android:background="@null"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:layout_centerInParent="true"
+                androidprv:scaledTextSize="@integer/scaled_password_text_size" />
+        </com.android.keyguard.AlphaOptimizedRelativeLayout>
+        <View
+            android:layout_width="1.0dip"
+            android:layout_height="0.0dip"
+            android:layout_weight="5.2" />
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@id/row1"
+            android:paddingTop="@dimen/pt_kg_pin_row_paddingtop"
+            android:layout_width="wrap_content"
+            android:layout_height="0.0dip"
+            android:layout_weight="11.1">
+            <com.android.keyguard.PresentationNumPadKey
+                android:id="@id/key1"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:layout_marginEnd="@dimen/pt_kg_pin_num_pad_key_margin_end"
+                androidprv:digit="1"
+                androidprv:textView="@id/pinEntry" />
+            <com.android.keyguard.PresentationNumPadKey
+                android:id="@id/key2"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:layout_marginEnd="@dimen/pt_kg_pin_num_pad_key_margin_end"
+                androidprv:digit="2"
+                androidprv:textView="@id/pinEntry" />
+            <com.android.keyguard.PresentationNumPadKey
+                android:id="@id/key3"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                androidprv:digit="3"
+                androidprv:textView="@id/pinEntry" />
+        </LinearLayout>
+        <View
+            android:layout_width="1.0dip"
+            android:layout_height="0.0dip"
+            android:layout_weight="@dimen/pt_kg_pin_line_gap" />
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@id/row2"
+            android:paddingTop="@dimen/pt_kg_pin_row_paddingtop"
+            android:layout_width="wrap_content"
+            android:layout_height="0.0dip"
+            android:layout_weight="11.1">
+            <com.android.keyguard.PresentationNumPadKey
+                android:id="@id/key4"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:layout_marginEnd="@dimen/pt_kg_pin_num_pad_key_margin_end"
+                androidprv:digit="4"
+                androidprv:textView="@id/pinEntry" />
+            <com.android.keyguard.PresentationNumPadKey
+                android:id="@id/key5"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:layout_marginEnd="@dimen/pt_kg_pin_num_pad_key_margin_end"
+                androidprv:digit="5"
+                androidprv:textView="@id/pinEntry" />
+            <com.android.keyguard.PresentationNumPadKey
+                android:id="@id/key6"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                androidprv:digit="6"
+                androidprv:textView="@id/pinEntry" />
+        </LinearLayout>
+        <View
+            android:layout_width="1.0dip"
+            android:layout_height="0.0dip"
+            android:layout_weight="@dimen/pt_kg_pin_line_gap" />
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@id/row3"
+            android:paddingTop="@dimen/pt_kg_pin_row_paddingtop"
+            android:layout_width="wrap_content"
+            android:layout_height="0.0dip"
+            android:layout_weight="11.1">
+            <com.android.keyguard.PresentationNumPadKey
+                android:id="@id/key7"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:layout_marginEnd="@dimen/pt_kg_pin_num_pad_key_margin_end"
+                androidprv:digit="7"
+                androidprv:textView="@id/pinEntry" />
+            <com.android.keyguard.PresentationNumPadKey
+                android:id="@id/key8"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:layout_marginEnd="@dimen/pt_kg_pin_num_pad_key_margin_end"
+                androidprv:digit="8"
+                androidprv:textView="@id/pinEntry" />
+            <com.android.keyguard.PresentationNumPadKey
+                android:id="@id/key9"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                androidprv:digit="9"
+                androidprv:textView="@id/pinEntry" />
+        </LinearLayout>
+        <View
+            android:layout_width="1.0dip"
+            android:layout_height="0.0dip"
+            android:layout_weight="@dimen/pt_kg_pin_line_gap" />
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@id/row4"
+            android:paddingTop="@dimen/pt_kg_pin_row_paddingtop"
+            android:layout_width="wrap_content"
+            android:layout_height="0.0dip"
+            android:layout_weight="11.1">
+            <com.android.keyguard.PresentationNumPadButton
+                android:id="@id/delete_button"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:scaleType="fitXY"
+                android:contentDescription="@string/keyboardview_keycode_delete"
+                android:layout_marginEnd="@dimen/pt_kg_pin_num_pad_key_margin_end"
+                androidprv:paddingRatio="0.3"
+                style="@style/PTNumPadBtn.PTNumPadDelete" />
+            <com.android.keyguard.PresentationNumPadKey
+                android:id="@id/key0"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:layout_marginEnd="@dimen/pt_kg_pin_num_pad_key_margin_end"
+                androidprv:digit="0"
+                androidprv:textView="@id/pinEntry" />
+            <com.android.keyguard.PresentationNumPadButton
+                android:id="@id/key_enter"
+                android:layout_width="wrap_content"
+                android:layout_height="fill_parent"
+                android:scaleType="fitXY"
+                android:layout_weight="1.0"
+                android:contentDescription="@string/keyboardview_keycode_enter"
+                androidprv:paddingRatio="0.25"
+                style="@style/PTNumPadBtn.PTNumPadEnter" />
+        </LinearLayout>
+    </LinearLayout>
+</com.android.keyguard.PresentationKgPINView>

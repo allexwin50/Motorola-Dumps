@@ -1,0 +1,23 @@
+.class public final Landroidx/compose/ui/graphics/CanvasHolder;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+
+# instance fields
+.field public final androidCanvas:Landroidx/compose/ui/graphics/AndroidCanvas;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Landroidx/compose/ui/graphics/AndroidCanvas;
+
+    invoke-direct {v0}, Landroidx/compose/ui/graphics/AndroidCanvas;-><init>()V
+
+    iput-object v0, p0, Landroidx/compose/ui/graphics/CanvasHolder;->androidCanvas:Landroidx/compose/ui/graphics/AndroidCanvas;
+
+    return-void
+.end method

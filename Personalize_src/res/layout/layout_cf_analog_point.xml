@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:tag="layout/layout_cf_analog_point_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView
+        android:id="@id/ls_layout_edit_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:contentPaddingLeft="@dimen/m_47dp"
+        app:contentPaddingRight="@dimen/m_47dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/LsMaterialCardContainer">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <com.motorola.personalize.plugin.LevelSupportAnalogClock
+                android:id="@id/ls_analog_clock"
+                android:layout_width="@dimen/m_268dp"
+                android:layout_height="@dimen/m_268dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                style="@style/ClockFaceAnalogPoint" />
+            <com.motorola.personalize.app.lockscreen.view.clockface.LunarDateClock
+                android:textSize="@dimen/m_20dp"
+                android:textColor="#99ffffff"
+                android:gravity="center"
+                android:id="@id/ls_date_text"
+                android:layout_width="0.0dip"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/m_24dp"
+                android:format12Hour="EEEE MM/dd"
+                android:format24Hour="EEEE MM/dd"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ls_analog_clock" />
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="@dimen/m_20dp"
+                android:textColor="#99ffffff"
+                android:gravity="center"
+                android:id="@id/ls_weather_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/ls_date_text" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <FrameLayout
+        android:layout_gravity="center_horizontal"
+        android:id="@id/ls_widget_edit_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ls_layout_edit_indicator">
+        <com.motorola.personalize.app.lockscreen.view.widget.ClassicWidgetView
+            android:layout_gravity="center"
+            android:id="@id/ls_widget_layout"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/m_16dp"
+            android:layout_marginVertical="@dimen/m_7dp"
+            app:contentPadding="@dimen/m_10dp" />
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:layout_gravity="center|top"
+            android:orientation="horizontal"
+            android:id="@id/aod_ls_extra_views_container"
+            android:visibility="invisible"
+            android:clickable="false"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/extra_views_container_height"
+            android:layout_marginHorizontal="@dimen/m_16dp" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

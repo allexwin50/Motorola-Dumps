@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout
+        android:layout_gravity="center_horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@id/widget_icon_shadow"
+            android:clickable="false"
+            android:layout_width="@dimen/m_16dp"
+            android:layout_height="@dimen/m_16dp"
+            android:layout_marginTop="2.0px"
+            android:layout_marginStart="1.0px" />
+        <ImageView
+            android:id="@id/widget_icon"
+            android:clickable="false"
+            android:layout_width="@dimen/m_16dp"
+            android:layout_height="@dimen/m_16dp" />
+    </FrameLayout>
+    <TextView
+        android:textSize="@dimen/m_16dp"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/widget_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:lines="1"
+        android:includeFontPadding="false"
+        android:shadowColor="@color/ls_widget_shadow_color"
+        android:shadowDx="0.5"
+        android:shadowDy="2.0"
+        android:shadowRadius="2.0"
+        android:autoSizeTextType="uniform"
+        android:autoSizeStepGranularity="1.0px"
+        android:autoSizeMinTextSize="@dimen/m_10dp"
+        android:layout_marginHorizontal="@dimen/m_10dp"
+        android:autoSizeMaxTextSize="@dimen/m_22dp" />
+</LinearLayout>

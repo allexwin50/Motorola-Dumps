@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>ᏂᎪᎯᎸᎢ ᎠᎪᏩᏛᏙᏗ ᎢᎦᏘᎭ</item>
+        <item>ᎠᎪᏩᏛᏙᏗ ᎢᎦᏘᎭ ᎢᏳᏃ ᏓᎬᏩᎶᏗᏍᎬ (ᎠᏓᏁᏟᏴᏍᏗᏍᎩ)</item>
+        <item>ᏤᏍᏗ ᎠᎪᏩᏛᏙᏗ ᎠᎢᎧᏂ</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>ᎠᎪᏩᏛᏙᏗ ᎢᏧᏟᎶᏛ, ᎢᏗᏔᏬᏍᏔᏅᎯ, ᎠᎴ ᏓᏓᎾᏩᏍᎬ</item>
+        <item>ᎠᎪᏩᏛᏙᏗ ᎢᏧᏟᎶᏛ ᎠᎴ ᎢᏗᏔᏬᏍᏔᏅᎯ (ᎠᏓᏁᏟᏴᏍᏗᏍᎩ)</item>
+        <item>ᏤᏍᏗ ᎠᎪᏩᏛᏙᏗ ᎠᎢᎧᏂ</item>
+    </string-array>
+    <string-array name="hearing_device_input_routing_options">
+        <item>ᏓᏄᎪᏗᏍᎬ ᏯᎵᏍᏕᎵᎠ ᎦᏬᏂᎯᏍᏙᏗ</item>
+        <item>ᎯᎠ ᏗᎳᏃᎮᏗ ᎦᏬᏂᎯᏍᏙᏗ</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>ᏗᎬᎭᎸᏓ ᏗᏍᏆᏂᎪᏙᏗ</item>
+        <item>ᎠᏍᏚᎢᏍᏗ ᎠᏍᏓᏩᏛᏍᏙᏗ</item>
+        <item>ᎯᏗᏆᎸᏕᏯᏍᏗ ᏦᎯᏳᏙᏗ, ᏗᏐᏅᏍᏙᏗ ᎥᎦᏁᏟᏴᏍᎬᎢ</item>
+        <item>ᎧᏂᎩᏓ</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>ᏄᎶᏒᏍᏛᎾ</item>
+        <item>ᎠᎦᏲᎳᏛᎯ</item>
+        <item>ᎠᎦᏍᎦᏂ-ᎦᎷ</item>
+        <item>ᎠᎦᏘᏏ-ᎦᎷ</item>
+    </string-array>
+    <string-array name="tile_states_airplane">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_alarm">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_battery">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_bt">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_cameratoggle">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_cast">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_cell">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_color_correction">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_controls">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_dark">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_desktopeffects">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_dnd">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_flashlight">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_font_scaling">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_hearing_devices">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_hotspot">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_internet">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_inversion">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_location">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_mictoggle">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_modes_dnd">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_night">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_notes">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_onehanded">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_qr_code_scanner">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_record_issue">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_reduce_brightness">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_reverse">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_rotation">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_saver">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_screenrecord">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_wallet">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_wifi">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="tile_states_work">
+        <item>ᏄᏛᏅᎢᏍᏛᎾ</item>
+        <item>ᎠᏍᏚᎭ</item>
+        <item>ᎤᎾᎢ</item>
+    </string-array>
+    <string-array name="wifitrackerlib_wifi_status">
+        <item></item>
+        <item>ᏗᎦᎴᏴᏗᏍᎩ ᎢᏳᏍᏗ ᏗᏥᎶᏍᏙᏗ</item>
+        <item>ᏓᎾᎵᎪᏗᏍᎬ</item>
+        <item>ᎠᏓᏙᏟᏍᏔᏅ</item>
+        <item>ᎣᏤᎵ ᏅᎬᏁᎲ IP ᎪᏪᎵ ᏧᏁᏍᏗᎢ</item>
+        <item>ᎫᏓᎸᏅᎯ</item>
+        <item>ᎤᏂᎾᎠᏍᏙᏗ</item>
+        <item>ᎱᏓᎳᏍᎬᎢ</item>
+        <item>ᎱᏓᎳᎩ</item>
+        <item>" ᎤᏓᏄᎸᏅᎢ"</item>
+        <item>ᎦᏐᎭᎾᎳᏓ</item>
+        <item>ᏞᎦᏊ ᏗᏓᏅᏗᏍᏙᏗ ᎤᎴᏌᏓᎢ ᎫᏓᎸᎢ</item>
+    </string-array>
+</resources>

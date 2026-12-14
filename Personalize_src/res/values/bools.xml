@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="abc_action_bar_embed_tabs">true</bool>
+    <bool name="base_light_theme">true</bool>
+    <bool name="config_enable_remote_plugin">false</bool>
+    <bool name="config_materialPreferenceIconSpaceReserved">false</bool>
+    <bool name="is_light_theme">true</bool>
+    <bool name="simple_cache_enable_im_memory">false</bool>
+    <bool name="support_default_theme">true</bool>
+    <bool name="test_day_of_week">false</bool>
+</resources>

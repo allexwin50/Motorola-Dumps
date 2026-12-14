@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:background="?android:selectableItemBackground"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/discovery_search_app_padding"
+    android:paddingVertical="@dimen/discovery_shortcut_padding_vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:id="@id/image_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true">
+        <com.android.launcher3.discovery.RoundedImageView
+            android:id="@id/primary_image"
+            android:layout_width="@dimen/discovery_shortcut_image_size"
+            android:layout_height="@dimen/discovery_shortcut_image_size"
+            app:cornerRadius="23.0dip"
+            app:placeholderBg="@color/discovery_shortcut_bg" />
+        <ImageView
+            android:id="@id/work"
+            android:visibility="gone"
+            android:layout_width="@dimen/discovery_secondary_image_size"
+            android:layout_height="@dimen/discovery_secondary_image_size"
+            android:src="@drawable/ic_branch_work"
+            android:layout_alignBottom="@id/primary_image"
+            android:layout_alignEnd="@id/primary_image" />
+        <ImageView
+            android:id="@id/download"
+            android:visibility="gone"
+            android:layout_width="@dimen/discovery_secondary_image_size"
+            android:layout_height="@dimen/discovery_secondary_image_size"
+            android:src="@drawable/ic_branch_download"
+            android:layout_alignBottom="@id/primary_image"
+            android:layout_alignEnd="@id/primary_image" />
+    </RelativeLayout>
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="@dimen/discovery_shortcut_name_margin_left"
+        android:layout_toEndOf="@id/image_layout">
+        <TextView
+            android:textSize="18.0sp"
+            android:textColor="@color/discovery_text"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:id="@id/name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1" />
+        <TextView
+            android:textSize="12.0sp"
+            android:textColor="@color/discovery_hint_desc_color"
+            android:ellipsize="end"
+            android:id="@id/description"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1" />
+    </LinearLayout>
+</RelativeLayout>

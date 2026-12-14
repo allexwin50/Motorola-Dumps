@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners
+        android:radius="@dimen/custom_keyguard_notif_tutorial_arrow_size" />
+    <solid
+        android:color="@color/zz_moto_keyguard_tutorial_bg" />
+</shape>

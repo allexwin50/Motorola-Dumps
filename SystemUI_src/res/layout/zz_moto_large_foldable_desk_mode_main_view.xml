@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout
+        android:id="@id/rotation_layout"
+        android:layout_width="0.0dip"
+        android:layout_height="fill_parent"
+        android:alpha="0.0"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_default="percent"
+        app:layout_constraintWidth_percent="0.5">
+        <TextView
+            android:textSize="@dimen/desk_mode_rotation_text_size"
+            android:textColor="@android:color/white"
+            android:ellipsize="end"
+            android:layout_gravity="center"
+            android:id="@id/rotation_tip"
+            android:padding="@dimen/desk_mode_rotation_padding"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/desk_mode_rotation_tip"
+            android:maxLines="1"
+            android:drawablePadding="@dimen/desk_mode_rotation_padding"
+            android:drawableEnd="@drawable/zz_moto_large_foldable_desk_mode_rotation" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

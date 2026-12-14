@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="108.0dip"
+    android:width="108.0dip"
+    android:viewportWidth="108.0"
+    android:viewportHeight="108.0"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <path
+        android:fillColor="@drawable/$ic_personalize_foreground__0"
+        android:pathData="M39,59L39,59A4,4 0,0 1,43 63L43,70A4,4 0,0 1,39 74L39,74A4,4 0,0 1,35 70L35,63A4,4 0,0 1,39 59z" />
+    <path
+        android:fillColor="@drawable/$ic_personalize_foreground__1"
+        android:pathData="M59,59L59,59A4,4 0,0 1,63 63L63,70A4,4 0,0 1,59 74L59,74A4,4 0,0 1,55 70L55,63A4,4 0,0 1,59 59z" />
+    <path
+        android:fillColor="@drawable/$ic_personalize_foreground__2"
+        android:pathData="M49,59L49,59A4,4 0,0 1,53 63L53,70A4,4 0,0 1,49 74L49,74A4,4 0,0 1,45 70L45,63A4,4 0,0 1,49 59z" />
+    <path
+        android:fillColor="@drawable/$ic_personalize_foreground__3"
+        android:pathData="M69,59L69,59A4,4 0,0 1,73 63L73,70A4,4 0,0 1,69 74L69,74A4,4 0,0 1,65 70L65,63A4,4 0,0 1,69 59z" />
+    <path
+        android:fillColor="@drawable/$ic_personalize_foreground__4"
+        android:pathData="M50.51,49.8H41.97L40.35,54H35.98L44.18,34.4H48.38L56.61,54H52.16L50.51,49.8ZM49.17,46.35L46.28,38.85L43.34,46.35H49.17Z" />
+    <path
+        android:fillColor="@drawable/$ic_personalize_foreground__5"
+        android:pathData="M68.87,40.39C70.05,41.51 70.63,43.16 70.63,45.4V54H66.77V52.12C65.99,53.52 64.56,54.22 62.46,54.22C61.37,54.22 60.41,54.03 59.63,53.63C58.82,53.24 58.2,52.71 57.78,52.01C57.36,51.34 57.17,50.55 57.17,49.66C57.17,48.26 57.64,47.17 58.65,46.35C59.66,45.57 61.17,45.15 63.24,45.15H66.52C66.52,44.2 66.24,43.47 65.71,42.97C65.15,42.46 64.33,42.18 63.24,42.18C62.49,42.18 61.76,42.32 61.03,42.57C60.3,42.83 59.69,43.16 59.18,43.58L57.7,40.53C58.45,39.97 59.38,39.52 60.47,39.19C61.53,38.88 62.65,38.71 63.8,38.71C65.99,38.71 67.69,39.27 68.87,40.39ZM65.37,50.78C65.9,50.44 66.29,49.91 66.52,49.24V47.7H63.69C62.01,47.7 61.17,48.29 61.17,49.46C61.17,50.02 61.37,50.47 61.79,50.81C62.18,51.14 62.77,51.28 63.49,51.28C64.19,51.28 64.81,51.11 65.37,50.78Z" />
+</vector>

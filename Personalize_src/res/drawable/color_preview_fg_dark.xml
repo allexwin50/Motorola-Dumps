@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:height="@dimen/m_36dp"
+        android:width="@dimen/m_36dp">
+        <shape
+            android:shape="oval">
+            <solid
+                android:color="#00ffffff" />
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:height="@dimen/m_24dp"
+        android:width="@dimen/m_24dp"
+        android:drawable="@drawable/ic_color_dark_preview" />
+</layer-list>

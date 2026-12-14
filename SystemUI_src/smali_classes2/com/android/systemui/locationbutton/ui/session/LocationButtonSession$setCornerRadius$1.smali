@@ -1,0 +1,192 @@
+.class public final Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public synthetic $cornerRadius:F
+
+.field public final synthetic $r8$classId:I
+
+.field public synthetic this$0:Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->$r8$classId:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 7
+
+    iget v0, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->$r8$classId:I
+
+    const-string v1, ": "
+
+    const-string v2, "LocationButtonSession"
+
+    const/4 v3, 0x0
+
+    packed-switch v0, :pswitch_data_0
+
+    sget-boolean v0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->DEBUG:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->this$0:Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;
+
+    iget v0, v0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->sessionId:I
+
+    iget v4, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->$cornerRadius:F
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    const-string/jumbo v6, "setPressedCornerRadius() for session "
+
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Landroid/util/Slog;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_0
+    iget-object v0, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->this$0:Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;
+
+    invoke-static {v0}, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->access$ensureActiveSession(Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v0, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->this$0:Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;
+
+    iget-object v1, v0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->interactor:Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor;
+
+    iget v0, v0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->sessionId:I
+
+    iget v2, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->$cornerRadius:F
+
+    iget-object v4, v1, Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor;->repository:Lcom/android/systemui/locationbutton/data/repository/LocationButtonRepository;
+
+    new-instance v5, Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor$$ExternalSyntheticLambda4;
+
+    invoke-direct {v5, v3}, Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor$$ExternalSyntheticLambda4;-><init>(I)V
+
+    iput-object v1, v5, Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor$$ExternalSyntheticLambda4;->f$0:Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor;
+
+    iput v2, v5, Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor$$ExternalSyntheticLambda4;->f$1:F
+
+    invoke-static {}, Ljava/lang/invoke/VarHandle;->storeStoreFence()V
+
+    invoke-virtual {v4, v0, v5}, Lcom/android/systemui/locationbutton/data/repository/LocationButtonRepository;->updateButtonState(ILkotlin/jvm/functions/Function1;)V
+
+    iget-object p0, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->this$0:Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;
+
+    const/16 v0, 0x8
+
+    invoke-virtual {p0, v0, v3}, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->logAtom(II)V
+
+    :goto_0
+    return-void
+
+    :pswitch_0
+    sget-boolean v0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->DEBUG:Z
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->this$0:Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;
+
+    iget v0, v0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->sessionId:I
+
+    iget v4, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->$cornerRadius:F
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    const-string/jumbo v6, "setCornerRadius() for session "
+
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Landroid/util/Slog;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_2
+    iget-object v0, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->this$0:Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;
+
+    invoke-static {v0}, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->access$ensureActiveSession(Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    goto :goto_1
+
+    :cond_3
+    iget-object v0, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->this$0:Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;
+
+    iget-object v1, v0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->interactor:Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor;
+
+    iget v0, v0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->sessionId:I
+
+    iget v2, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->$cornerRadius:F
+
+    iget-object v4, v1, Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor;->repository:Lcom/android/systemui/locationbutton/data/repository/LocationButtonRepository;
+
+    new-instance v5, Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor$$ExternalSyntheticLambda4;
+
+    const/4 v6, 0x1
+
+    invoke-direct {v5, v6}, Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor$$ExternalSyntheticLambda4;-><init>(I)V
+
+    iput-object v1, v5, Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor$$ExternalSyntheticLambda4;->f$0:Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor;
+
+    iput v2, v5, Lcom/android/systemui/locationbutton/domain/interactor/LocationButtonInteractor$$ExternalSyntheticLambda4;->f$1:F
+
+    invoke-static {}, Ljava/lang/invoke/VarHandle;->storeStoreFence()V
+
+    invoke-virtual {v4, v0, v5}, Lcom/android/systemui/locationbutton/data/repository/LocationButtonRepository;->updateButtonState(ILkotlin/jvm/functions/Function1;)V
+
+    iget-object p0, p0, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession$setCornerRadius$1;->this$0:Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;
+
+    const/4 v0, 0x7
+
+    invoke-virtual {p0, v0, v3}, Lcom/android/systemui/locationbutton/ui/session/LocationButtonSession;->logAtom(II)V
+
+    :goto_1
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

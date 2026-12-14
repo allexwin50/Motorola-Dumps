@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center"
+    android:layout_gravity="bottom"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:id="@id/arrowViewUp"
+        android:visibility="gone"
+        android:layout_width="@dimen/custom_keyguard_notif_tutorial_arrow_size"
+        android:layout_height="@dimen/custom_keyguard_notif_tutorial_arrow_size" />
+    <TextView
+        android:id="@id/hintText"
+        android:background="@drawable/zz_moto_keyguard_tutorial_content_bg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="@dimen/custom_keyguard_notif_tutorial_content_padding_horizontal"
+        android:paddingVertical="@dimen/custom_keyguard_notif_tutorial_content_padding_vertical" />
+    <View
+        android:id="@id/arrowView"
+        android:layout_width="@dimen/custom_keyguard_notif_tutorial_arrow_size"
+        android:layout_height="@dimen/custom_keyguard_notif_tutorial_arrow_size" />
+</LinearLayout>

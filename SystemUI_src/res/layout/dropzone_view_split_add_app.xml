@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_gravity="center|top"
+    android:id="@id/dropzone_view_2split_drop"
+    android:layout_width="@dimen/dropzone_view_2split_main_width"
+    android:layout_height="@dimen/dropzone_view_2split_main_height"
+    android:layout_marginTop="@dimen/dropzone_view_2split_main_margin_top"
+    android:elevation="@dimen/dropzone_view_2split_main_elevation"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:layout_gravity="center_horizontal"
+            android:id="@id/dropzone_view_2split_main_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/splitscreen_left" />
+        <TextView
+            android:textAppearance="@style/dropzone_view_hint_text_2split"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:id="@id/dropzone_view_2split_main_hint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/dropzone_view_hint_text_top_margin"
+            android:text="@string/drag_drop_to_add_3rdapp_text" />
+    </LinearLayout>
+</FrameLayout>

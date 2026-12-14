@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:tag="layout/fragment_feature_0"
+    android:background="@color/fragment_bg_color"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include
+        android:id="@id/toolbar_container"
+        android:elevation="@dimen/m_8dp"
+        layout="@layout/feature_top_bar" />
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:overScrollMode="never"
+        app:layout_constrainedHeight="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_container">
+        <LinearLayout
+            android:orientation="vertical"
+            android:id="@id/style_main_container"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/preview_area_height">
+                <androidx.cardview.widget.CardView
+                    android:theme="@style/Theme.MaterialComponents"
+                    android:id="@id/preview_color_area"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/color_preview_container_size"
+                    android:layout_marginTop="@dimen/dp_24"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginHorizontal="@dimen/dp_23"
+                    app:cardBackgroundColor="@color/sensi_surface"
+                    app:cardCornerRadius="@dimen/dp_28"
+                    app:cardElevation="0.0dip" />
+                <androidx.cardview.widget.CardView
+                    android:theme="@style/Theme.MaterialComponents"
+                    android:id="@id/preview_fix_area"
+                    android:visibility="gone"
+                    android:layout_width="@dimen/theme_preview_container_size"
+                    android:layout_height="@dimen/theme_preview_container_size"
+                    android:layout_alignParentBottom="true"
+                    android:layout_centerHorizontal="true"
+                    app:cardBackgroundColor="#00000000"
+                    app:cardCornerRadius="24.0dip"
+                    app:cardElevation="0.0dip" />
+                <com.motorola.personalize.view.FreeCardView
+                    android:theme="@style/Theme.MaterialComponents"
+                    android:id="@id/preview_dynamic_area"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true">
+                    <androidx.constraintlayout.widget.ConstraintLayout
+                        android:id="@id/dynamic"
+                        android:background="#00ff0000"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent">
+                        <ImageView
+                            android:id="@id/wallpaper_bg"
+                            android:layout_width="fill_parent"
+                            android:layout_height="fill_parent"
+                            android:scaleType="centerCrop" />
+                        <FrameLayout
+                            android:id="@id/preview"
+                            android:layout_width="0.0dip"
+                            android:layout_height="0.0dip"
+                            app:layout_constrainedHeight="true"
+                            app:layout_constrainedWidth="true"
+                            app:layout_constraintBottom_toBottomOf="@id/dynamic"
+                            app:layout_constraintEnd_toEndOf="@id/dynamic"
+                            app:layout_constraintStart_toStartOf="@id/dynamic"
+                            app:layout_constraintTop_toTopOf="@id/dynamic" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </com.motorola.personalize.view.FreeCardView>
+            </RelativeLayout>
+            <RelativeLayout
+                android:id="@id/option_list_container"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/style_bottom_area_height">
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:id="@id/color_source_layout"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/dp_40"
+                    android:layout_marginTop="@dimen/color_source_layout_margin"
+                    android:layout_alignParentTop="true"
+                    android:paddingHorizontal="@dimen/dp_23">
+                    <com.motorola.personalize.view.ColorSourceView
+                        android:id="@id/color_source_view"
+                        android:background="@drawable/color_source_bg"
+                        android:layout_width="fill_parent"
+                        android:layout_height="fill_parent" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/option_list"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/theme_list_margin"
+                    android:layout_alignParentTop="true"
+                    android:layout_centerHorizontal="true" />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@id/style_list"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/option_list"
+                    android:layout_centerHorizontal="true" />
+                <com.motorola.personalize.view.PaletteLayout
+                    android:id="@id/palette_container"
+                    android:visibility="gone"
+                    android:layout_width="@dimen/palette_container_width"
+                    android:layout_height="@dimen/palette_container_height"
+                    android:layout_alignParentBottom="true"
+                    android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+    <RelativeLayout
+        android:id="@id/fab_container"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/fab_container_height"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <ImageView
+            android:id="@id/eye_preview"
+            android:padding="@dimen/eye_preview_icon_padding"
+            android:clickable="true"
+            android:layout_width="@dimen/eye_preview_icon_size"
+            android:layout_height="@dimen/eye_preview_icon_size"
+            android:layout_marginBottom="7.0dip"
+            android:src="@drawable/ic_eye_preview"
+            android:adjustViewBounds="true"
+            android:layout_alignParentBottom="true"
+            android:contentDescription="@string/cd_grid_eye_preview"
+            android:layout_marginStart="8.0dip"
+            android:layout_alignParentStart="true" />
+        <FrameLayout
+            android:id="@id/tip_area"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignTop="@id/eye_preview"
+            android:layout_alignBottom="@id/eye_preview"
+            android:layout_marginEnd="8.0dip"
+            android:layout_toStartOf="@id/fab"
+            android:layout_toEndOf="@id/eye_preview" />
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@id/fab"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/m_24dp"
+            android:layout_alignParentBottom="true"
+            android:layout_marginEnd="@dimen/m_30dp"
+            android:layout_alignParentEnd="true"
+            style="@style/FAB.M3" />
+    </RelativeLayout>
+    <LinearLayout
+        android:gravity="bottom|center"
+        android:orientation="horizontal"
+        android:id="@id/grid_preview_surface_container"
+        android:background="#ff000000"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:translationZ="55.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

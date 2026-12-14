@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_pressed="false"
+        android:id="@id/unpressed">
+        <shape>
+            <solid
+                android:color="@color/recent_btn_bg_prc" />
+            <corners
+                android:radius="@dimen/overview_actions_radius" />
+            <padding
+                android:left="16.0dip"
+                android:right="16.0dip" />
+        </shape>
+    </item>
+    <item
+        android:state_pressed="true"
+        android:id="@id/pressed">
+        <layer-list>
+            <item>
+                <shape>
+                    <solid
+                        android:color="@color/recent_btn_bg_prc" />
+                    <corners
+                        android:radius="@dimen/overview_actions_radius" />
+                </shape>
+            </item>
+            <item>
+                <shape>
+                    <solid
+                        android:color="@color/recent_btn_bg_pressed" />
+                    <corners
+                        android:radius="@dimen/overview_actions_radius" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

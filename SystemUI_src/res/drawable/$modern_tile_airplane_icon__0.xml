@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="96.0dip"
+    android:width="96.0dip"
+    android:viewportWidth="96.0"
+    android:viewportHeight="96.0"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <group
+        android:name="_R_G">
+        <group
+            android:name="_R_G_L_0_G"
+            android:scaleY="0.0"
+            android:translateX="-42.0"
+            android:translateY="48.0">
+            <path
+                android:name="_R_G_L_0_G_D_0_P_0"
+                android:fillColor="#ff000000"
+                android:pathData=" M-17 38 C-17,38 -10,38 -10,38 C-10,38 11,5.4 11,5.4 C11,5.4 34.6,5.4 34.6,5.4 C37.58,5.4 40,2.98 40,0 C40,0 40,0 40,0 C40,-2.98 37.58,-5.4 34.6,-5.4 C34.6,-5.4 11,-5.4 11,-5.4 C11,-5.4 -10,-38 -10,-38 C-10,-38 -17,-38 -17,-38 C-17,-38 -5,-5.4 -5,-5.4 C-5,-5.4 -27.6,-5.4 -27.6,-5.4 C-27.6,-5.4 -34.4,-14 -34.4,-14 C-34.4,-14 -40,-14 -40,-14 C-40,-14 -34.6,0 -34.6,0 C-34.6,0 -40,14 -40,14 C-40,14 -33.4,14 -33.4,14 C-33.4,14 -27.6,5.4 -27.6,5.4 C-27.6,5.4 -5,5.4 -5,5.4 C-5,5.4 -17,38 -17,38c "
+                android:fillAlpha="1.0"
+                android:fillType="nonZero" />
+        </group>
+    </group>
+    <group
+        android:name="time_group" />
+</vector>

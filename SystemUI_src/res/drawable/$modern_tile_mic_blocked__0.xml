@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="96.0dip"
+    android:width="96.0dip"
+    android:viewportWidth="96.0"
+    android:viewportHeight="96.0"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <group
+        android:name="_R_G">
+        <group
+            android:name="_R_G_L_3_G">
+            <path
+                android:name="_R_G_L_3_G_D_0_P_0"
+                android:fillColor="#ff000000"
+                android:pathData=" M67.3 74.39 C63.62,76.56 59.48,78.02 55.05,78.57 C55.05,78.57 55.05,86.82 55.05,86.82 C55.05,86.82 47.05,86.82 47.05,86.82 C47.05,86.82 47.05,78.57 47.05,78.57 C31.26,76.6 19.05,63.13 19.05,46.82 C19.05,46.82 27.05,46.82 27.05,46.82 C27.05,60.07 37.79,70.82 51.05,70.82 C54.75,70.82 58.26,69.98 61.39,68.48 "
+                android:fillAlpha="1.0"
+                android:fillType="nonZero" />
+            <path
+                android:name="_R_G_L_3_G_D_1_P_0"
+                android:fillColor="#ff000000"
+                android:pathData=" M83.05 46.82 C83.05,52.75 80.13,66.53 66.74,74.73 C66.74,74.73 61.15,68.63 61.15,68.63 C73.56,62.97 75.05,50.52 75.05,46.82 C75.05,46.82 83.05,46.82 83.05,46.82c "
+                android:fillAlpha="1.0"
+                android:fillType="nonZero" />
+        </group>
+        <group
+            android:name="_R_G_L_2_G"
+            android:translateX="49.395"
+            android:translateY="45.045">
+            <path
+                android:name="_R_G_L_2_G_D_0_P_0"
+                android:fillColor="#ff000000"
+                android:pathData=" M12.94 13.42 C10.99,15.38 8.53,16.84 5.78,17.58 C4.45,17.95 3.04,18.14 1.59,18.14 C-7.25,18.14 -14.41,10.98 -14.41,2.14 C-14.41,2.14 -14.41,-13.93 -14.41,-13.93 C-14.41,-13.93 -6.41,-5.93 -6.41,-5.93 C-6.41,-5.93 -6.41,2.14 -6.41,2.14 C-6.41,4.05 -5.74,5.8 -4.62,7.18 C-4.62,7.18 -4.58,7.23 -4.58,7.23 C-4.26,7.62 -3.89,7.99 -3.5,8.31 C-3.5,8.31 -3.45,8.35 -3.45,8.35 C-2.07,9.47 -0.32,10.14 1.59,10.14 C3.82,10.14 5.84,9.23 7.28,7.76 C7.28,7.76 12.94,13.42 12.94,13.42c "
+                android:fillAlpha="1.0"
+                android:fillType="nonZero" />
+        </group>
+        <group
+            android:name="_R_G_L_1_G"
+            android:translateX="51.0"
+            android:translateY="32.75">
+            <path
+                android:name="_R_G_L_1_G_D_0_P_0"
+                android:fillColor="#ff000000"
+                android:pathData=" M0 -25.64 C-8.84,-25.64 -16,-18.47 -16,-9.64 C-16,-9.64 -16,-0.71 -16,-0.71 C-16,-0.71 -8,7.26 -8,7.26 C-8,7.26 -8,-9.64 -8,-9.64 C-8,-14.05 -4.42,-17.64 0,-17.64 C4.42,-17.64 8,-14.05 8,-9.64 C8,-9.64 8,14.36 8,14.36 C8,16.55 6.68,19.16 5.25,20.61 C5.25,20.61 10.66,26.27 10.66,26.27 C13.54,23.37 16,18.76 16,14.36 C16,14.36 16,-9.64 16,-9.64 C16,-18.47 8.84,-25.64 0,-25.64c "
+                android:fillAlpha="1.0"
+                android:fillType="nonZero" />
+        </group>
+        <group
+            android:name="_R_G_L_0_G"
+            android:translateX="47.216"
+            android:translateY="49.578">
+            <path
+                android:name="_R_G_L_0_G_D_0_P_0"
+                android:fillColor="#ff000000"
+                android:pathData=" M-38.22 -33.32 C-38.22,-33.32 -32.38,-38.57 -32.38,-38.57 C-32.38,-38.57 -32.53,-38.56 -32.53,-38.56 C-32.53,-38.56 -38.06,-33.4 -38.06,-33.4 C-38.06,-33.4 -38.22,-33.32 -38.22,-33.32c "
+                android:fillAlpha="1.0"
+                android:fillType="nonZero" />
+        </group>
+    </group>
+    <group
+        android:name="time_group" />
+</vector>

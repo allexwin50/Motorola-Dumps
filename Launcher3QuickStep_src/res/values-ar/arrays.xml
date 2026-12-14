@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_label_entries">
+        <item>صفان</item>
+        <item>صف واحد</item>
+        <item>عدم الإظهار</item>
+    </string-array>
+</resources>

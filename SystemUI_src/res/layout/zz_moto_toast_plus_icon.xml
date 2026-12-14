@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:background="@drawable/zz_moto_charger_toast_frame"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:translationZ="2.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textSize="14.0sp"
+        android:textColor="@color/zz_moto_charger_toast_text"
+        android:gravity="center_vertical"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="4.0dip"
+        android:layout_weight="1.0"
+        android:drawableStart="@drawable/zz_moto_ic_turbopower"
+        android:fontFamily="roboto-regular"
+        android:layout_marginStart="20.0dip"
+        android:layout_marginEnd="28.0dip"
+        android:layout_marginVertical="9.0dip" />
+</LinearLayout>

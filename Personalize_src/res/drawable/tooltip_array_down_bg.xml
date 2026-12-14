@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:gravity="center_vertical"
+        android:bottom="@dimen/m_6dp">
+        <shape
+            android:shape="rectangle">
+            <solid
+                android:color="@android:color/system_accent3_100" />
+            <corners
+                android:radius="@dimen/m_4dp" />
+        </shape>
+    </item>
+    <item
+        android:gravity="bottom|center"
+        android:bottom="@dimen/m_3dp">
+        <rotate
+            android:fromDegrees="45.0"
+            android:pivotX="50.0%"
+            android:pivotY="50.0%">
+            <shape
+                android:shape="rectangle">
+                <size
+                    android:height="@dimen/m_12dp"
+                    android:width="@dimen/m_12dp" />
+                <solid
+                    android:color="@android:color/system_accent3_100" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

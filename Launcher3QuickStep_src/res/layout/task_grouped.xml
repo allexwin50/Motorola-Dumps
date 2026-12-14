@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.quickstep.views.GroupedTaskView
+    android:id="@id/task"
+    android:focusable="true"
+    android:clipChildren="false"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:defaultFocusHighlightEnabled="false"
+    launcher:focusBorderColor="?materialColorOutline"
+    launcher:hoverBorderColor="?materialColorPrimary"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:androidprv="http://schemas.android.com/apk/prv/res/android"
+    xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <include
+        layout="@layout/task_thumbnail" />
+    <include
+        android:id="@id/bottomright_snapshot"
+        layout="@layout/task_thumbnail" />
+    <include
+        android:id="@id/third_snapshot"
+        android:visibility="gone"
+        layout="@layout/task_thumbnail" />
+    <ImageView
+        android:layout_gravity="start"
+        android:id="@id/show_windows"
+        android:layout_width="@dimen/recents_filter_icon_size"
+        android:layout_height="@dimen/recents_filter_icon_size"
+        android:src="@drawable/ic_select_windows"
+        android:tint="@color/recents_filter_icon"
+        android:alpha="0.0"
+        android:importantForAccessibility="no" />
+    <ImageView
+        android:layout_gravity="end"
+        android:id="@id/show_windows_right"
+        android:layout_width="@dimen/recents_filter_icon_size"
+        android:layout_height="@dimen/recents_filter_icon_size"
+        android:src="@drawable/ic_select_windows"
+        android:tint="@color/recents_filter_icon"
+        android:alpha="0.0"
+        android:importantForAccessibility="no" />
+    <com.android.quickstep.views.IconView
+        android:id="@id/icon"
+        android:inflatedId="@id/icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <com.android.quickstep.views.IconView
+        android:id="@id/bottomRight_icon"
+        android:inflatedId="@id/bottomRight_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <com.android.quickstep.views.IconView
+        android:id="@id/third_icon"
+        android:visibility="gone"
+        android:inflatedId="@id/third_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+</com.android.quickstep.views.GroupedTaskView>

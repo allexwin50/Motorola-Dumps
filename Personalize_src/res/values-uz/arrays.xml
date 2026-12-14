@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="preloaded_themes">
+        <item>Moto</item>
+        <item>Dengiz yoʻli</item>
+        <item>Asal</item>
+        <item>Merlot vinosi</item>
+    </string-array>
+</resources>

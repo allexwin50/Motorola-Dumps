@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.quickstep.views.OverviewReadyForView
+    android:layout_gravity="center"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout
+        android:layout_gravity="center"
+        android:id="@id/ready_for_container"
+        android:layout_width="@dimen/ready_for_container_width_size"
+        android:layout_height="@dimen/ready_for_container_width_size">
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@id/ready_for_bg"
+            android:background="@drawable/ready_for_bg"
+            android:layout_width="@dimen/ready_for_bg_width_size"
+            android:layout_height="@dimen/ready_for_bg_height_size" />
+        <LinearLayout
+            android:layout_gravity="center_horizontal"
+            android:orientation="vertical"
+            android:id="@id/ready_for_icon_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ready_for_icon_margin_top">
+            <ImageView
+                android:layout_gravity="center_horizontal"
+                android:id="@id/ready_for_icon"
+                android:layout_width="@dimen/ready_for_icon_size"
+                android:layout_height="@dimen/ready_for_icon_size"
+                android:src="@drawable/ic_ready_for_icon" />
+            <com.android.quickstep.views.MarqueeTextView
+                android:textSize="15.0sp"
+                android:textColor="@color/stream_app_text_color"
+                android:ellipsize="marquee"
+                android:layout_gravity="bottom|center"
+                android:id="@id/ready_for_gesture_btn_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ready_for_gesture"
+                android:singleLine="true"
+                android:marqueeRepeatLimit="1"
+                android:layout_marginStart="16.0dip"
+                android:layout_marginEnd="16.0dip"
+                android:textFontWeight="700" />
+        </LinearLayout>
+    </FrameLayout>
+</com.android.quickstep.views.OverviewReadyForView>

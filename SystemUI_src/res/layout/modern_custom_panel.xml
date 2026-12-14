@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.systemui.qs.QSModernPanelContainer
+        android:id="@id/qs_modern_panel_container"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content">
+        <com.android.systemui.qs.BrightnessAndTileScrollView
+            android:id="@id/modern_brightness_tile_scroll_view"
+            android:background="@android:color/transparent"
+            android:scrollbars="none"
+            android:fadingEdgeLength="20.0dip"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1.0"
+            android:requiresFadingEdge="vertical"
+            android:importantForAccessibility="no">
+            <com.android.systemui.qs.QSModernPanel
+                android:layout_gravity="top"
+                android:id="@id/qs_modern_panel"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:id="@id/qs_time_header_container"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content">
+                    <include
+                        layout="@layout/modern_qs_header" />
+                </LinearLayout>
+                <include
+                    layout="@layout/modern_fixed_tile_panel" />
+                <com.android.systemui.qs.UnfixedPanelScrollView
+                    android:id="@id/qs_modern_tile_scroll_view"
+                    android:background="@android:color/transparent"
+                    android:scrollbars="none"
+                    android:clipChildren="false"
+                    android:clipToPadding="false"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1.0"
+                    android:importantForAccessibility="no">
+                    <include
+                        layout="@layout/modern_unfixed_and_media_panel" />
+                </com.android.systemui.qs.UnfixedPanelScrollView>
+            </com.android.systemui.qs.QSModernPanel>
+        </com.android.systemui.qs.BrightnessAndTileScrollView>
+    </com.android.systemui.qs.QSModernPanelContainer>
+</FrameLayout>

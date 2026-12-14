@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple
+    android:color="?android:colorControlHighlight"
+    android:paddingStart="32.0dip"
+    android:paddingEnd="32.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:color="@color/settingslib_preference_highlighted_color"
+        android:start="?android:listPreferredItemPaddingStart"
+        android:end="?android:listPreferredItemPaddingEnd">
+        <shape
+            android:shape="rectangle">
+            <corners
+                android:topLeftRadius="@dimen/settingslib_preference_corner_radius"
+                android:topRightRadius="@dimen/settingslib_preference_corner_radius"
+                android:bottomLeftRadius="4.0dip"
+                android:bottomRightRadius="4.0dip" />
+            <solid
+                android:color="@color/settingslib_preference_highlighted_color" />
+        </shape>
+    </item>
+</ripple>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">SIM hē %1$s Waehere PIN, kei a koe %2$d ngā whakamātau e toe ana.</item>
+        <item quantity="one">E hē ana te SIM %1$s Waehere PIN, kei a koe te %2$d ngana tonu i mua i tō tāuru i te waehere SIM PUK hei wetemaukati i tō pūrere.</item>
+    </plurals>
+</resources>

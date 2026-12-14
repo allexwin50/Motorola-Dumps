@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.qs.tileimpl.IgnorableChildLinearLayout
+    android:layout_gravity="center_vertical"
+    android:orientation="vertical"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="@dimen/modern_qs_fixed_tile_lable_margin_start"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.motorola.systemui.prc.qs.ModernTileLabel
+        android:textAppearance="@style/TextAppearance.QS.PrcFixedTileLabel"
+        android:ellipsize="marquee"
+        android:gravity="start"
+        android:id="@id/tile_label"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:marqueeRepeatLimit="1"
+        android:textDirection="locale" />
+    <com.motorola.systemui.prc.qs.ModernTileLabel
+        android:textAppearance="@style/TextAppearance.QS.PrcTileSecondaryLabel"
+        android:textColor="?android:textColorSecondary"
+        android:ellipsize="marquee"
+        android:gravity="start"
+        android:id="@id/app_label"
+        android:visibility="gone"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:marqueeRepeatLimit="1"
+        android:textDirection="locale" />
+</com.android.systemui.qs.tileimpl.IgnorableChildLinearLayout>

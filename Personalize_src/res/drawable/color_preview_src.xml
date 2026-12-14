@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:height="@dimen/m_36dp"
+        android:width="@dimen/m_36dp">
+        <shape
+            android:shape="oval">
+            <solid
+                android:color="#00ffffff" />
+        </shape>
+    </item>
+    <item
+        android:gravity="center"
+        android:id="@id/change_layer"
+        android:top="@dimen/m_2dp"
+        android:bottom="@dimen/m_2dp"
+        android:start="@dimen/m_2dp"
+        android:end="@dimen/m_2dp">
+        <shape
+            android:shape="oval">
+            <size
+                android:height="@dimen/m_32dp"
+                android:width="@dimen/m_32dp" />
+            <solid
+                android:color="@color/setting_thumb_color_list_checked" />
+        </shape>
+    </item>
+</layer-list>

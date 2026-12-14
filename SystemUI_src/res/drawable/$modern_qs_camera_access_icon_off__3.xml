@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+    android:ordering="together"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator
+        android:interpolator="@drawable/$$modern_qs_camera_access_icon_off__3__0"
+        android:duration="500"
+        android:startOffset="0"
+        android:valueFrom="M-38.22 -33.32 C-38.22,-33.32 -32.38,-38.57 -32.38,-38.57 C-32.38,-38.57 -32.53,-38.56 -32.53,-38.56 C-32.53,-38.56 -38.06,-33.4 -38.06,-33.4 C-38.06,-33.4 -38.22,-33.32 -38.22,-33.32c "
+        android:valueTo="M36.97 41.43 C36.97,41.43 42.12,35.87 42.12,35.87 C42.12,35.87 -32.53,-38.56 -32.53,-38.56 C-32.53,-38.56 -38.06,-33.4 -38.06,-33.4 C-38.06,-33.4 36.97,41.43 36.97,41.43c "
+        android:valueType="pathType"
+        android:propertyName="pathData" />
+    <objectAnimator
+        android:interpolator="@drawable/$$modern_qs_camera_access_icon_off__3__1"
+        android:duration="167"
+        android:startOffset="500"
+        android:valueFrom="M36.97 41.43 C36.97,41.43 42.12,35.87 42.12,35.87 C42.12,35.87 -32.53,-38.56 -32.53,-38.56 C-32.53,-38.56 -38.06,-33.4 -38.06,-33.4 C-38.06,-33.4 36.97,41.43 36.97,41.43c "
+        android:valueTo="M34.72 39.31 C34.72,39.31 40.12,34.37 40.12,34.37 C40.12,34.37 -32.53,-38.56 -32.53,-38.56 C-32.53,-38.56 -38.06,-33.4 -38.06,-33.4 C-38.06,-33.4 34.72,39.31 34.72,39.31c "
+        android:valueType="pathType"
+        android:propertyName="pathData" />
+</set>

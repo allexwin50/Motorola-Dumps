@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="120.0dip"
+    android:width="120.0dip"
+    android:viewportWidth="120.0"
+    android:viewportHeight="120.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/cp_hour_color"
+        android:pathData="M38.259,22.343C41.292,20.592 45.17,21.631 46.921,24.664L65.945,57.614C67.696,60.647 66.656,64.525 63.624,66.276C60.591,68.027 56.712,66.988 54.961,63.955L35.938,31.005C34.187,27.972 35.226,24.094 38.259,22.343Z"
+        android:strokeColor="#00000000"
+        android:strokeWidth="1.0"
+        android:fillType="evenOdd" />
+</vector>

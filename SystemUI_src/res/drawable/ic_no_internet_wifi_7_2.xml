@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="14.0dip"
+    android:width="18.0dip"
+    android:viewportWidth="18.0"
+    android:viewportHeight="14.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="#ffffffff"
+        android:pathData="M9.10901,13 C9.93801,13,10.609,12.328,10.609,11.5 C10.609,10.672,9.93801,10,9.10901,10 C8.28101,10,7.60901,10.672,7.60901,11.5 C7.60901,12.328,8.28101,13,9.10901,13 Z"
+        android:strokeWidth="1.0"
+        android:strokeAlpha="0.4"
+        android:fillAlpha="0.4" />
+    <path
+        android:fillColor="#ffffffff"
+        android:pathData="M9.10877,5.50977 C10.1177,5.50977,11.0899,5.67704,11.9994,5.98535 L11.9994,8.67871 C11.9859,8.67241,11.9717,8.66684,11.9584,8.66016 C11.0984,8.24023,10.1287,8.00001,9.10877,8 C8.08889,8,7.11909,8.24025,6.25916,8.66016 C5.69925,8.94011,4.99898,8.89,4.55896,8.4502 C4.01896,7.9102,4.06865,7.00965,4.73865,6.63965 C6.02863,5.91968,7.52881,5.50977,9.10877,5.50977 Z"
+        android:strokeWidth="1.0"
+        android:strokeAlpha="0.4"
+        android:fillAlpha="0.4"
+        android:fillType="evenOdd" />
+    <path
+        android:fillColor="#ffffffff"
+        android:pathData="M9.10965,1 C10.1036,1,11.0707,1.11503,12.0003,1.32715 L12.0003,3.9043 C11.0816,3.64141,10.1119,3.5,9.10965,3.5 C6.88986,3.50007,4.83003,4.19026,3.13016,5.37012 C2.59017,5.75002,1.83938,5.72973,1.36942,5.25977 C0.859869,4.74976,0.880513,3.91015,1.46024,3.49023 C3.61012,1.92037,6.24986,1.00007,9.10965,1 Z"
+        android:strokeWidth="1.0"
+        android:strokeAlpha="0.2"
+        android:fillAlpha="0.2" />
+    <path
+        android:fillColor="#ffffffff"
+        android:pathData="M14.3963,5 L13.2624,5 L14.9341,1.81505 L12.9837,1.81505 L12.9837,1 L15.9837,1 L15.9837,1.75862 L14.4027,5 L14.3963,5 Z"
+        android:strokeWidth="1.0"
+        android:strokeAlpha="0.4"
+        android:fillAlpha="0.4" />
+    <path
+        android:fillColor="#ffffffff"
+        android:pathData="M14.75,7 C14.34,7,14,7.34,14,7.75 L14,9.75 C14,10.16,14.34,10.5,14.75,10.5 C15.16,10.5,15.5,10.16,15.5,9.75 L15.5,7.75 C15.5,7.34,15.16,7,14.75,7 Z M14.75,13 C15.16,13,15.5,12.66,15.5,12.25 C15.5,11.84,15.16,11.5,14.75,11.5 C14.34,11.5,14,11.84,14,12.25 C14,12.66,14.34,13,14.75,13 Z" />
+</vector>

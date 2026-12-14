@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/lottie"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/title"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/low_efficiency_dialog_title_margin_top"
+        android:layout_marginBottom="@dimen/low_efficiency_dialog_title_margin_bottom"
+        android:text="@string/low_efficiency_title"
+        android:paddingHorizontal="@dimen/low_efficiency_dialog_padding"
+        app:layout_constraintBottom_toTopOf="@id/content"
+        app:layout_constraintTop_toBottomOf="@id/lottie"
+        style="@style/LowEfficiencyTitle" />
+    <ScrollView
+        android:id="@id/content"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/low_efficiency_dialog_content_margin_bottom"
+        android:paddingHorizontal="@dimen/low_efficiency_dialog_padding"
+        app:layout_constrainedHeight="true"
+        app:layout_constraintBottom_toTopOf="@id/check"
+        app:layout_constraintTop_toBottomOf="@id/title">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <TextView
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="@dimen/low_efficiency_dialog_text_margin_bottom"
+                android:text="@string/low_efficiency_for_best_results"
+                style="@style/LowEfficiencyText" />
+            <com.android.systemui.charging.AlignFirstLineTextView
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/low_efficiency_tip1"
+                style="@style/LowEfficiencyTip" />
+            <com.android.systemui.charging.AlignFirstLineTextView
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/low_efficiency_tip2"
+                style="@style/LowEfficiencyTip" />
+            <com.android.systemui.charging.AlignFirstLineTextView
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/low_efficiency_tip3"
+                style="@style/LowEfficiencyTip" />
+        </LinearLayout>
+    </ScrollView>
+    <CheckBox
+        android:theme="@style/LowEfficiencyCheck"
+        android:textSize="@dimen/low_efficiency_dialog_check_text_size"
+        android:textColor="@color/low_efficiency_checkbox_text_color"
+        android:ellipsize="end"
+        android:id="@id/check"
+        android:background="@android:color/transparent"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/low_efficiency_do_not_show_again"
+        android:singleLine="true"
+        android:layout_marginHorizontal="@dimen/low_efficiency_dialog_check_margin_horizontal"
+        android:layout_marginVertical="@dimen/low_efficiency_dialog_check_margin_vertical"
+        app:layout_constraintBottom_toTopOf="@id/done"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/content" />
+    <TextView
+        android:id="@id/done"
+        android:text="@string/low_efficiency_done"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/check"
+        style="@style/LowEfficiencyDone" />
+</androidx.constraintlayout.widget.ConstraintLayout>

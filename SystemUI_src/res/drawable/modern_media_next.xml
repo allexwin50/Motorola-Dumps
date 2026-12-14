@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="24.0dip"
+    android:width="24.0dip"
+    android:viewportWidth="24.0"
+    android:viewportHeight="24.0"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <group
+        android:scaleX="-1.0"
+        android:rotation="-0.0"
+        android:translateX="24.0">
+        <group
+            android:rotation="-90.0"
+            android:translateX="2.0"
+            android:translateY="26.0">
+            <path
+                android:fillColor="#ff1a1c1e"
+                android:pathData="M13.7574644 7.91715876C14.0057455 7.85508848 14.2777056 7.88773426 14.5144958 8.02980834L19.7251122 16.4855042C19.8671862 16.7222944 19.899832 16.9942545 19.8377617 17.2425356C19.7756915 17.4908167 19.6189051 17.7154188 19.382115 17.8574929C19.2266996 17.9507422 19.0488632 18 18.8676192 18L9.13238076 18C8.85623838 18 8.60623838 17.8880712 8.42527398 17.7071068C8.24430957 17.5261424 8.13238076 17.2761424 8.13238076 17C8.13238076 16.8187561 8.18163859 16.6409196 8.27488783 16.4855042L13.1425071 8.37280551C13.2845812 8.13601537 13.5091833 7.97922904 13.7574644 7.91715876Z"
+                android:strokeColor="#ff1a1c1e"
+                android:strokeWidth="2.0"
+                android:fillType="evenOdd" />
+        </group>
+        <group
+            android:scaleX="-1.0"
+            android:scaleY="-1.0"
+            android:rotation="7.016709E-15"
+            android:translateX="8.0"
+            android:translateY="24.0">
+            <path
+                android:fillColor="#ff1a1c1e"
+                android:pathData="M3.5 5.5H4.5V18.5H3.5V5.5Z"
+                android:strokeColor="#ff1a1c1e"
+                android:strokeWidth="1.0"
+                android:fillType="evenOdd" />
+        </group>
+    </group>
+</vector>

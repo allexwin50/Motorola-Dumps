@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/container"
+    android:tag="layout/fragment_notification_style_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@id/wallpaper_background"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:scaleType="centerCrop" />
+    <View
+        android:id="@id/wallpaper_mask_view"
+        android:background="@color/blur_wallpaper_mask_color_static"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <com.motorola.personalize.app.lockscreen.view.LockScreenToolBar
+        android:id="@id/ls_tool_bar"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/m_80dp"
+        app:centerTitle="true"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navIcon="@drawable/ic_close_white"
+        app:title="@string/lock_screen_notification_page_title" />
+    <com.motorola.personalize.app.lockscreen.page.LockScreenPagedView
+        android:id="@id/paged_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:overScrollMode="never"
+        android:translationY="@dimen/m_n_20dp"
+        app:lpv_init_scale_x="0.6668"
+        app:lpv_init_scale_y="0.668" />
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@id/focus"
+        android:background="@color/transparent"
+        android:padding="@dimen/m_4dp"
+        android:clickable="false"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:translationY="@dimen/m_n_20dp"
+        app:layout_constraintBottom_toBottomOf="@id/paged_view"
+        app:layout_constraintEnd_toEndOf="@id/paged_view"
+        app:layout_constraintHeight_percent="0.668"
+        app:layout_constraintStart_toStartOf="@id/paged_view"
+        app:layout_constraintTop_toTopOf="@id/paged_view"
+        app:layout_constraintWidth_percent="0.6668"
+        app:shapeAppearanceOverlay="@style/RoundCorner32"
+        app:strokeColor="#99ffffff"
+        app:strokeWidth="@dimen/m_3dp" />
+    <com.motorola.personalize.view.PageIndicator
+        android:id="@id/indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/m_24dp"
+        android:minHeight="@dimen/m_8dp"
+        app:layout_constraintBottom_toTopOf="@id/description_view"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/m_20sp"
+        android:textColor="#ffffffff"
+        android:id="@id/description_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/m_24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <View
+        android:id="@id/arrow"
+        android:layout_width="@dimen/arrow_toast_desktop_tip_arrow_width"
+        android:layout_height="@dimen/arrow_toast_desktop_tip_arrow_height" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="@drawable/arrow_toast_rounded_desktop_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/arrow_toast_desktop_tip_content_margin_Start"
+        android:elevation="5.0dip">
+        <TextView
+            android:textSize="@dimen/arrow_toast_desktop_tip_text_size"
+            android:textColor="@android:color/white"
+            android:gravity="start"
+            android:layout_gravity="start"
+            android:id="@id/text"
+            android:paddingTop="@dimen/arrow_toast_desktop_text_padding_top"
+            android:paddingBottom="@dimen/arrow_toast_desktop_text_padding_bottom"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:maxWidth="@dimen/arrow_toast_desktop_text_width"
+            android:layout_weight="1.0" />
+        <ImageView
+            android:layout_gravity="top"
+            android:id="@id/dismiss"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:layout_width="@dimen/arrow_toast_desktop_dismiss_btn_width"
+            android:layout_height="@dimen/arrow_toast_desktop_dismiss_btn_height"
+            android:layout_marginTop="@dimen/arrow_toast_desktop_close_btn_padding_top"
+            android:src="@drawable/ic_remove_no_shadow_desktop"
+            android:tint="@android:color/white"
+            android:contentDescription="@string/accessibility_close"
+            android:alpha="0.6"
+            android:layout_marginEnd="@dimen/arrow_toast_desktop_close_btn_margin" />
+    </LinearLayout>
+    <View
+        android:layout_width="@dimen/arrow_toast_desktop_tip_arrow_width"
+        android:layout_height="@dimen/arrow_toast_desktop_tip_arrow_height" />
+</merge>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="vertical"
+    android:padding="@dimen/dp_16"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView
+        android:theme="@style/Theme.MaterialComponents"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/color_preview_wallpaper_height"
+        app:cardBackgroundColor="@android:color/transparent"
+        app:cardCornerRadius="@dimen/dp_20"
+        app:cardElevation="0.0dip">
+        <RelativeLayout
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <ImageView
+                android:id="@id/color_wallpaper"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:scaleType="centerCrop" />
+            <TextView
+                android:id="@id/color_clock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/color_preview_text_moto_time"
+                android:layout_centerInParent="true"
+                style="@style/moto_clock_style" />
+        </RelativeLayout>
+    </androidx.cardview.widget.CardView>
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp_60"
+        android:layout_marginTop="@dimen/dp_19"
+        android:layout_marginBottom="@dimen/dp_10">
+        <ImageView
+            android:id="@id/seekbar_color_bg"
+            android:background="@drawable/color_preview_seekbar_bg"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+        <ImageView
+            android:id="@id/seekbar_progress_bg"
+            android:background="@drawable/color_preview_progress_bg"
+            android:layout_width="fill_parent"
+            android:layout_height="2.0dip"
+            android:layout_centerInParent="true"
+            android:layout_marginHorizontal="10.0dip" />
+        <RelativeLayout
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_marginStart="10.0dip"
+            android:layout_marginEnd="90.0dip"
+            android:layout_marginVertical="10.0dip">
+            <ImageView
+                android:id="@id/seekbar_progress"
+                android:background="@drawable/color_preview_progress"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+            <ImageView
+                android:id="@id/seekbar_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="10.0dip"
+                android:src="@drawable/ic_brightness"
+                android:layout_centerVertical="true"
+                android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/dp_60">
+        <RelativeLayout
+            android:id="@id/panel_0"
+            android:background="@drawable/color_preview_panel_bg"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.0"
+            android:layout_marginEnd="5.0dip">
+            <ImageView
+                android:id="@id/blue_tooth_icon"
+                android:layout_width="24.0dip"
+                android:layout_height="24.0dip"
+                android:src="@drawable/ic_bluetooth"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="15.0dip" />
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="9.0dip"
+                android:layout_toEndOf="@id/blue_tooth_icon">
+                <TextView
+                    android:id="@id/blue_tooth_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/color_preview_text_bluetooth"
+                    style="@style/color_preview_text_medium" />
+                <TextView
+                    android:textColor="@color/colour_on_surface"
+                    android:id="@id/blue_tooth_text_on"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/color_preview_text_bluetooth_on"
+                    style="@style/color_preview_text" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@id/panel_1"
+            android:background="@drawable/color_preview_panel_bg"
+            android:layout_width="0.0dip"
+            android:layout_height="fill_parent"
+            android:layout_weight="1.0"
+            android:layout_marginStart="5.0dip">
+            <ImageView
+                android:id="@id/ring_icon"
+                android:layout_width="24.0dip"
+                android:layout_height="24.0dip"
+                android:src="@drawable/ic_notifications"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="15.0dip" />
+            <RelativeLayout
+                android:layout_width="57.0dip"
+                android:layout_height="28.0dip"
+                android:layout_centerVertical="true"
+                android:layout_marginStart="17.0dip"
+                android:layout_toEndOf="@id/ring_icon">
+                <ImageView
+                    android:id="@id/toggle_bg"
+                    android:background="@drawable/color_preview_panel_bg"
+                    android:layout_width="fill_parent"
+                    android:layout_height="fill_parent" />
+                <ImageView
+                    android:id="@id/toggle_btn"
+                    android:background="@drawable/color_preview_toggle_thumb"
+                    android:layout_width="20.0dip"
+                    android:layout_height="20.0dip"
+                    android:layout_margin="4.0dip"
+                    android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

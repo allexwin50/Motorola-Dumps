@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.wm.shell.windowdecor.WindowDecorLinearLayout
+    android:gravity="center"
+    android:id="@id/desktop_mode_caption"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.wm.shell.windowdecor.HandleImageButton
+        android:id="@id/caption_handle"
+        android:background="@drawable/caption_handle_background"
+        android:layout_width="@dimen/moto_desktop_mode_fullscreen_decor_caption_width"
+        android:layout_height="@dimen/moto_desktop_mode_fullscreen_decor_caption_height"
+        android:src="@drawable/moto_decor_handle_dark"
+        android:scaleType="center"
+        android:contentDescription="@string/handle_text"
+        android:importantForAccessibility="yes"
+        android:paddingHorizontal="10.0dip"
+        android:paddingVertical="16.0dip"
+        android:screenReaderFocusable="true" />
+</com.android.wm.shell.windowdecor.WindowDecorLinearLayout>

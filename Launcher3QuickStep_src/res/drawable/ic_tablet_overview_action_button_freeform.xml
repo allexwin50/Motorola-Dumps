@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="17.0dip"
+    android:width="18.0dip"
+    android:viewportWidth="18.0"
+    android:viewportHeight="17.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/tablet_overview_action_button"
+        android:pathData="M10.4,3.655H13.9V7.155H10.4V3.655ZM9,3.655C9,2.881 9.627,2.255 10.4,2.255H13.9C14.673,2.255 15.3,2.881 15.3,3.655V7.155C15.3,7.928 14.673,8.555 13.9,8.555H10.4C9.627,8.555 9,7.928 9,7.155V3.655ZM4.1,2.955H7.688C7.631,3.178 7.6,3.413 7.6,3.655V4.355H4.1L4.1,13.455H13.2V9.955H13.9C14.142,9.955 14.376,9.924 14.6,9.866V13.455C14.6,14.228 13.973,14.855 13.2,14.855H4.1C3.327,14.855 2.7,14.228 2.7,13.455V4.355C2.7,3.581 3.327,2.955 4.1,2.955Z"
+        android:fillType="evenOdd" />
+</vector>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@id/dismiss_button_pill_colorized_layer">
+        <shape>
+            <corners
+                android:radius="@dimen/notification_dismiss_button_size" />
+            <solid
+                android:color="@android:color/white" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <corners
+                android:radius="@dimen/notification_dismiss_button_size" />
+            <solid
+                android:color="@color/notification_dismiss_button_background_state_tint" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:tag="layout/layout_widget_arc_dot_item_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.motorola.personalize.app.lockscreen.view.DotArcProgressView
+        android:id="@id/dot_arc_progress_view"
+        android:layout_width="@dimen/m_64dp"
+        android:layout_height="@dimen/m_64dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/LsWidgetArcProgressView" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/ts_18dp"
+        android:textColor="#ffffffff"
+        android:gravity="center"
+        android:id="@id/center_tv"
+        android:layout_width="@dimen/m_48dp"
+        android:layout_height="@dimen/m_30dp"
+        android:layout_marginTop="@dimen/m_14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/ts_12dp"
+        android:textColor="#ffffffff"
+        android:gravity="center"
+        android:id="@id/start_tv"
+        android:layout_width="@dimen/m_22dp"
+        android:layout_height="@dimen/m_14dp"
+        android:layout_marginStart="@dimen/m_9dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="@dimen/ts_12dp"
+        android:textColor="#ffffffff"
+        android:gravity="center"
+        android:id="@id/end_tv"
+        android:layout_width="@dimen/m_22dp"
+        android:layout_height="@dimen/m_14dp"
+        android:text="1"
+        android:layout_marginEnd="@dimen/m_9dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    android:id="@id/standard_bottom_sheet"
+    android:tag="layout/test_layout_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior"
+    style="@style/Widget.Material3.BottomSheet"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.bottomsheet.BottomSheetDragHandleView
+        android:id="@id/drag_handle"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/m_30dp" />
+    <ImageView
+        android:layout_gravity="bottom"
+        android:background="@color/ba_1_100"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">(F)%d ‏‮days‬‏ ‏‮ago‬‏</item>
+        <item quantity="one">(F)%d ‏‮day‬‏ ‏‮ago‬‏</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">(F)%d ‏‮min‬‏ ‏‮ago‬‏</item>
+        <item quantity="one">(F)%d ‏‮min‬‏ ‏‮ago‬‏</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">(F)%d ‏‮yr‬‏ ‏‮ago‬‏</item>
+        <item quantity="one">(F)%d ‏‮yr‬‏ ‏‮ago‬‏</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">(F)‏‮Incorrect‬‏ ‏‮SIM‬‏ %1$s ‏‮PIN‬‏ ‏‮code,‬‏ ‏‮you‬‏ ‏‮have‬‏ %2$d ‏‮remaining‬‏ ‏‮attempts.‬‏</item>
+        <item quantity="one">(F)‏‮Incorrect‬‏ ‏‮SIM‬‏ %1$s ‏‮PIN‬‏ ‏‮code,‬‏ ‏‮you‬‏ ‏‮have‬‏ %2$d ‏‮remaining‬‏ ‏‮attempt‬‏ ‏‮before‬‏ ‏‮you‬‏ ‏‮must‬‏ ‏‮input‬‏ ‏‮SIM‬‏ ‏‮PUK‬‏ ‏‮code‬‏ ‏‮to‬‏ ‏‮unlock‬‏ ‏‮your‬‏ ‏‮device.‬‏</item>
+    </plurals>
+    <plurals name="notification_rules_from_items">
+        <item quantity="other">(F) ‏‮from‬‏ ^1 +^2 more</item>
+        <item quantity="one">(F) ‏‮from‬‏ ^1</item>
+    </plurals>
+    <plurals name="notification_rules_keyword_items">
+        <item quantity="other">(F) ‏‮that‬‏ ‏‮contain‬‏ ‏‮“^1‬‏” +^2 more</item>
+        <item quantity="one">(F) ‏‮that‬‏ ‏‮contain‬‏ ‏‮“^1”‬‏</item>
+    </plurals>
+</resources>

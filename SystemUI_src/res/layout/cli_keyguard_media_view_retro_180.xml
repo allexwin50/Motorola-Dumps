@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.media.MediaViewRetroSkin
+    android:id="@id/root_view"
+    android:background="@color/cli_keyguard_mediapanel_default_bg"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView
+        android:layout_gravity="right"
+        android:id="@id/album_art"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:foreground="@drawable/media_skin_retro_album_mask"
+        android:scaleType="centerCrop"
+        android:adjustViewBounds="true" />
+    <com.android.systemui.surfaceeffects.view.ripple.MultiRippleView
+        android:id="@id/touch_ripple_view"
+        android:background="@drawable/qs_media_outline_layout_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:clipToOutline="true" />
+    <TextView
+        android:id="@id/song_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/media_skin_retro_song_name_marginTop"
+        android:maxWidth="@dimen/media_skin_retro_song_name_max_width"
+        android:layout_marginEnd="@dimen/media_skin_retro_song_name_marginStart"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        style="@style/MediaSkin.ForSong" />
+    <ImageView
+        android:id="@id/icon"
+        android:layout_width="@dimen/media_skin_retro_icon_size"
+        android:layout_height="@dimen/media_skin_retro_icon_size"
+        app:layout_constraintBottom_toTopOf="@id/song_name"
+        app:layout_constraintEnd_toEndOf="@id/song_name" />
+    <TextView
+        android:id="@id/artist"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="@dimen/media_skin_retro_artist_max_width"
+        android:layout_marginEnd="@dimen/media_skin_retro_artist_marginStart"
+        app:layout_constraintBottom_toBottomOf="@id/icon"
+        app:layout_constraintEnd_toStartOf="@id/icon"
+        app:layout_constraintTop_toTopOf="@id/icon"
+        style="@style/MediaSkin.ForArtist" />
+    <SeekBar
+        android:id="@id/media_progress_bar"
+        android:layout_width="@dimen/media_skin_retro_seekbar_width"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/media_skin_retro_seekbar_marginTop"
+        android:thumb="@drawable/ic_retro_seekbar_thumb"
+        android:thumbOffset="0.0dip"
+        android:paddingStart="0.0dip"
+        android:paddingEnd="0.0dip"
+        android:paddingVertical="15.0dip"
+        app:layout_constraintBottom_toBottomOf="@id/cli_media_progress_time"
+        app:layout_constraintEnd_toEndOf="@id/song_name"
+        style="@style/DiscSeekbar" />
+    <Space
+        android:id="@id/disc_view_space"
+        android:layout_width="1.0px"
+        android:layout_height="1.0px"
+        android:layout_marginBottom="@dimen/media_skin_retro_disc_layout_marginTop"
+        android:layout_marginEnd="@dimen/media_skin_retro_disc_layout_marginStart"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+    <FrameLayout
+        android:id="@id/disc_layout"
+        android:layout_width="@dimen/media_skin_retro_disc_layout_size"
+        android:layout_height="@dimen/media_skin_retro_disc_layout_size"
+        app:layout_constraintBottom_toBottomOf="@id/disc_view_space"
+        app:layout_constraintEnd_toEndOf="@id/disc_view_space">
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@id/disc_album"
+            android:layout_width="@dimen/media_skin_retro_disc_album_size"
+            android:layout_height="@dimen/media_skin_retro_disc_album_size"
+            android:scaleType="centerCrop" />
+        <ImageView
+            android:layout_width="@dimen/media_skin_retro_disc_layout_size"
+            android:layout_height="@dimen/media_skin_retro_disc_layout_size"
+            android:src="@drawable/ic_retro_disc" />
+    </FrameLayout>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/retro_highlight"
+        android:layout_width="@dimen/media_skin_retro_high_light_width"
+        android:layout_height="@dimen/media_skin_retro_high_light_height"
+        android:layout_marginBottom="@dimen/media_skin_retro_high_light_stand_marginBottom"
+        android:layout_marginEnd="@dimen/media_skin_retro_high_light_stand_marginEnd"
+        app:layout_constraintBottom_toBottomOf="@id/disc_view_space"
+        app:layout_constraintEnd_toEndOf="@id/disc_view_space"
+        app:lottie_rawRes="@raw/cli_media_retro_highlight_stand" />
+    <Space
+        android:id="@id/needle_space"
+        android:layout_width="1.0px"
+        android:layout_height="1.0px"
+        android:layout_marginBottom="@dimen/media_skin_retro_needle_stand_space_marginBottom"
+        android:layout_marginStart="@dimen/media_skin_retro_needle_stand_space_marginStart"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+    <ImageView
+        android:id="@id/needle"
+        android:layout_width="@dimen/media_skin_retro_needle_width"
+        android:layout_height="@dimen/media_skin_retro_needle_height"
+        android:src="@drawable/ic_retro_needle"
+        app:layout_constraintEnd_toEndOf="@id/needle_space"
+        app:layout_constraintTop_toTopOf="@id/needle_space" />
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/actions"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/media_skin_retro_actions_container_marginTop"
+        android:layoutDirection="ltr"
+        android:layout_marginEnd="@dimen/media_skin_retro_actions_container_marginStart"
+        app:layout_constraintBottom_toTopOf="@id/media_progress_bar"
+        app:layout_constraintEnd_toEndOf="parent">
+        <ImageButton
+            android:id="@id/action0"
+            android:layout_width="@dimen/media_skin_retro_action_size"
+            android:layout_height="@dimen/media_skin_retro_action_size"
+            android:layout_marginStart="0.0dip"
+            style="@style/MediaSkinRetroAction" />
+        <ImageButton
+            android:id="@id/action1"
+            android:layout_width="@dimen/media_skin_retro_action_size"
+            android:layout_height="@dimen/media_skin_retro_action_size"
+            style="@style/MediaSkinRetroAction" />
+        <ImageButton
+            android:id="@id/action2"
+            android:layout_width="@dimen/media_skin_retro_action_size"
+            android:layout_height="@dimen/media_skin_retro_action_size"
+            style="@style/MediaSkinRetroAction" />
+        <ImageButton
+            android:id="@id/action3"
+            android:layout_width="@dimen/media_skin_retro_action_size"
+            android:layout_height="@dimen/media_skin_retro_action_size"
+            style="@style/MediaSkinRetroAction" />
+        <ImageButton
+            android:id="@id/action4"
+            android:layout_width="@dimen/media_skin_retro_action_size"
+            android:layout_height="@dimen/media_skin_retro_action_size"
+            android:layout_marginEnd="0.0dip"
+            style="@style/MediaSkinRetroAction" />
+    </LinearLayout>
+    <FrameLayout
+        android:id="@id/cli_media_progress_time"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/media_skin_retro_seekbar_marginTop"
+        android:forceHasOverlappingRendering="false"
+        app:layout_constraintBottom_toTopOf="@id/icon"
+        app:layout_constraintEnd_toEndOf="@id/media_progress_bar"
+        app:layout_constraintStart_toStartOf="@id/media_progress_bar">
+        <TextView
+            android:textSize="@dimen/media_skin_retro_progress_time_size"
+            android:textColor="@color/cli_media_primary_text"
+            android:layout_gravity="start"
+            android:id="@id/media_elapsed_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true" />
+        <TextView
+            android:textSize="@dimen/media_skin_retro_progress_time_size"
+            android:textColor="@color/cli_media_primary_text"
+            android:layout_gravity="end"
+            android:id="@id/media_total_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true" />
+    </FrameLayout>
+</com.motorola.systemui.cli.media.MediaViewRetroSkin>

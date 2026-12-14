@@ -1,0 +1,22 @@
+.class public final Landroidx/compose/ui/draw/DrawWithContentModifier;
+.super Landroidx/compose/ui/Modifier$Node;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Landroidx/compose/ui/node/DrawModifierNode;
+
+
+# instance fields
+.field public onDraw:Lkotlin/jvm/functions/Function1;
+
+
+# virtual methods
+.method public final draw(Landroidx/compose/ui/node/LayoutNodeDrawScope;)V
+    .locals 0
+
+    iget-object p0, p0, Landroidx/compose/ui/draw/DrawWithContentModifier;->onDraw:Lkotlin/jvm/functions/Function1;
+
+    invoke-interface {p0, p1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method

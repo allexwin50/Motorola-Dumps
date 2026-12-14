@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="cli_continue_at_will_icon_fg_dragging">#1e000000</item>
+    <item type="drawable" name="cli_qs_panel_bg">@android:color/transparent</item>
+    <item type="drawable" name="cli_snippet_blur_bg">@android:color/transparent</item>
+    <item type="drawable" name="ic_global_actions_bugreport">@android:drawable/pointer_wait_37</item>
+    <item type="drawable" name="ic_global_actions_emergency">@drawable/ic_emergency_star_round</item>
+    <item type="drawable" name="ic_global_actions_lockdown">@android:drawable/pointer_wait_40</item>
+    <item type="drawable" name="ic_global_actions_logout">@android:drawable/pointer_wait_vector_1</item>
+    <item type="drawable" name="ic_global_actions_power_off">@android:drawable/pointer_wait_45</item>
+    <item type="drawable" name="ic_global_actions_restart">@android:drawable/slice_remote_input_bg</item>
+    <item type="drawable" name="ic_global_actions_screenshot">@android:drawable/spinner_48_outer_holo</item>
+    <item type="drawable" name="media_skin_retro_album_mask">#4c000000</item>
+    <item type="drawable" name="modern_qs_customizer_background">@android:color/transparent</item>
+    <item type="drawable" name="notification_template_icon_bg">#3333b5e5</item>
+    <item type="drawable" name="notification_template_icon_low_bg">#0cffffff</item>
+    <item type="drawable" name="system_bar_background">@color/system_bar_background_opaque</item>
+    <item type="drawable" name="zz_moto_global_action_bg">#cc000000</item>
+</resources>

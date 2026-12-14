@@ -1,0 +1,1197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="allow_bind_msa_client_packages_prc_and_preinstalled" />
+    <string-array name="allow_bind_msa_client_packages_preload">
+        <item>com.lenovo.levoice_agent</item>
+        <item>com.lenovo.menu_assistant</item>
+        <item>com.lenovo.menu_assistant.hd</item>
+        <item>com.lenovo.qira</item>
+        <item>com.lenovo.qiracore</item>
+        <item>com.motorola.uxcore</item>
+        <item>com.motorola.aicore</item>
+        <item>com.motorola.actioncore</item>
+        <item>com.motorola.cn.contentassistant</item>
+        <item>com.motorola.cn.smartservice</item>
+        <item>com.motorola.smartactions</item>
+    </string-array>
+    <string-array name="att_tethering_warn_carrier_ids">
+        <item>1187</item>
+        <item>1779</item>
+        <item>2119</item>
+        <item>2120</item>
+    </string-array>
+    <array name="background_style1">
+        <item>@drawable/rounded_ripple</item>
+    </array>
+    <array name="background_style2">
+        <item>@drawable/left_rounded_ripple</item>
+        <item>@drawable/right_rounded_ripple</item>
+    </array>
+    <array name="background_style3">
+        <item>@drawable/left_rounded_ripple</item>
+        <item>@drawable/square_ripple</item>
+        <item>@drawable/right_rounded_ripple</item>
+    </array>
+    <array name="background_style4">
+        <item>@drawable/left_rounded_ripple</item>
+        <item>@drawable/square_ripple</item>
+        <item>@drawable/square_ripple</item>
+        <item>@drawable/right_rounded_ripple</item>
+    </array>
+    <string-array name="battery_options">
+        <item>Always show percentage</item>
+        <item>Show percentage when charging (default)</item>
+        <item>"Don't show this icon"</item>
+    </string-array>
+    <integer-array name="batterymeter_color_levels">
+        <item>20</item>
+        <item>100</item>
+    </integer-array>
+    <array name="batterymeter_color_values">
+        <item>?android:colorError</item>
+        <item>@android:color/white</item>
+    </array>
+    <string-array name="boost_level_string_array">
+        <item>200%</item>
+        <item>300%</item>
+        <item>500%</item>
+    </string-array>
+    <array name="bt_icon_bg_colors">
+        <item>@color/bt_color_bg_1</item>
+        <item>@color/bt_color_bg_2</item>
+        <item>@color/bt_color_bg_3</item>
+        <item>@color/bt_color_bg_4</item>
+        <item>@color/bt_color_bg_5</item>
+        <item>@color/bt_color_bg_6</item>
+        <item>@color/bt_color_bg_7</item>
+    </array>
+    <array name="bt_icon_fg_colors">
+        <item>@color/bt_color_icon_1</item>
+        <item>@color/bt_color_icon_2</item>
+        <item>@color/bt_color_icon_3</item>
+        <item>@color/bt_color_icon_4</item>
+        <item>@color/bt_color_icon_5</item>
+        <item>@color/bt_color_icon_6</item>
+        <item>@color/bt_color_icon_7</item>
+    </array>
+    <string-array name="buffer_size_names">
+        <item>@string/eight_thousand_kb</item>
+        <item>@string/sixteen_thousand_kb</item>
+        <item>@string/thirtytwo_thousand_kb</item>
+        <item>@string/sixtyfive_thousand_kb</item>
+    </string-array>
+    <string-array name="buffer_size_values">
+        <item>8192</item>
+        <item>@string/default_buffer_size</item>
+        <item>32768</item>
+        <item>65536</item>
+    </string-array>
+    <array name="carrierId_2032_iconOverrides">
+        <item>5G_PLUS</item>
+        <item>@drawable/ic_5g_plus_mobiledata_default</item>
+    </array>
+    <string-array name="carrier_2032_5g_plus">
+        <item>2032</item>
+        <item>@string/data_connection_5g_plus_carrier_2032</item>
+    </string-array>
+    <string-array name="carrier_id_subscription_warn_enable_tethering">
+        <item>1581</item>
+    </string-array>
+    <string-array name="carrier_id_warn_enable_tethering">
+        <item>1839</item>
+        <item>1187</item>
+        <item>1779</item>
+        <item>2119</item>
+        <item>2120</item>
+    </string-array>
+    <string-array name="carrier_id_warn_enable_wifi">
+        <item>1839</item>
+        <item>1187</item>
+        <item>1</item>
+        <item>1949</item>
+    </string-array>
+    <string-array name="carrier_name">
+        <item>TIM</item>
+        <item>TIM</item>
+        <item>TIM</item>
+        <item>CLARO</item>
+        <item>VIVO</item>
+        <item>CTBC</item>
+        <item>TIM</item>
+        <item>VIVO</item>
+        <item>VIVO</item>
+        <item>SERCOMTEL</item>
+        <item>OI</item>
+        <item>VIVO</item>
+        <item>OI</item>
+        <item>OI</item>
+        <item>CTBC</item>
+        <item>CTBC</item>
+        <item>CTBC</item>
+        <item>AEIOU</item>
+        <item>NEXTEL</item>
+        <item>CLARO</item>
+    </string-array>
+    <string-array name="cli_fullscreen_list">
+        <item>com.android.dialer</item>
+        <item>com.motorola.cn.deskclock</item>
+        <item>com.motorola.clitimer</item>
+        <item>com.motorola.callinganimations</item>
+    </string-array>
+    <string-array name="cli_gaze_ai_intent_list_priority">
+        <item>intent:#Intent;action=com.lenovo.qira.action.QUICK_LAUNCH;package=com.lenovo.qira;S.source=L%26T;end</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Show hours, minutes, and seconds</item>
+        <item>Show hours and minutes (default)</item>
+        <item>"Don't show this icon"</item>
+    </string-array>
+    <string-array name="config_5g_uc_carriers">
+        <item>310160544D</item>
+        <item>310200544D</item>
+        <item>310210544D</item>
+        <item>310220544D</item>
+        <item>310230544D</item>
+        <item>310240544D</item>
+        <item>310250544D</item>
+        <item>310260544D</item>
+        <item>310270544D</item>
+        <item>310310544D</item>
+        <item>310490544D</item>
+        <item>310660544D</item>
+        <item>310800544D</item>
+        <item>311660544D</item>
+        <item>311882544D</item>
+        <item>311490544D</item>
+        <item>312250544D</item>
+        <item>00101544D</item>
+        <item>3101606D38</item>
+        <item>3102006D38</item>
+        <item>3102106D38</item>
+        <item>3102206D38</item>
+        <item>3102306D38</item>
+        <item>3102406D38</item>
+        <item>3102506D38</item>
+        <item>3102606D38</item>
+        <item>3102706D38</item>
+        <item>3103106D38</item>
+        <item>3104906D38</item>
+        <item>3106606D38</item>
+        <item>3108006D38</item>
+        <item>3116606D38</item>
+        <item>3118826D38</item>
+        <item>3114906D38</item>
+        <item>3122506D38</item>
+        <item>001016D38</item>
+        <item>3101601A53</item>
+        <item>3102001A53</item>
+        <item>3102101A53</item>
+        <item>3102201A53</item>
+        <item>3102301A53</item>
+        <item>3102401A53</item>
+        <item>3102501A53</item>
+        <item>3102601A53</item>
+        <item>3102701A53</item>
+        <item>3103101A53</item>
+        <item>3104901A53</item>
+        <item>3106601A53</item>
+        <item>3108001A53</item>
+        <item>3116601A53</item>
+        <item>3118821A53</item>
+        <item>3114901A53</item>
+        <item>3122501A53</item>
+        <item>001011A53</item>
+        <item>3101602AC9</item>
+        <item>3102002AC9</item>
+        <item>3102102AC9</item>
+        <item>3102202AC9</item>
+        <item>3102302AC9</item>
+        <item>3102502AC9</item>
+        <item>3102702AC9</item>
+        <item>3103002AC9</item>
+        <item>3103102AC9</item>
+        <item>3106602AC9</item>
+        <item>3108002AC9</item>
+        <item>310240CC01</item>
+        <item>310240BA02</item>
+        <item>310240A700</item>
+        <item>3102606230</item>
+        <item>3102406430</item>
+        <item>3102406432</item>
+        <item>3102406438</item>
+        <item>3102406440</item>
+        <item>3102406442</item>
+        <item>3102606912</item>
+        <item>3102406912</item>
+        <item>3102606911</item>
+        <item>3102406911</item>
+        <item>3102608135</item>
+        <item>3102408135</item>
+        <item>3102606925</item>
+        <item>3102406925</item>
+        <item>3102602AC9</item>
+        <item>3102402AC9</item>
+        <item>3102606921</item>
+        <item>3102406921</item>
+        <item>3102606916</item>
+        <item>3102406916</item>
+        <item>3102606907</item>
+        <item>3102406907</item>
+        <item>310260FFFF</item>
+        <item>310240FFFF</item>
+        <item>3102606957</item>
+        <item>3102406957</item>
+        <item>3102606914</item>
+        <item>3102406914</item>
+        <item>3102609136</item>
+        <item>3102409136</item>
+        <item>3102606C79</item>
+        <item>3102406C79</item>
+        <item>3102606910</item>
+        <item>3102406910</item>
+        <item>3102607100</item>
+        <item>3102407100</item>
+        <item>3102606919</item>
+        <item>3102406919</item>
+        <item>3102606923</item>
+        <item>3102406923</item>
+        <item>3102406907</item>
+        <item>310260703</item>
+        <item>310240703</item>
+        <item>310260170</item>
+        <item>310240170</item>
+        <item>310260320</item>
+        <item>310240326</item>
+        <item>310260902</item>
+        <item>310240902</item>
+        <item>3102607531</item>
+        <item>3102407531</item>
+        <item>310260690</item>
+        <item>310240690</item>
+        <item>310260143</item>
+        <item>310240143</item>
+        <item>310260586</item>
+        <item>310240586</item>
+        <item>310260900</item>
+        <item>310240900</item>
+        <item>3102606972</item>
+        <item>3102406972</item>
+        <item>3102606913</item>
+        <item>3102406913</item>
+        <item>31026069</item>
+        <item>31024069</item>
+        <item>310260056</item>
+        <item>310240056</item>
+        <item>310260134</item>
+        <item>310240134</item>
+        <item>3102606918</item>
+        <item>3102406918</item>
+        <item>3102606922</item>
+        <item>3102406922</item>
+        <item>3102606941</item>
+        <item>3102406941</item>
+        <item>3102606132</item>
+        <item>3102406132</item>
+        <item>310260354D</item>
+        <item>310240354D</item>
+        <item>310260364D</item>
+        <item>310240364D</item>
+        <item>3102604153</item>
+        <item>3102404153</item>
+        <item>3102607601</item>
+        <item>3102407601</item>
+        <item>3102604155</item>
+        <item>3102404155</item>
+        <item>3102606903</item>
+        <item>3102406903</item>
+        <item>3102606917</item>
+        <item>3102406917</item>
+    </string-array>
+    <array name="config_appToWebFirstRunPromptExemptPackages" />
+    <array name="config_appsSupportMultiInstancesSplit" />
+    <integer-array name="config_cameraLaunchGestureVibePattern">
+        <item>0</item>
+        <item>400</item>
+    </integer-array>
+    <string-array name="config_chargingUIExcludedPackages">
+        <item>com.motorola.camera3</item>
+        <item>com.motorola.camera5</item>
+    </string-array>
+    <array name="config_collapsed_statusbar_icon_blocklist">
+        <item>@android:string/use_a_different_app</item>
+        <item>@android:string/usb_apm_usb_plugged_in_when_locked_notification_app_title</item>
+    </array>
+    <array name="config_communalWidgetAllowlist" />
+    <array name="config_controlsPreferredPackages" />
+    <integer-array name="config_designedWiredSuperPowerWatt">
+        <item>60</item>
+        <item>68</item>
+        <item>80</item>
+        <item>90</item>
+        <item>125</item>
+    </integer-array>
+    <integer-array name="config_designedWirelessSuperPowerWatt">
+        <item>30</item>
+        <item>50</item>
+    </integer-array>
+    <integer-array name="config_doze_brightness_sensor_to_brightness">
+        <item>-1</item>
+        <item>2</item>
+        <item>5</item>
+        <item>27</item>
+        <item>28</item>
+    </integer-array>
+    <integer-array name="config_doze_brightness_sensor_to_scrim_opacity">
+        <item>-1</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+    </integer-array>
+    <integer-array name="config_doze_brightness_sensor_to_wallpaper_scrim_opacity">
+        <item>-1</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+        <item>0</item>
+    </integer-array>
+    <array name="config_face_acquire_device_entry_ignorelist" />
+    <array name="config_face_auth_props" />
+    <integer-array name="config_face_auth_wake_up_triggers">
+        <item>1</item>
+        <item>4</item>
+        <item>6</item>
+        <item>7</item>
+        <item>9</item>
+        <item>12</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+    </integer-array>
+    <array name="config_face_help_msgs_defer_until_timeout" />
+    <integer-array name="config_face_help_msgs_ignore">
+        <item>20</item>
+        <item>23</item>
+        <item>24</item>
+    </integer-array>
+    <integer-array name="config_face_help_msgs_when_fingerprint_enrolled">
+        <item>3</item>
+        <item>10</item>
+        <item>25</item>
+        <item>26</item>
+    </integer-array>
+    <integer-array name="config_face_help_msgs_when_fingerprint_enrolled_unfolded">
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>25</item>
+        <item>26</item>
+    </integer-array>
+    <array name="config_fingerprint_listen_on_occluding_activity_packages" />
+    <string-array name="config_force_screenshot_sound_carriers">
+        <item>retjp</item>
+        <item>retkr</item>
+        <item>docomo</item>
+        <item>softbank</item>
+        <item>ymobile</item>
+        <item>rakuten</item>
+        <item>kddi</item>
+        <item>lguplus</item>
+    </string-array>
+    <array name="config_inner_face_auth_props" />
+    <string-array name="config_keyguardQuickAffordanceDefaults">
+        <item>bottom_start:home</item>
+        <item>bottom_end:wallet</item>
+    </string-array>
+    <string-array name="config_keyguardQuickAffordanceSlots">
+        <item>bottom_start:1</item>
+        <item>bottom_end:1</item>
+    </string-array>
+    <string-array name="config_motoSpacesFeatures">
+        <item>moto_space_enabled;com.motorola.spaces;com.motorola.spaces.provider;com.motorola.permission.READ_SPACES_PROVIDER;custom(com.motorola.spaces/.presentation.tile.SpacesTileService);family</item>
+        <item>moto_om_enabled;com.motorola.om;com.motorola.om.provider;com.motorola.permission.READ_MOTO_OM_PROVIDER;custom(com.motorola.om/.presentation.tile.OmTileService);om</item>
+    </string-array>
+    <integer-array name="config_notification_snooze_times">
+        <item>15</item>
+        <item>30</item>
+        <item>60</item>
+        <item>120</item>
+    </integer-array>
+    <array name="config_override_carrier_5g_plus">
+        <item>@array/carrier_2032_5g_plus</item>
+    </array>
+    <string-array name="config_pluginAllowlist">
+        <item>com.android.systemui</item>
+        <item>com.android.systemui.plugin.globalactions.wallet</item>
+    </string-array>
+    <string-array name="config_predefined_pluginWaivePriorityList">
+        <item>com.motorola.personalize</item>
+        <item>com.motorola.smartfeed</item>
+        <item>com.glance.ailockscreen</item>
+    </string-array>
+    <string-array name="config_predefined_pluginWhitelist">
+        <item>com.motorola.deviceguard:platform</item>
+        <item>com.motorola.cn.smartservice:4F9F19228947355CC45B39D22B5780F0D0480DB7:dev</item>
+        <item>com.motorola.timeweatherwidget:4F9F19228947355CC45B39D22B5780F0D0480DB7:dev</item>
+        <item>com.motorola.cn.calendar:4F9F19228947355CC45B39D22B5780F0D0480DB7:dev</item>
+        <item>com.motorola.clockface:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.audiorecorder:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.stylus:4F9F19228947355CC45B39D22B5780F0D0480DB7:dev</item>
+        <item>com.motorola.stylus:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.cn.deskclock:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.partner.music:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.clitimer:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.personalize:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.health:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.cn.searchintelligence:4F9F19228947355CC45B39D22B5780F0D0480DB7:dev</item>
+        <item>com.motorola.cn.smartscene:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.watch:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.cn.ecarmanager:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.cn.smartplugins:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.smartfeed:E6AA5F154E4A8CF633C90D6F55F377756136112B:dev</item>
+        <item>com.motorola.cn.smartservice:D670D099A3A6E657BA839DCE0746FE1A31F4547E:prod</item>
+        <item>com.motorola.timeweatherwidget:D670D099A3A6E657BA839DCE0746FE1A31F4547E:prod</item>
+        <item>com.motorola.cn.calendar:D670D099A3A6E657BA839DCE0746FE1A31F4547E:prod</item>
+        <item>com.motorola.clockface:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.audiorecorder:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.stylus:D670D099A3A6E657BA839DCE0746FE1A31F4547E:prod</item>
+        <item>com.motorola.stylus:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.cn.deskclock:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.partner.music:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.clitimer:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.personalize:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.health:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.cn.searchintelligence:D670D099A3A6E657BA839DCE0746FE1A31F4547E:prod</item>
+        <item>com.motorola.cn.smartscene:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.watch:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.cn.ecarmanager:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.cn.smartplugins:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.smartfeed:39A2CA57E3915EAD0E335481A30E2C2E52409BA8:prod</item>
+        <item>com.motorola.plugin.sample.weatherview:4F9F19228947355CC45B39D22B5780F0D0480DB7</item>
+        <item>com.motorola.plugin.sample.invalid:4F9F19228947355CC45B39D22B5780F0D0480DB7</item>
+        <item>com.motorola.plugin.sample.demo:4F9F19228947355CC45B39D22B5780F0D0480DB7</item>
+        <item>com.glance.ailockscreen:739E9521F7E6929477DD303A84C6E086D1383B17</item>
+    </string-array>
+    <string-array name="config_quickSettingsAutoAdd">
+        <item>accessibility_font_scaling_has_been_changed:font_scaling</item>
+        <item>accessibility_force_invert_color_enabled:dark</item>
+    </string-array>
+    <array name="config_quickSettingsHearingDevicesRelatedToolIcon" />
+    <array name="config_quickSettingsHearingDevicesRelatedToolName" />
+    <string-array name="config_quickSettings_package_tile">
+        <item>com.microsoft.appmanager:custom(com.microsoft.appmanager/.acintegration.ux.ShareEntryActivityImage):6:1</item>
+        <item>com.motorola.attvowifi:custom(com.motorola.attvowifi/.ui.WfcTileService):1:1</item>
+        <item>com.motorola.attvowifi:custom(com.motorola.attvowifi/.ui.WfcSecondTileService):1:1</item>
+        <item>com.motorola.carriersettingsext:custom(com.motorola.carriersettingsext/.wfc.WfcTileService):8:1</item>
+        <item>com.motorola.carriersettingsext:custom(com.motorola.carriersettingsext/.wfc.WfcSecondTileService):8:1</item>
+        <item>com.motorola.carriersettingsext:custom(com.motorola.carriersettingsext/.wfc.emara.tile.service.WFCFirstTileService):-1:1</item>
+        <item>com.motorola.carriersettingsext:custom(com.motorola.carriersettingsext/.wfc.emara.tile.service.WFCSecondTileService):-1:1</item>
+        <item>com.motorola.coresettingsext:custom(com.motorola.coresettingsext/.callingmode.CallingModeTileService):0:0</item>
+        <item>com.microsoft.appmanager:custom(com.microsoft.appmanager/.acintegration.ux.ACTileService):6:1</item>
+        <item>com.motorola.motoalexa:custom(com.motorola.motoalexa/com.amazon.alexa.handsfree.settings.quicksettings.AlexaQuickSettingService):7:1</item>
+    </string-array>
+    <array name="config_roundedCornerBottomDrawableArray">
+        <item>@drawable/rounded_corner_bottom</item>
+        <item>@drawable/rounded_corner_bottom_secondary</item>
+    </array>
+    <array name="config_roundedCornerTopDrawableArray">
+        <item>@drawable/rounded_corner_top</item>
+        <item>@drawable/rounded_corner_top_secondary</item>
+    </array>
+    <array name="config_showDecimalForWirelessSuperPowerWatt">
+        <item>true</item>
+        <item>true</item>
+    </array>
+    <array name="config_statusBarIconsToExclude">
+        <item>@android:string/usb_mtp_notification_title</item>
+        <item>@android:string/usb_authorization_notify_on_screenlock_message</item>
+    </array>
+    <string-array name="config_systemUIServiceComponentsPerUser">
+        <item>com.android.systemui.util.NotificationChannels</item>
+    </string-array>
+    <array name="config_useActivityLogoForBiometricPrompt" />
+    <array name="desktop_windowing_app_to_web_education_allowlist_apps" />
+    <array name="doze_brightness_sensor_name_posture_mapping" />
+    <integer-array name="doze_single_tap_uses_prox_posture_mapping">
+        <item>1</item>
+        <item>1</item>
+        <item>1</item>
+        <item>1</item>
+    </integer-array>
+    <string-array name="dynamic_icon_calendar_component_list">
+        <item>com.google.android.calendar/com.android.calendar.AllInOneActivity</item>
+        <item>com.zui.calendar/com.zui.calendar.AllInOneActivity</item>
+        <item>com.motorola.cn.calendar/com.motorola.cn.calendar.AllInOneActivity</item>
+    </string-array>
+    <string-array name="dynamic_icon_clock_component_list">
+        <item>com.google.android.deskclock/com.android.deskclock.DeskClock</item>
+        <item>com.zui.deskclock/com.zui.deskclock.DeskClock</item>
+        <item>com.motorola.cn.deskclock/com.motorola.cn.deskclock.DeskClock</item>
+    </string-array>
+    <string-array name="dynamic_icon_component_list">
+        <item>com.motorola.commandcenter/.</item>
+    </string-array>
+    <string-array name="entryvalues_font_size">
+        <item>0.85</item>
+        <item>1.0</item>
+        <item>1.15</item>
+        <item>1.30</item>
+        <item>1.50</item>
+        <item>1.80</item>
+        <item>2.0</item>
+    </string-array>
+    <string-array name="hearing_device_input_routing_options">
+        <item>Hearing aid microphone</item>
+        <item>"This phone's microphone"</item>
+    </string-array>
+    <array name="hsu_allow_list_qs_tiles" />
+    <string-array name="kddi_cids">
+        <item>1581</item>
+        <item>2110</item>
+        <item>2514</item>
+    </string-array>
+    <string-array name="lac_array">
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>21</item>
+        <item>22</item>
+        <item>24</item>
+        <item>27</item>
+        <item>28</item>
+        <item>31</item>
+        <item>32</item>
+        <item>33</item>
+        <item>34</item>
+        <item>35</item>
+        <item>37</item>
+        <item>38</item>
+        <item>41</item>
+        <item>42</item>
+        <item>43</item>
+        <item>44</item>
+        <item>45</item>
+        <item>46</item>
+        <item>47</item>
+        <item>48</item>
+        <item>49</item>
+        <item>51</item>
+        <item>53</item>
+        <item>54</item>
+        <item>55</item>
+        <item>61</item>
+        <item>62</item>
+        <item>63</item>
+        <item>64</item>
+        <item>65</item>
+        <item>66</item>
+        <item>67</item>
+        <item>68</item>
+        <item>69</item>
+        <item>71</item>
+        <item>73</item>
+        <item>74</item>
+        <item>75</item>
+        <item>77</item>
+        <item>79</item>
+        <item>81</item>
+        <item>82</item>
+        <item>83</item>
+        <item>84</item>
+        <item>85</item>
+        <item>86</item>
+        <item>87</item>
+        <item>88</item>
+        <item>89</item>
+        <item>91</item>
+        <item>92</item>
+        <item>93</item>
+        <item>94</item>
+        <item>95</item>
+        <item>96</item>
+        <item>97</item>
+        <item>98</item>
+        <item>99</item>
+    </string-array>
+    <string-array name="lockscreen_num_pad_klondike">
+        <item>+</item>
+        <item></item>
+        <item>ABC</item>
+        <item>DEF</item>
+        <item>GHI</item>
+        <item>JKL</item>
+        <item>MNO</item>
+        <item>PQRS</item>
+        <item>TUV</item>
+        <item>WXYZ</item>
+    </string-array>
+    <string-array name="long_trace_duration_names">
+        <item>@string/ten_minutes</item>
+        <item>@string/thirty_minutes</item>
+        <item>@string/one_hour</item>
+        <item>@string/eight_hours</item>
+        <item>@string/twelve_hours</item>
+        <item>@string/twentyfour_hours</item>
+    </string-array>
+    <string-array name="long_trace_duration_values">
+        <item>10</item>
+        <item>@string/default_long_trace_duration</item>
+        <item>60</item>
+        <item>480</item>
+        <item>720</item>
+        <item>1440</item>
+    </string-array>
+    <string-array name="long_trace_size_names">
+        <item>@string/two_hundred_mb</item>
+        <item>@string/one_gb</item>
+        <item>@string/five_gb</item>
+        <item>@string/ten_gb</item>
+        <item>@string/twenty_gb</item>
+    </string-array>
+    <string-array name="long_trace_size_values">
+        <item>200</item>
+        <item>1024</item>
+        <item>5120</item>
+        <item>@string/default_long_trace_size</item>
+        <item>20480</item>
+    </string-array>
+    <string-array name="moto_live_content_type_description">
+        <item>@string/zz_moto_media_live_content_description</item>
+        <item>@string/zz_moto_flashlight_live_content_description</item>
+        <item>@string/screenrecord_title</item>
+        <item>@string/zz_moto_call_live_content_description</item>
+    </string-array>
+    <array name="moto_live_content_type_icon">
+        <item>@drawable/zz_moto_ic_chip_media_icon</item>
+        <item>@drawable/zz_moto_flashlight_live_content</item>
+        <item>@drawable/ic_screenrecord</item>
+        <item>@drawable/ic_call</item>
+    </array>
+    <string-array name="nav_bar_button_values">
+        <item>clipboard</item>
+        <item>key</item>
+        <item>menu_ime</item>
+        <item>space</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>Clipboard</item>
+        <item>Keycode</item>
+        <item>Rotate confirm, keyboard switcher</item>
+        <item>None</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Normal</item>
+        <item>Compact</item>
+        <item>Left-leaning</item>
+        <item>Right-leaning</item>
+    </string-array>
+    <string-array name="nav_bar_layouts_values">
+        <item>default</item>
+        <item>left;back,home,recent;right</item>
+        <item>left,back,home,recent,right;space;space</item>
+        <item>space;space;left,back,home,recent,right</item>
+    </string-array>
+    <string-array name="plmn_ids">
+        <item>72402</item>
+        <item>72403</item>
+        <item>72404</item>
+        <item>72405</item>
+        <item>72406</item>
+        <item>72407</item>
+        <item>72408</item>
+        <item>72410</item>
+        <item>72411</item>
+        <item>72415</item>
+        <item>72416</item>
+        <item>72423</item>
+        <item>72424</item>
+        <item>72431</item>
+        <item>72432</item>
+        <item>72433</item>
+        <item>72434</item>
+        <item>72437</item>
+        <item>72439</item>
+        <item>72400</item>
+    </string-array>
+    <array name="proximity_sensor_posture_mapping" />
+    <array name="proximity_sensor_secondary_posture_mapping" />
+    <string-array name="quick_settings_large_tiles_default_split">
+        <item>wifi</item>
+        <item>bt</item>
+        <item>cell</item>
+        <item>cast</item>
+        <item>dnd</item>
+        <item>wallet</item>
+    </string-array>
+    <array name="rainbow_colors">
+        <item>#ff5692e2</item>
+        <item>#ff9680f1</item>
+        <item>#ffd763d6</item>
+        <item>#fff45d6c</item>
+        <item>#ffef7f49</item>
+    </array>
+    <array name="screen_record_color_palette">
+        <item>#ff8e3e92</item>
+        <item>#ff232d67</item>
+        <item>#fff55e57</item>
+        <item>#ff4e8ff8</item>
+        <item>#ff1aa64a</item>
+        <item>#ffd37b00</item>
+    </array>
+    <string-array name="services_always_show_magnification_settings">
+        <item>com.android.switchaccess.SwitchAccessService</item>
+        <item>com.google.android.apps.accessibility.voiceaccess.JustSpeakService</item>
+    </string-array>
+    <string-array name="state_array">
+        <item>SP</item>
+        <item>SP</item>
+        <item>SP</item>
+        <item>SP</item>
+        <item>SP</item>
+        <item>SP</item>
+        <item>SP</item>
+        <item>SP</item>
+        <item>SP</item>
+        <item>RJ</item>
+        <item>RJ</item>
+        <item>RJ</item>
+        <item>ES</item>
+        <item>ES</item>
+        <item>MG</item>
+        <item>MG</item>
+        <item>MG</item>
+        <item>MG</item>
+        <item>MG</item>
+        <item>MG</item>
+        <item>MG</item>
+        <item>PR</item>
+        <item>PR</item>
+        <item>PR</item>
+        <item>PR</item>
+        <item>PR</item>
+        <item>PR</item>
+        <item>SC</item>
+        <item>SC</item>
+        <item>SC</item>
+        <item>RS</item>
+        <item>RS</item>
+        <item>RS</item>
+        <item>RS</item>
+        <item>DF</item>
+        <item>GO</item>
+        <item>TO</item>
+        <item>GO</item>
+        <item>MT</item>
+        <item>MT</item>
+        <item>MS</item>
+        <item>AC</item>
+        <item>RO</item>
+        <item>BA</item>
+        <item>BA</item>
+        <item>BA</item>
+        <item>BA</item>
+        <item>BA</item>
+        <item>SE</item>
+        <item>PE</item>
+        <item>AL</item>
+        <item>PB</item>
+        <item>RN</item>
+        <item>CE</item>
+        <item>PI</item>
+        <item>PE</item>
+        <item>CE</item>
+        <item>PI</item>
+        <item>PA</item>
+        <item>AM</item>
+        <item>PA</item>
+        <item>PA</item>
+        <item>RR</item>
+        <item>AP</item>
+        <item>AM</item>
+        <item>MA</item>
+        <item>MA</item>
+    </string-array>
+    <string-array name="stylus_apps">
+        <item>com.motorola.stylus</item>
+        <item>com.motorola.handwriting</item>
+    </string-array>
+    <integer-array name="taboola_default_first_onboarding_days">
+        <item>10</item>
+        <item>30</item>
+        <item>60</item>
+    </integer-array>
+    <integer-array name="taboola_default_re_engagement_days">
+        <item>10</item>
+        <item>30</item>
+        <item>60</item>
+    </integer-array>
+    <integer-array name="taboola_default_re_onboarding_days">
+        <item>20</item>
+        <item>45</item>
+    </integer-array>
+    <string-array name="tile_states_airplane">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_alarm">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_battery">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_bt">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_cameratoggle">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_cast">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_cell">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_color_correction">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_controls">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_dark">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_default">
+        <item>@string/tile_unavailable</item>
+        <item>@string/switch_bar_off</item>
+        <item>@string/switch_bar_on</item>
+    </string-array>
+    <string-array name="tile_states_desktopeffects">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_dnd">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_flashlight">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_font_scaling">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_hearing_devices">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_hotspot">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_internet">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_inversion">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_location">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_mictoggle">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_modes_dnd">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_night">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_notes">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_onehanded">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_qr_code_scanner">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_record_issue">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_reduce_brightness">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_reverse">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_rotation">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_saver">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_screenrecord">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_wallet">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_wifi">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <string-array name="tile_states_work">
+        <item>Unavailable</item>
+        <item>Off</item>
+        <item>On</item>
+    </string-array>
+    <array name="updated_bouncer_pin_shapes">
+        <item>@drawable/bouncer_shape_1</item>
+        <item>@drawable/bouncer_shape_2</item>
+        <item>@drawable/bouncer_shape_3</item>
+        <item>@drawable/bouncer_shape_4</item>
+        <item>@drawable/bouncer_shape_5</item>
+        <item>@drawable/bouncer_shape_6</item>
+    </array>
+    <string-array name="wifitrackerlib_wifi_status">
+        <item></item>
+        <item>Scanning…</item>
+        <item>Connecting…</item>
+        <item>Authenticating…</item>
+        <item>Obtaining IP address…</item>
+        <item>Connected</item>
+        <item>Suspended</item>
+        <item>Disconnecting…</item>
+        <item>Disconnected</item>
+        <item>Unsuccessful</item>
+        <item>Blocked</item>
+        <item>Temporarily avoiding poor connection</item>
+    </string-array>
+    <integer-array name="wireless_charging_decimal_timer">
+        <item>222</item>
+        <item>282</item>
+        <item>282</item>
+        <item>282</item>
+        <item>422</item>
+        <item>282</item>
+        <item>422</item>
+        <item>282</item>
+        <item>422</item>
+        <item>422</item>
+    </integer-array>
+    <string-array name="zz_moto_assurance_sub_imsis_and_gid1">
+        <item>3102401A53</item>
+        <item>3102601A53</item>
+        <item>3101601A53</item>
+        <item>3102001A53</item>
+        <item>3102101A53</item>
+        <item>3102201A53</item>
+        <item>3102301A53</item>
+        <item>3102501A53</item>
+        <item>3102701A53</item>
+        <item>3104901A53</item>
+        <item>3106601A53</item>
+        <item>3108001A53</item>
+        <item>001011A53</item>
+    </string-array>
+    <string-array name="zz_moto_boost_blue_sub_imsis_and_gid1">
+        <item>3104103430</item>
+        <item>3104103432</item>
+        <item>3104103434</item>
+        <item>3104103436</item>
+    </string-array>
+    <string-array name="zz_moto_boost_magenta_sub_imsis_and_gid1">
+        <item>3102406430</item>
+        <item>3102406432</item>
+    </string-array>
+    <string-array name="zz_moto_boost_red_sub_imsis_and_gid1">
+        <item>3133406332</item>
+        <item>3133406336</item>
+        <item>3133407330</item>
+        <item>3133406630</item>
+        <item>3133406538</item>
+        <item>3133406530</item>
+        <item>3133406532</item>
+    </string-array>
+    <string-array name="zz_moto_boost_sub_imsis_and_gid1">
+        <item>3102406230</item>
+        <item>3102406432</item>
+        <item>3104103432</item>
+        <item>3133406332</item>
+        <item>208096332</item>
+        <item>3022206332</item>
+    </string-array>
+    <string-array name="zz_moto_firstnet_mccmnc">
+        <item>312670</item>
+        <item>313100</item>
+        <item>313130</item>
+        <item>313140</item>
+    </string-array>
+    <string-array name="zz_moto_metro_sub_imsis_and_gid1">
+        <item>3102606D38</item>
+        <item>3102406D38</item>
+        <item>3101606D38</item>
+        <item>3102006D38</item>
+        <item>3102106D38</item>
+        <item>3102206D38</item>
+        <item>3102306D38</item>
+        <item>3102506D38</item>
+        <item>3102706D38</item>
+        <item>3104906D38</item>
+        <item>3106606D38</item>
+        <item>3108006D38</item>
+        <item>001016D38</item>
+    </string-array>
+    <string-array name="zz_moto_not_stacked_signal_bar_carrier">
+        <item>vzw</item>
+        <item>vzwpre</item>
+        <item>tracfone</item>
+    </string-array>
+    <string-array name="zz_moto_sprint_sub_imsis">
+        <item>310000</item>
+        <item>310120</item>
+        <item>312530</item>
+        <item>311870</item>
+        <item>311490</item>
+        <item>311490</item>
+        <item>311230</item>
+        <item>310470</item>
+        <item>312420</item>
+        <item>312570</item>
+        <item>310130</item>
+        <item>312720</item>
+        <item>311910</item>
+        <item>311450</item>
+        <item>311670</item>
+        <item>310580</item>
+    </string-array>
+    <string-array name="zz_moto_tmo_sub_imsis">
+        <item>310310</item>
+        <item>310200</item>
+        <item>310210</item>
+        <item>310220</item>
+        <item>310230</item>
+        <item>310250</item>
+        <item>310270</item>
+        <item>310490</item>
+        <item>310660</item>
+        <item>310800</item>
+    </string-array>
+    <string-array name="zz_moto_tmo_sub_imsis_and_gid1">
+        <item>310260544D</item>
+        <item>310240544D</item>
+        <item>310160544D</item>
+        <item>310200544D</item>
+        <item>310210544D</item>
+        <item>310220544D</item>
+        <item>310230544D</item>
+        <item>310250544D</item>
+        <item>310270544D</item>
+        <item>310490544D</item>
+        <item>310660544D</item>
+        <item>310800544D</item>
+        <item>00101544D</item>
+    </string-array>
+    <string-array name="zz_moto_wireless_charging_tip_ro_carrier">
+        <item>reteu</item>
+        <item>reteu2</item>
+        <item>retgb</item>
+        <item>o2gb</item>
+        <item>o2de</item>
+        <item>bouyfr</item>
+        <item>eegb</item>
+        <item>tescogb</item>
+        <item>yoigo</item>
+        <item>retapac</item>
+        <item>retmea</item>
+        <item>vfeu</item>
+        <item>3gb</item>
+        <item>tescoie</item>
+        <item>3ie</item>
+        <item>timit</item>
+        <item>retma</item>
+        <item>windit</item>
+        <item>telhu</item>
+        <item>oraeu</item>
+        <item>dteu</item>
+        <item>teleu</item>
+        <item>pluspl</item>
+        <item>tefes</item>
+        <item>altice</item>
+        <item>vipeu</item>
+        <item>veoneu</item>
+        <item>openeu</item>
+        <item>demogb</item>
+        <item>retdemo</item>
+    </string-array>
+</resources>

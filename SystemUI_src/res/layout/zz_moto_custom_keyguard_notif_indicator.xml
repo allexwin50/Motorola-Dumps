@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.lockscreen.NotifIconContainerHostView
+    android:id="@id/custom_notification_icon_container_host"
+    android:visibility="invisible"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:layout_width="0.0dip"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="@dimen/notification_side_paddings_single"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.motorola.systemui.lockscreen.NotifIconContainerView
+        android:layout_gravity="center_vertical"
+        android:id="@id/custom_notification_indicator"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+    <com.android.systemui.statusbar.notification.row.FooterViewButton
+        android:ellipsize="marquee"
+        android:gravity="center"
+        android:layout_gravity="right"
+        android:id="@id/custom_notification_clear_all"
+        android:background="@drawable/zz_moto_custom_keyguard_btn_background"
+        android:visibility="invisible"
+        android:layout_width="@dimen/custom_keyguard_footer_button_width"
+        android:layout_height="fill_parent"
+        android:text="@string/clear_all_notifications_text"
+        android:singleLine="true"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:contentDescription="@string/accessibility_clear_all" />
+    <com.android.systemui.statusbar.notification.row.FooterViewButton
+        android:textAppearance="@style/TextAppearance.CustomKeyguard"
+        android:ellipsize="marquee"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@id/custom_notification_close_chip"
+        android:background="@drawable/zz_moto_custom_keyguard_btn_background"
+        android:visibility="invisible"
+        android:layout_width="@dimen/custom_keyguard_footer_button_width"
+        android:layout_height="fill_parent"
+        android:text="@string/zz_moto_custom_keyguard_close_notification"
+        android:singleLine="true"
+        android:marqueeRepeatLimit="marquee_forever"
+        android:contentDescription="@string/zz_moto_custom_keyguard_close_notification" />
+</com.motorola.systemui.lockscreen.NotifIconContainerHostView>

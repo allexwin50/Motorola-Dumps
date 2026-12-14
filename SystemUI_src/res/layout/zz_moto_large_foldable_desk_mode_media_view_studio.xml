@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.largefoldable.deskmode.view.LargeFoldMediaViewStudio
+    android:id="@id/main"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout
+        android:id="@id/runtime_shade_layout"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.7">
+        <ImageView
+            android:id="@id/album_cover"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:scaleType="centerCrop"
+            android:adjustViewBounds="true" />
+    </FrameLayout>
+    <com.motorola.systemui.largefoldable.deskmode.view.GradientTransparentImageView
+        android:id="@id/album_blur_bg"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:scaleType="centerCrop"
+        android:adjustViewBounds="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.5" />
+    <Space
+        android:id="@id/ref_point"
+        android:layout_width="0.0dip"
+        android:layout_height="0.0dip"
+        android:layout_marginTop="@dimen/large_fold_media_ref_point_marginTop"
+        android:layout_marginStart="@dimen/large_fold_media_ref_point_marginStart"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.motorola.systemui.largefoldable.deskmode.view.LargeFoldableDeskModeBatteryView
+        android:id="@id/battery"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="@id/ref_point"
+        app:layout_constraintTop_toTopOf="@id/ref_point"
+        app:textAppearance="@style/LargeFoldMediaCommonText.Battery" />
+    <TextClock
+        android:id="@id/clock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/large_fold_media_clock_marginStart"
+        app:layout_constraintBottom_toBottomOf="@id/battery"
+        app:layout_constraintStart_toEndOf="@id/battery"
+        app:layout_constraintTop_toTopOf="@id/battery"
+        style="@style/LargeFoldMediaCommonText.MediaClock" />
+    <TextView
+        android:id="@id/song_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/large_fold_media_song_name_marginTop"
+        android:maxWidth="@dimen/large_fold_media_song_name_max_width"
+        app:layout_constraintStart_toStartOf="@id/ref_point"
+        app:layout_constraintTop_toBottomOf="@id/battery"
+        style="@style/LargeFoldMediaCommonText.SongName" />
+    <TextView
+        android:id="@id/artist"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/large_fold_media_artist_marginTop"
+        android:maxWidth="@dimen/large_fold_media_artist_max_width"
+        app:layout_constraintStart_toStartOf="@id/ref_point"
+        app:layout_constraintTop_toBottomOf="@id/song_name"
+        style="@style/LargeFoldMediaCommonText.Artist" />
+    <SeekBar
+        android:id="@id/media_seekbar"
+        android:layout_width="@dimen/large_fold_media_seekbar_width"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/large_fold_media_seekbar_marginTop"
+        app:layout_constraintStart_toStartOf="@id/ref_point"
+        app:layout_constraintTop_toBottomOf="@id/artist"
+        style="@style/LargeFoldMediaSeekbar" />
+    <TextView
+        android:id="@id/media_elapsed_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/large_fold_media_elapsed_time_marginTop"
+        app:layout_constraintStart_toStartOf="@id/media_seekbar"
+        app:layout_constraintTop_toBottomOf="@id/media_seekbar"
+        style="@style/LargeFoldMediaCommonText.Duration" />
+    <TextView
+        android:id="@id/media_total_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/large_fold_media_total_time_marginTop"
+        app:layout_constraintEnd_toEndOf="@id/media_seekbar"
+        app:layout_constraintTop_toBottomOf="@id/media_seekbar"
+        style="@style/LargeFoldMediaCommonText.Duration" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/actions_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/large_fold_media_actions_marginTop"
+        app:layout_constraintEnd_toEndOf="@id/media_seekbar"
+        app:layout_constraintStart_toStartOf="@id/media_seekbar"
+        app:layout_constraintTop_toBottomOf="@id/media_seekbar">
+        <ImageButton
+            android:id="@id/action0"
+            style="@style/LargeFoldMediaAction" />
+        <ImageButton
+            android:id="@id/action1"
+            style="@style/LargeFoldMediaAction" />
+        <ImageButton
+            android:id="@id/action2"
+            style="@style/LargeFoldMediaAction" />
+        <ImageButton
+            android:id="@id/action3"
+            style="@style/LargeFoldMediaAction" />
+        <ImageButton
+            android:id="@id/action4"
+            style="@style/LargeFoldMediaAction" />
+    </LinearLayout>
+</com.motorola.systemui.largefoldable.deskmode.view.LargeFoldMediaViewStudio>

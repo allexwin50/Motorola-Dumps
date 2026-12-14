@@ -1,0 +1,56 @@
+{
+  "personalize_change_theme": {
+    "disable": false,
+    "version": "1.0",
+    "versionCode": 1,
+    "category": "MotoSystemSettingsControl",
+    "includeFeatures": "PRC",
+    "tag": "personalize_change_theme",
+    "name": "Open theme settings",
+    "nameLangs": {
+      "zh": "打开主题设置"
+    },
+    "description": "Open system theme settings page to allow users to browse and apply themes.",
+    "descriptionLangs": {
+      "zh": "打开系统主题设置页面，允许用户浏览和应用主题。"
+    },
+    "example": "Open the theme settings\nChange the theme style",
+    "exampleLangs": {
+      "zh": "打开主题设置\n更改主题风格"
+    },
+    "resource": {
+      "iconResName": "ic_personalize",
+      "titleResName": "personalize_action_title_open_themes_settings",
+      "subTitleResName": "personalize_action_sub_title_open_themes_settings"
+    },
+    "metadata": {
+    }
+  },
+  "personalize_change_font": {
+    "disable": false,
+    "version": "1.0",
+    "versionCode": 1,
+    "category": "MotoSystemSettingsControl",
+    "includeFeatures": "PRC",
+    "tag": "personalize_change_font",
+    "name": "Open font settings",
+    "nameLangs": {
+      "zh": "打开字体设置"
+    },
+    "description": "Open system font settings page to allow users to choose and change fonts.",
+    "descriptionLangs": {
+      "zh": "打开系统字体设置页面，允许用户选择和更改字体。"
+    },
+    "example": "Open the font settings\nChange the font style",
+    "exampleLangs": {
+      "zh": "打开字体设置\n更改字体风格"
+    },
+    "resource": {
+      "iconResName": "ic_personalize",
+      "titleResName": "personalize_action_title_open_font_settings",
+      "subTitleResName": "personalize_action_sub_title_open_font_settings"
+    },
+    "metadata": {
+    }
+  }
+}

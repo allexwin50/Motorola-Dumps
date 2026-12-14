@@ -1,0 +1,15 @@
+.class public final Landroidx/lifecycle/runtime/R$id;
+.super Ljava/lang/Object;
+.source "R.java"
+
+
+# static fields
+.field public static view_tree_lifecycle_owner:I = 0x7f090459
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method

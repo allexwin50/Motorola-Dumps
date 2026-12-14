@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="@dimen/zz_moto_global_freeform_menu_icon_size"
+    android:width="@dimen/zz_moto_global_freeform_menu_icon_size"
+    android:viewportWidth="24.0"
+    android:viewportHeight="24.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/zz_moto_global_freeform_menu_btn_color"
+        android:pathData="M13 6.99951H17V10.9995H19V6.99951C19 5.89494 18.1046 4.99951 17 4.99951H13V6.99951Z" />
+    <path
+        android:fillColor="@color/zz_moto_global_freeform_menu_btn_color"
+        android:pathData="M11 16.9995H7L7 12.9995H5V16.9995C5 18.1041 5.89543 18.9995 7 18.9995H11V16.9995Z" />
+</vector>

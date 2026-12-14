@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="18.0dip"
+    android:width="18.0dip"
+    android:viewportWidth="18.0"
+    android:viewportHeight="18.0"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <path
+        android:fillColor="@drawable/$taskbar_allapp_button__0"
+        android:pathData="M5.5,10C6.881,10 8,11.119 8,12.5V15.5C8,16.881 6.881,18 5.5,18H2.5C1.119,18 0,16.881 0,15.5V12.5C0,11.119 1.119,10 2.5,10H5.5ZM15.5,10C16.881,10 18,11.119 18,12.5V15.5C18,16.881 16.881,18 15.5,18H12.5C11.119,18 10,16.881 10,15.5V12.5C10,11.119 11.119,10 12.5,10H15.5ZM5.5,0C6.881,0 8,1.119 8,2.5V5.5C8,6.881 6.881,8 5.5,8H2.5C1.119,8 0,6.881 0,5.5V2.5C0,1.119 1.119,0 2.5,0H5.5ZM15.5,0C16.881,0 18,1.119 18,2.5V5.5C18,6.881 16.881,8 15.5,8H12.5C11.119,8 10,6.881 10,5.5V2.5C10,1.119 11.119,0 12.5,0H15.5Z" />
+</vector>

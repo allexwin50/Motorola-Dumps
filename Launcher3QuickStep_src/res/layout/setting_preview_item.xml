@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:id="@id/setting_option"
+    android:paddingTop="@dimen/setting_option_preview_item_padding_top"
+    android:paddingBottom="@dimen/setting_option_preview_item_padding_bottom"
+    android:clipChildren="true"
+    android:clipToPadding="true"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/preview_display"
+        android:layout_width="@dimen/setting_option_preview_width"
+        android:layout_height="@dimen/setting_option_organization_preview_height"
+        android:scaleType="centerCrop"
+        android:clipToOutline="true" />
+    <TextView
+        android:textAppearance="?android:textAppearanceLarge"
+        android:textSize="16.0sp"
+        android:textStyle="bold"
+        android:textColor="@color/setting_option_preview_label"
+        android:ellipsize="marquee"
+        android:gravity="center"
+        android:id="@id/preview_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/setting_option_preview_label_margin_top"
+        android:singleLine="true"
+        android:layout_below="@id/preview_display"
+        android:layout_alignStart="@id/preview_display"
+        android:layout_alignEnd="@id/preview_display"
+        android:textFontWeight="700" />
+</RelativeLayout>

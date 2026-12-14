@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>हमेशा प्रतिशत दस्सा</item>
+        <item>चार्ज करदे टैम प्रतिशत दिस्सा (डिफ़ॉल्ट)</item>
+        <item>इस आइकने जो मत दस्सा</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>घण्टें, मिंटां कने स्किंटां दस्सा</item>
+        <item>घण्टे कने मिंट दस्सा (डिफॉल्ट)</item>
+        <item>इस आइकने जो मत दस्सा</item>
+    </string-array>
+    <string-array name="hearing_device_input_routing_options">
+        <item>श्रवण सहायता माइक्रोफोन</item>
+        <item>इस फ़ोन दा माइक्रोफ़ोन</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>क्लिपबोर्ड</item>
+        <item>की कोड</item>
+        <item>पुष्टि घमा, कीबोर्ड स्विचर</item>
+        <item>कोई भी नी</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>सामान्य</item>
+        <item>दबोया</item>
+        <item>खब्बे पास्से जो झकाव</item>
+        <item>सज्जे पास्से जो झकोया</item>
+    </string-array>
+    <string-array name="tile_states_airplane">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_alarm">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_battery">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_bt">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_cameratoggle">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_cast">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_cell">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_color_correction">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_controls">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_dark">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_desktopeffects">
+        <item>उपलब्ध नी ए</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_dnd">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_flashlight">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_font_scaling">
+        <item>उपलब्ध नी ए</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_hearing_devices">
+        <item>उपलब्ध नी ए</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_hotspot">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_internet">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_inversion">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_location">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_mictoggle">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_modes_dnd">
+        <item>उपलब्ध नी ए</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_night">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_notes">
+        <item>उपलब्ध नी ए</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_onehanded">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_qr_code_scanner">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_record_issue">
+        <item>उपलब्ध नी ए</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_reduce_brightness">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_reverse">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_rotation">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_saver">
+        <item>अनुपलब्ध</item>
+        <item>बन्द</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_screenrecord">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_wallet">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_wifi">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="tile_states_work">
+        <item>अनुपलब्ध</item>
+        <item>बंद</item>
+        <item>चालू</item>
+    </string-array>
+    <string-array name="wifitrackerlib_wifi_status">
+        <item></item>
+        <item>स्कैनिंग…</item>
+        <item>कनेक्ट करदा ए…</item>
+        <item>प्रमाणीकरण…</item>
+        <item>आई पी पता …</item>
+        <item>कनेक्ट हो गया</item>
+        <item>मुल्तवी</item>
+        <item>कनेक्शन काटना…</item>
+        <item>डिस्कनेक्ट हो गया</item>
+        <item>असफल हो गया</item>
+        <item>ब्लॉक्ड</item>
+        <item>अस्थाई समय वास्ते निर्बल कनेक्शन से बचना</item>
+    </string-array>
+</resources>

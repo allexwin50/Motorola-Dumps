@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.statusbar.pipeline.mobile.ui.view.ModernStatusBarMobileView
+    android:gravity="center_vertical"
+    android:id="@id/mobile_combo"
+    android:layout_width="wrap_content"
+    android:layout_height="fill_parent"
+    android:autoMirrored="true"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:systemui="http://schemas.android.com/apk/res-auto">
+    <com.android.keyguard.AlphaOptimizedLinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@id/mobile_group"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent">
+        <ImageView
+            android:layout_gravity="center_vertical"
+            android:id="@id/error_sim_vzw"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/status_bar_mobile_signal_size"
+            android:src="@drawable/zz_moto_stat_sys_invalid_sim"
+            android:adjustViewBounds="true"
+            android:paddingStart="1.0dip" />
+    </com.android.keyguard.AlphaOptimizedLinearLayout>
+</com.android.systemui.statusbar.pipeline.mobile.ui.view.ModernStatusBarMobileView>

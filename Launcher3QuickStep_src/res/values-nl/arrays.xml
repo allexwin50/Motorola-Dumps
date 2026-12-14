@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_label_entries">
+        <item>2 rijen</item>
+        <item>1 rij</item>
+        <item>Niet weergeven</item>
+    </string-array>
+</resources>

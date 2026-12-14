@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/detail_preview"
+    android:tag="layout/my_action_themes_item_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView
+        android:theme="@style/Theme.MaterialComponents.DayNight"
+        android:id="@id/selected_card"
+        android:clickable="false"
+        android:layout_width="@dimen/m_105dp"
+        android:layout_height="@dimen/m_210dp"
+        android:layout_marginTop="@dimen/m_16dp"
+        android:layout_marginHorizontal="@dimen/m_8dp"
+        app:cardBackgroundColor="#00000000"
+        app:cardCornerRadius="@dimen/m_16dp"
+        app:cardElevation="0.0dip"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:strokeWidth="@dimen/m_2dp">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+            android:id="@id/wallpaper_icon"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/MyActionThemeItemShape" />
+        <androidx.appcompat.widget.AppCompatImageView
+            android:layout_gravity="end|center|top"
+            android:id="@id/live_wallpaper_indicator"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_8dp"
+            android:src="@drawable/ic_live_wallpaper_indicator"
+            android:layout_marginEnd="@dimen/m_8dp" />
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_gravity="bottom|center"
+            android:id="@id/ma_theme_shapes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:orientation="horizontal"
+                android:id="@id/grid_icons2"
+                android:tag="binding_1"
+                android:paddingBottom="@dimen/m_12dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toTopOf="@id/grid_icons1"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+                <include
+                    android:visibility="gone"
+                    android:layout_width="@dimen/m_30dp"
+                    android:layout_height="@dimen/m_30dp"
+                    android:layout_marginHorizontal="@dimen/m_4dp"
+                    layout="@layout/themes_grid_icon" />
+                <include
+                    android:visibility="gone"
+                    android:layout_width="@dimen/m_30dp"
+                    android:layout_height="@dimen/m_30dp"
+                    android:layout_marginHorizontal="@dimen/m_4dp"
+                    layout="@layout/themes_grid_icon" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_gravity="center_horizontal"
+                android:orientation="horizontal"
+                android:id="@id/grid_icons1"
+                android:tag="binding_2"
+                android:paddingBottom="@dimen/m_24dp"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+                <include
+                    android:visibility="gone"
+                    android:layout_width="@dimen/m_30dp"
+                    android:layout_height="@dimen/m_30dp"
+                    android:layout_marginHorizontal="@dimen/m_4dp"
+                    layout="@layout/themes_grid_icon" />
+                <include
+                    android:visibility="gone"
+                    android:layout_width="@dimen/m_30dp"
+                    android:layout_height="@dimen/m_30dp"
+                    android:layout_marginHorizontal="@dimen/m_4dp"
+                    layout="@layout/themes_grid_icon" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <TextView
+        android:id="@id/theme_name"
+        android:layout_width="@dimen/m_105dp"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="@dimen/m_12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/selected_card"
+        style="@style/MyActionItemTitle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

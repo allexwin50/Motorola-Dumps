@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.smartplugins.ui.SmartCardView
+    android:orientation="vertical"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:textAppearance="@style/spSmartCardTitleTransparentStyle"
+        android:id="@id/display_title"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/sp_smart_card_transparent_display_title_height"
+        android:paddingHorizontal="@dimen/sp_smart_card_transparent_display_title_padding_h" />
+    <com.android.launcher3.appprediction.PredictionRowView
+        android:id="@id/contents"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" />
+</com.android.launcher3.smartplugins.ui.SmartCardView>

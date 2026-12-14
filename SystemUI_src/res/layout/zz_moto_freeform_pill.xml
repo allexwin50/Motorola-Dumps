@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@id/touch_area"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/pill"
+        android:background="@drawable/zz_moto_freeform_pill_dark"
+        android:layout_width="@dimen/freeform_pill_width"
+        android:layout_height="@dimen/freeform_pill_height"
+        android:scaleType="fitXY"
+        android:layout_marginHorizontal="@dimen/freeform_pill_padding_horizontal"
+        android:layout_marginVertical="@dimen/freeform_pill_padding_vertical" />
+</FrameLayout>

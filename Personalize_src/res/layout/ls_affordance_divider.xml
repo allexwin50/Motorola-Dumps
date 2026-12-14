@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageView
+    android:id="@id/affordance_icon"
+    android:tag="layout/ls_affordance_divider_0"
+    android:background="#00000000"
+    android:clickable="false"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/m_1dp"
+    android:layout_marginVertical="@dimen/m_4dp"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

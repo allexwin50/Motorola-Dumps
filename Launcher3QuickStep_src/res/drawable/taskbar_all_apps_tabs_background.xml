@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    android:enterFadeDuration="100"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_selected="true"
+        android:id="@id/selected">
+        <shape
+            android:shape="rectangle">
+            <corners
+                android:radius="@dimen/all_apps_personal_work_tabs_radius" />
+            <solid
+                android:color="@color/mini_app_tray_tabs_bg_selected" />
+        </shape>
+    </item>
+</selector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    android:textSize="14.0dip"
+    android:textColor="@color/bottom_bar_action_btn_color_tint"
+    android:gravity="center"
+    android:background="@drawable/bottom_bar_action_btn_round_bg_ripple"
+    android:layout_width="wrap_content"
+    android:layout_height="48.0dip"
+    android:layout_margin="8.0dip"
+    android:includeFontPadding="false"
+    android:drawablePadding="8.0dip"
+    android:drawableTint="@color/bottom_bar_action_btn_color_tint"
+    android:paddingHorizontal="16.0dip"
+    android:textFontWeight="700"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

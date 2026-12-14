@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="modern_fixed_qs_corner_radius">27.5dip</dimen>
+    <dimen name="modern_qs_corner_radius">24.0dip</dimen>
+    <dimen name="modern_qs_media_progress_bar_width">182.0dip</dimen>
+    <dimen name="zz_moto_modern_brightness_topMargin">12.0dip</dimen>
+    <dimen name="zz_moto_modern_fixed_panel_bg_corner_radius">26.0dip</dimen>
+    <dimen name="zz_moto_modern_fixed_tile_panel_margin_horizontal">11.0dip</dimen>
+    <dimen name="zz_moto_modern_footer_view_padding_vertical">18.0dip</dimen>
+    <dimen name="zz_moto_modern_footer_view_topMargin">0.0dip</dimen>
+    <dimen name="zz_moto_modern_media_tile_panel_height">204.0dip</dimen>
+    <dimen name="zz_moto_modern_unfixed_tile_scrollview_topMargin">302.0dip</dimen>
+    <dimen name="zz_moto_qs_modern_tile_icon_size">28.0dip</dimen>
+    <dimen name="zz_moto_qs_modern_tile_lable_margin_top">7.0dip</dimen>
+    <dimen name="zz_moto_qs_tile_margin_horizontal">11.0dip</dimen>
+</resources>

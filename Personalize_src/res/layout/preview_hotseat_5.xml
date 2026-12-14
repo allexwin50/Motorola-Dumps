@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:orientation="horizontal"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/hot_seat_0"
+        android:layout_width="@dimen/grid_icon_5"
+        android:layout_height="@dimen/grid_icon_5" />
+</LinearLayout>

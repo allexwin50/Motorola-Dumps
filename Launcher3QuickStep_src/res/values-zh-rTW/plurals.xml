@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="num_items_selected">
+        <item quantity="other">已選取 %1$d 個項目</item>
+    </plurals>
+</resources>

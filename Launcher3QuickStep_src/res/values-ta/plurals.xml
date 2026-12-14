@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="num_items_selected">
+        <item quantity="other">%1$d உருப்படிகள் தேர்வுசெய்யப்பட்டன</item>
+        <item quantity="one">%1$d உருப்படி தேர்வுசெய்யப்பட்டது</item>
+    </plurals>
+</resources>

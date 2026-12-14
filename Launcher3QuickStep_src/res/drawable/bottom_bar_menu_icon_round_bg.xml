@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+    android:shape="rectangle"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid
+        android:color="@color/bottom_bar_btn_bg_color" />
+    <stroke
+        android:width="8.0dip"
+        android:color="#00000000" />
+    <corners
+        android:radius="32.0dip" />
+</shape>

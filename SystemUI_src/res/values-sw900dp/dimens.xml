@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="key_button_ripple_max_width">76.0dip</dimen>
+    <dimen name="modern_brightness_seekbar_radius">26.0dip</dimen>
+    <dimen name="modern_brightness_seekbar_width">79.0dip</dimen>
+    <dimen name="modern_qs_corner_radius">25.0dip</dimen>
+    <dimen name="modern_qs_media_progress_bar_width">188.0dip</dimen>
+    <dimen name="navigation_key_padding">0.0dip</dimen>
+    <item type="dimen" name="navigation_key_width">@dimen/button_size</item>
+    <item type="dimen" name="navigation_side_padding">@dimen/button_size</item>
+    <dimen name="zz_moto_modern_fixed_panel_bg_corner_radius">28.0dip</dimen>
+    <dimen name="zz_moto_modern_fixed_tile_panel_margin_horizontal">9.0dip</dimen>
+    <dimen name="zz_moto_qs_modern_tile_horizontal_padding">8.0dip</dimen>
+    <dimen name="zz_moto_qs_tile_margin_horizontal">9.0dip</dimen>
+    <dimen name="button_size">80.0dip</dimen>
+</resources>

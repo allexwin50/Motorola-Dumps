@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:id="@id/content_parent"
+    android:background="@color/discovery_privacy_bg"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView
+        android:id="@id/smart_content"
+        android:scrollbars="none"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:fillViewport="true">
+        <RelativeLayout
+            android:gravity="center_horizontal"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:paddingHorizontal="@dimen/discovery_privacy_padding_horizontal">
+            <LinearLayout
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:id="@id/content_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="70.0dip">
+                <ImageView
+                    android:layout_gravity="start"
+                    android:id="@id/back"
+                    android:layout_width="@dimen/discovery_setting_back_size"
+                    android:layout_height="@dimen/discovery_setting_back_size"
+                    android:layout_marginTop="@dimen/discovery_setting_back_margin_top"
+                    android:src="@drawable/ic_arrow_back"
+                    android:contentDescription="@string/discovery_back" />
+                <TextView
+                    android:textSize="28.0sp"
+                    android:textColor="@color/discovery_text"
+                    android:gravity="center"
+                    android:id="@id/title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/discovery_privacy_title_margin_top"
+                    android:text="@string/discovery_privacy_title"
+                    android:fontFamily="roboto-medium" />
+                <TextView
+                    android:textSize="14.0sp"
+                    android:textColor="@color/discovery_text"
+                    android:gravity="center"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/discovery_privacy_powered"
+                    android:fontFamily="roboto-medium" />
+                <TextView
+                    android:textSize="14.0sp"
+                    android:textColor="@color/discovery_text"
+                    android:gravity="center"
+                    android:id="@id/content"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24.0dip"
+                    android:text="@string/discovery_privacy_desc"
+                    android:lineSpacingExtra="@dimen/discovery_privacy_content_line_spacing"
+                    android:fontFamily="roboto-medium" />
+                <LinearLayout
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/discovery_privacy_image_height"
+                    android:layout_marginTop="@dimen/discovery_privacy_image_margin_top">
+                    <com.airbnb.lottie.LottieAnimationView
+                        android:layout_gravity="center"
+                        android:id="@id/gif"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="21.0dip" />
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:id="@id/access_data_layout"
+                    android:visibility="gone"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="48.0dip">
+                    <androidx.appcompat.widget.AppCompatCheckBox
+                        android:gravity="center"
+                        android:id="@id/enable_access_data_checkbox"
+                        android:background="@null"
+                        android:layout_width="@dimen/discovery_privacy_check_size"
+                        android:layout_height="@dimen/discovery_privacy_check_size"
+                        android:checked="true"
+                        app:buttonCompat="@drawable/checkbox_selector" />
+                    <TextView
+                        android:textSize="14.0sp"
+                        android:textColor="@color/discovery_privacy_checkbox_desc"
+                        android:id="@id/access_data_text"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/discovery_setting_result_desc"
+                        android:fontFamily="roboto-medium" />
+                </LinearLayout>
+                <LinearLayout
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:layout_width="fill_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20.0dip">
+                    <androidx.appcompat.widget.AppCompatCheckBox
+                        android:gravity="center"
+                        android:id="@id/enable_branch_checkbox"
+                        android:background="@null"
+                        android:visibility="gone"
+                        android:layout_width="@dimen/discovery_privacy_check_size"
+                        android:layout_height="@dimen/discovery_privacy_check_size"
+                        android:checked="true"
+                        app:buttonCompat="@drawable/checkbox_selector" />
+                    <TextView
+                        android:textSize="14.0sp"
+                        android:textColor="@color/discovery_privacy_checkbox_desc"
+                        android:gravity="center_horizontal"
+                        android:id="@id/link"
+                        android:layout_width="fill_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="roboto-medium" />
+                </LinearLayout>
+            </LinearLayout>
+            <RelativeLayout
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="44.0dip"
+                android:layout_alignParentBottom="true">
+                <androidx.appcompat.widget.AppCompatButton
+                    android:enabled="true"
+                    android:textSize="14.0sp"
+                    android:textColor="@color/discovery_privacy_btn"
+                    android:id="@id/cancel"
+                    android:background="@drawable/bg_discovery_privacy_cancel"
+                    android:layout_width="@dimen/discovery_privacy_next_width"
+                    android:layout_height="@dimen/discovery_privacy_next_height"
+                    android:text="@string/discovery_privacy_cancel"
+                    android:layout_centerVertical="true"
+                    android:textAllCaps="false" />
+                <androidx.appcompat.widget.AppCompatButton
+                    android:enabled="true"
+                    android:textSize="14.0sp"
+                    android:textColor="@color/branch_turn_on_text"
+                    android:id="@id/turn_on"
+                    android:background="@drawable/bg_discovery_privacy_button"
+                    android:layout_width="@dimen/discovery_privacy_next_width"
+                    android:layout_height="@dimen/discovery_privacy_next_height"
+                    android:text="@string/discovery_privacy_turn_on"
+                    android:layout_centerVertical="true"
+                    android:textAllCaps="false"
+                    android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </ScrollView>
+</FrameLayout>

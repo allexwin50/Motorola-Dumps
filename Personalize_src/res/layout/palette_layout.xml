@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout
+        android:id="@id/palette_result"
+        android:layout_width="fill_parent"
+        android:layout_height="48.0dip"
+        android:layout_marginTop="30.0dip"
+        android:layout_marginBottom="27.0dip">
+        <ImageView
+            android:id="@id/palette_result_bg"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:scaleType="centerInside" />
+        <TextView
+            android:textColor="@color/color_string_color"
+            android:layout_gravity="center"
+            android:id="@id/palette_result_text"
+            android:background="@drawable/hue_text_bg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="12.0dip"
+            android:paddingVertical="2.0dip" />
+    </FrameLayout>
+    <com.motorola.personalize.view.PaletteView
+        android:id="@id/palette_view"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2.0dip"
+        android:layout_below="@id/palette_result" />
+    <FrameLayout
+        android:id="@id/button_layout"
+        android:layout_width="fill_parent"
+        android:layout_height="48.0dip"
+        android:layout_marginTop="2.0dip"
+        android:layout_marginBottom="3.0dip"
+        android:layout_below="@id/palette_view"
+        android:layout_alignParentBottom="true">
+        <TextView
+            android:textSize="14.0sp"
+            android:textColor="@color/cancel_button_text"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:layout_gravity="start|center"
+            android:id="@id/cancel_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@android:string/cancel"
+            android:maxLines="2"
+            style="@style/RobotoMedium" />
+        <Button
+            android:textSize="14.0sp"
+            android:textColor="@color/sensi_on_primary"
+            android:gravity="center"
+            android:layout_gravity="end|center"
+            android:id="@id/add_color"
+            android:background="@drawable/ripple_bg_back"
+            android:layout_width="wrap_content"
+            android:layout_height="48.0dip"
+            android:text="@string/button_text_add_color"
+            android:textAllCaps="false"
+            android:paddingHorizontal="8.0dip"
+            style="@style/RobotoMedium" />
+    </FrameLayout>
+</merge>

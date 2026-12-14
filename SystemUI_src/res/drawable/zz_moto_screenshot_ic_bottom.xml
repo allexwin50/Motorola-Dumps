@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="24.0dip"
+    android:width="24.0dip"
+    android:viewportWidth="24.0"
+    android:viewportHeight="24.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/moto_screenshot_btn_color"
+        android:pathData="M19,13C20.104,13 20.999,13.895 21,15V19C21,20.104 20.104,21 19,21H5C3.895,21 3.001,20.105 3,19L3,15C3,13.896 3.895,13.001 5,13L19,13ZM19,3L19.204,3.011C20.212,3.113 21,3.965 21,5V9C20.999,10.105 20.105,11 19,11H5C3.896,11 3,10.105 3,9V5L3.01,4.796C3.106,3.855 3.854,3.107 4.795,3.011L5,3H19ZM5,5V9H19V5H5Z"
+        android:fillType="evenOdd" />
+</vector>

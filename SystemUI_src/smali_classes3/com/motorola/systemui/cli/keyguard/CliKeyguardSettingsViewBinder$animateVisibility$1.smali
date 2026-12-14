@@ -1,0 +1,76 @@
+.class public final Lcom/motorola/systemui/cli/keyguard/CliKeyguardSettingsViewBinder$animateVisibility$1;
+.super Ljava/lang/Object;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic $r8$classId:I
+
+.field public synthetic $this_animateVisibility:Landroid/view/View;
+
+.field public synthetic $visible:Z
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, Lcom/motorola/systemui/cli/keyguard/CliKeyguardSettingsViewBinder$animateVisibility$1;->$r8$classId:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    iget v0, p0, Lcom/motorola/systemui/cli/keyguard/CliKeyguardSettingsViewBinder$animateVisibility$1;->$r8$classId:I
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-boolean v0, p0, Lcom/motorola/systemui/cli/keyguard/CliKeyguardSettingsViewBinder$animateVisibility$1;->$visible:Z
+
+    if-nez v0, :cond_0
+
+    iget-object p0, p0, Lcom/motorola/systemui/cli/keyguard/CliKeyguardSettingsViewBinder$animateVisibility$1;->$this_animateVisibility:Landroid/view/View;
+
+    const/4 v0, 0x4
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_0
+    return-void
+
+    :pswitch_0
+    iget-boolean v0, p0, Lcom/motorola/systemui/cli/keyguard/CliKeyguardSettingsViewBinder$animateVisibility$1;->$visible:Z
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, Lcom/motorola/systemui/cli/keyguard/CliKeyguardSettingsViewBinder$animateVisibility$1;->$this_animateVisibility:Landroid/view/View;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
+
+    iget-object p0, p0, Lcom/motorola/systemui/cli/keyguard/CliKeyguardSettingsViewBinder$animateVisibility$1;->$this_animateVisibility:Landroid/view/View;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_1
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

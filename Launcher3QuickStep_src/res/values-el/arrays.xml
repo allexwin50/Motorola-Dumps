@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_label_entries">
+        <item>2 γραμμές</item>
+        <item>1 γραμμή</item>
+        <item>Να μην εμφανίζεται</item>
+    </string-array>
+</resources>

@@ -1,0 +1,86 @@
+.class public final Lcom/android/systemui/biometrics/ui/CredentialPatternView;
+.super Landroid/widget/LinearLayout;
+.source "go/retraceme 8c3087a1db0312e9f02231bcca10d224cd2e3fbf464af413dc8f98c0f051630d"
+
+# interfaces
+.implements Lcom/android/systemui/biometrics/ui/CredentialView;
+.implements Landroid/view/View$OnApplyWindowInsetsListener;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final init(Lcom/android/systemui/biometrics/ui/viewmodel/CredentialViewModel;Lcom/android/systemui/biometrics/AuthContainerView;Lcom/android/systemui/biometrics/AuthPanelController;Lcom/android/systemui/biometrics/ui/binder/Spaghetti$Callback;)V
+    .locals 0
+
+    invoke-static {p0, p2, p1, p3, p4}, Lcom/android/systemui/biometrics/ui/binder/CredentialViewBinder;->bind$default(Landroid/view/ViewGroup;Lcom/android/systemui/biometrics/AuthContainerView;Lcom/android/systemui/biometrics/ui/viewmodel/CredentialViewModel;Lcom/android/systemui/biometrics/AuthPanelController;Lcom/android/systemui/biometrics/ui/binder/Spaghetti$Callback;)V
+
+    return-void
+.end method
+
+.method public final onApplyWindowInsets(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+    .locals 3
+
+    invoke-static {}, Landroid/view/WindowInsets$Type;->statusBars()I
+
+    move-result p1
+
+    invoke-virtual {p2, p1}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
+
+    move-result-object p1
+
+    invoke-static {}, Landroid/view/WindowInsets$Type;->displayCutout()I
+
+    move-result v0
+
+    invoke-virtual {p2, v0}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
+
+    move-result-object v0
+
+    invoke-static {}, Landroid/view/WindowInsets$Type;->navigationBars()I
+
+    move-result v1
+
+    invoke-virtual {p2, v1}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
+
+    move-result-object p2
+
+    iget v1, v0, Landroid/graphics/Insets;->left:I
+
+    iget p1, p1, Landroid/graphics/Insets;->top:I
+
+    iget v2, v0, Landroid/graphics/Insets;->top:I
+
+    if-ge p1, v2, :cond_0
+
+    move p1, v2
+
+    :cond_0
+    iget v0, v0, Landroid/graphics/Insets;->right:I
+
+    iget p2, p2, Landroid/graphics/Insets;->bottom:I
+
+    invoke-virtual {p0, v1, p1, v0, p2}, Landroid/widget/LinearLayout;->setPadding(IIII)V
+
+    sget-object p0, Landroid/view/WindowInsets;->CONSUMED:Landroid/view/WindowInsets;
+
+    return-object p0
+.end method
+
+.method public final onFinishInflate()V
+    .locals 0
+
+    invoke-super {p0}, Landroid/widget/LinearLayout;->onFinishInflate()V
+
+    invoke-virtual {p0, p0}, Landroid/widget/LinearLayout;->setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V
+
+    return-void
+.end method

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@id/split_smartsuggest_bubble"
+    android:background="@drawable/split_smart_suggestion_bg"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/split_smart_suggestion_height"
+    android:paddingStart="@dimen/split_smart_suggestion_padding_size"
+    android:paddingEnd="@dimen/split_smart_suggestion_padding_size_right"
+    android:elevation="24.0dip"
+    android:paddingVertical="@dimen/split_smart_suggestion_padding_vertical"
+    android:clipToOutline="true"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent">
+        <ImageView
+            android:id="@id/appIcon2"
+            android:layout_width="@dimen/split_smart_suggestion_icon_size"
+            android:layout_height="@dimen/split_smart_suggestion_icon_size"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="@dimen/split_smart_suggestion_img_overlap"
+            android:elevation="2.0dip" />
+        <ImageView
+            android:id="@id/appIcon1"
+            android:layout_width="@dimen/split_smart_suggestion_icon_size"
+            android:layout_height="@dimen/split_smart_suggestion_icon_size"
+            android:layout_alignParentLeft="true"
+            android:layout_centerVertical="true"
+            android:elevation="2.0dip" />
+    </RelativeLayout>
+    <TextView
+        android:textAppearance="@style/smart_suggestion_text"
+        android:ellipsize="end"
+        android:gravity="center_vertical"
+        android:layout_gravity="center"
+        android:id="@id/toast_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/open_in_split_screen_mode"
+        android:lines="1"
+        android:lineSpacingExtra="3.0sp"
+        android:layout_marginStart="8.0dip" />
+</LinearLayout>

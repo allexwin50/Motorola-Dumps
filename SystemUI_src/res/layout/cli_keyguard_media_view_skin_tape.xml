@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.media.MediaViewTapeSkin
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View
+        android:id="@id/tape_background"
+        android:background="@drawable/cli_media_skin_tape_background"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <com.android.systemui.surfaceeffects.view.ripple.MultiRippleView
+        android:id="@id/touch_ripple_view"
+        android:background="@drawable/qs_media_outline_layout_bg"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:clipToOutline="true" />
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@id/wheels_animation_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitEnd"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/cli_media_skin_tape_wheels" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/media_info_layout"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/media_skin_tape_media_info_marginTop"
+        android:layout_marginHorizontal="@dimen/media_skin_tape_media_info_marginHorizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:id="@id/app_icon"
+            android:layout_width="@dimen/media_skin_tape_appicon_size"
+            android:layout_height="@dimen/media_skin_tape_appicon_size"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <TextView
+            android:textSize="@dimen/media_skin_tape_song_name_text_size"
+            android:textStyle="bold"
+            android:textColor="@color/cli_media_skin_tape_primary_color"
+            android:ellipsize="marquee"
+            android:id="@id/song_name"
+            android:focusable="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/media_skin_tape_song_name_marginTop"
+            android:layout_marginBottom="@dimen/media_skin_tape_song_name_marginBottom"
+            android:singleLine="true"
+            android:marqueeRepeatLimit="marquee_forever"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/app_icon" />
+        <TextView
+            android:textSize="@dimen/media_skin_tape_artist_text_size"
+            android:textColor="@color/cli_media_skin_tape_primary_color"
+            android:ellipsize="end"
+            android:id="@id/artist"
+            android:layout_width="@dimen/media_skin_tape_artist_width"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/media_skin_tape_artist_marginTop"
+            android:lines="1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/song_name" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout
+        android:id="@id/actions_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/media_skin_tape_actions_layout_marginTop"
+        android:layout_marginEnd="@dimen/media_skin_tape_actions_layout_marginEnd"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/media_info_layout">
+        <ImageButton
+            android:id="@id/action0"
+            android:background="@drawable/cli_media_skin_tape_action_bg"
+            android:padding="@dimen/media_skin_tape_action_padding"
+            android:layout_width="@dimen/media_skin_tape_action_size"
+            android:layout_height="@dimen/media_skin_tape_action_size"
+            android:src="@drawable/cli_media_ic_player_prev"
+            android:layout_marginHorizontal="@dimen/media_skin_tape_action_marginHorizontal"
+            app:tint="@color/cli_media_skin_tape_primary_color" />
+        <ImageButton
+            android:id="@id/action1"
+            android:background="@drawable/cli_media_skin_tape_action_bg"
+            android:padding="@dimen/media_skin_tape_action_padding"
+            android:layout_width="@dimen/media_skin_tape_action_size"
+            android:layout_height="@dimen/media_skin_tape_action_size"
+            android:src="@drawable/cli_media_ic_player_prev"
+            android:layout_marginHorizontal="@dimen/media_skin_tape_action_marginHorizontal"
+            app:tint="@color/cli_media_skin_tape_primary_color" />
+        <ImageButton
+            android:id="@id/action2"
+            android:background="@drawable/cli_media_skin_tape_action_bg"
+            android:padding="@dimen/media_skin_tape_action_padding"
+            android:layout_width="@dimen/media_skin_tape_action_size"
+            android:layout_height="@dimen/media_skin_tape_action_size"
+            android:src="@drawable/cli_media_ic_player_play"
+            android:layout_marginHorizontal="@dimen/media_skin_tape_action_marginHorizontal"
+            app:tint="@color/cli_media_skin_tape_primary_color" />
+        <ImageButton
+            android:id="@id/action3"
+            android:background="@drawable/cli_media_skin_tape_action_bg"
+            android:padding="@dimen/media_skin_tape_action_padding"
+            android:layout_width="@dimen/media_skin_tape_action_size"
+            android:layout_height="@dimen/media_skin_tape_action_size"
+            android:src="@drawable/cli_media_ic_player_play"
+            android:layout_marginHorizontal="@dimen/media_skin_tape_action_marginHorizontal"
+            app:tint="@color/cli_media_skin_tape_primary_color" />
+        <ImageButton
+            android:id="@id/action4"
+            android:background="@drawable/cli_media_skin_tape_action_bg"
+            android:padding="@dimen/media_skin_tape_action_padding"
+            android:layout_width="@dimen/media_skin_tape_action_size"
+            android:layout_height="@dimen/media_skin_tape_action_size"
+            android:src="@drawable/cli_media_ic_player_play"
+            android:layout_marginHorizontal="@dimen/media_skin_tape_action_marginHorizontal"
+            app:tint="@color/cli_media_skin_tape_primary_color" />
+    </LinearLayout>
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:id="@id/seekbar_container"
+        android:background="@drawable/cli_media_skin_tape_seekbar_bg"
+        android:layout_width="0.0dip"
+        android:layout_height="@dimen/media_skin_tape_seekbar_container_height"
+        android:layout_marginTop="@dimen/media_skin_tape_seekbar_container_marginTop"
+        android:layout_marginHorizontal="@dimen/media_skin_tape_seekbar_container_marginHorizontal"
+        android:paddingHorizontal="@dimen/media_skin_tape_seekbar_container_paddingHorizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/actions_layout">
+        <TextView
+            android:textSize="@dimen/media_skin_tape_elapsed_time_size"
+            android:textColor="@color/cli_media_skin_tape_primary_color"
+            android:id="@id/elapsed_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+        <SeekBar
+            android:id="@id/media_progress_bar"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:progressDrawable="@drawable/media_squiggly_progress"
+            android:layout_weight="1.0"
+            android:progressTint="@color/cli_media_skin_tape_primary_color"
+            android:progressBackgroundTint="@color/cli_media_skin_tape_primary_color"
+            android:backgroundTint="@color/cli_media_skin_tape_primary_color"
+            android:thumbTint="@color/cli_media_skin_tape_primary_color"
+            android:paddingVertical="10.0dip" />
+        <TextView
+            android:textSize="@dimen/media_skin_tape_total_time_size"
+            android:textColor="@color/cli_media_skin_tape_primary_color"
+            android:id="@id/total_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</com.motorola.systemui.cli.media.MediaViewTapeSkin>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Umukameẽ pursẽtaji tenhẽ</item>
+        <item>Umukameẽ pursẽtaji arãmẽ uyupurakai uikú (padrãu)</item>
+        <item>Tẽ umukameẽ kuá ikuni</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Umukameẽ huraitá, mĩnutuitá, segũduitá</item>
+        <item>Umukameẽ huraitá asuí mĩnutuitá (padrãu)</item>
+        <item>Tẽ umukameẽ kuá ikuni</item>
+    </string-array>
+    <string-array name="hearing_device_input_routing_options">
+        <item>Mikrufũni apareliuita supé apysakawara</item>
+        <item>Mikrufũni kuá smatfuni yara</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>Yumusãisá rẽdawa</item>
+        <item>Tekra kúdigu</item>
+        <item>Remuyereu umutirika arã tekradu</item>
+        <item>Nẽyepé</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Purãga uiku</item>
+        <item>kũpákitu</item>
+        <item>Yawikasá puaparasa kití</item>
+        <item>yawikasa katusa kiti</item>
+    </string-array>
+    <string-array name="tile_states_airplane">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_alarm">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_battery">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_bt">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_cameratoggle">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_cast">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_cell">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_color_correction">
+        <item>Yukuawaĩma</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_controls">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_dark">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_desktopeffects">
+        <item>Yukuawaĩma</item>
+        <item>Yatéĩma</item>
+        <item>Yatéana</item>
+    </string-array>
+    <string-array name="tile_states_dnd">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_flashlight">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_font_scaling">
+        <item>Yukuawaĩma</item>
+        <item>Yatéĩma</item>
+        <item>Yaté</item>
+    </string-array>
+    <string-array name="tile_states_hearing_devices">
+        <item>Yukuawaĩma</item>
+        <item>Yuraré</item>
+        <item>Umuyaté</item>
+    </string-array>
+    <string-array name="tile_states_hotspot">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_internet">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_inversion">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_location">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_mictoggle">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_modes_dnd">
+        <item>Yukuawaĩma</item>
+        <item>Yatéĩma</item>
+        <item>Yatéana</item>
+    </string-array>
+    <string-array name="tile_states_night">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_notes">
+        <item>Yukuawaĩma</item>
+        <item>Yatéĩma</item>
+        <item>Yatéana</item>
+    </string-array>
+    <string-array name="tile_states_onehanded">
+        <item>Yukuawaĩma</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_qr_code_scanner">
+        <item>Yukuawaĩma</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_record_issue">
+        <item>Yukuawaĩma</item>
+        <item>Yatéĩma</item>
+        <item>Yaté</item>
+    </string-array>
+    <string-array name="tile_states_reduce_brightness">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_reverse">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_rotation">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_saver">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_screenrecord">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Pukuarewa</item>
+    </string-array>
+    <string-array name="tile_states_wallet">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_wifi">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="tile_states_work">
+        <item>Ũbawa uyuligari</item>
+        <item>Yurarewa</item>
+        <item>Uyuligariana</item>
+    </string-array>
+    <string-array name="wifitrackerlib_wifi_status">
+        <item></item>
+        <item>Upiãmu uikú…</item>
+        <item>Yumũdi uikú…</item>
+        <item>Umusupí uikú…</item>
+        <item>Yusikai uikú mamẽ uiku IP…</item>
+        <item>Yukunekitariana</item>
+        <item>Yuxaiwana</item>
+        <item>uyumuweu uiku …</item>
+        <item>Yumũdianaĩma</item>
+        <item>Gawapa</item>
+        <item>Musikĩdawa</item>
+        <item>kuirisá uyawau kuá kunekisã puxiwerawa suí</item>
+    </string-array>
+</resources>

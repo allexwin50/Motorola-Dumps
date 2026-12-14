@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    android:id="@id/group_title"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/home_settings_item_category_height"
+    android:layout_marginTop="@dimen/home_settings_item_category_margin_top"
+    android:layout_marginStart="@dimen/home_settings_item_margin_start"
+    android:layout_marginEnd="@dimen/home_settings_item_margin_end"
+    android:paddingHorizontal="@dimen/home_settings_item_category_padding_horizontal"
+    style="@style/homeSettingListItemCategory"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

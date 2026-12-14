@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set
+    android:ordering="together"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <objectAnimator
+        android:interpolator="@drawable/$$modern_tile_airplane_icon__1__0"
+        android:duration="333"
+        android:startOffset="0"
+        android:propertyName="translateXY"
+        android:pathData="M -42,48C -27,48 -57.333,48 -42,48"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY" />
+    <objectAnimator
+        android:interpolator="@drawable/$$modern_tile_airplane_icon__1__1"
+        android:duration="333"
+        android:startOffset="333"
+        android:propertyName="translateXY"
+        android:pathData="M -42,48C -27,48 32.667,48 48,48"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY" />
+    <objectAnimator
+        android:interpolator="@drawable/$$modern_tile_airplane_icon__1__2"
+        android:duration="67"
+        android:startOffset="667"
+        android:propertyName="translateXY"
+        android:pathData="M 48,48C 63.333,48 50.167,48 50,48"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY" />
+    <objectAnimator
+        android:interpolator="@drawable/$$modern_tile_airplane_icon__1__3"
+        android:duration="67"
+        android:startOffset="733"
+        android:propertyName="translateXY"
+        android:pathData="M 50,48C 49.833,48 47.333,48 47,48"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY" />
+    <objectAnimator
+        android:interpolator="@drawable/$$modern_tile_airplane_icon__1__4"
+        android:duration="67"
+        android:startOffset="800"
+        android:propertyName="translateXY"
+        android:pathData="M 47,48C 46.667,48 47.833,48 48,48"
+        android:propertyXName="translateX"
+        android:propertyYName="translateY" />
+</set>

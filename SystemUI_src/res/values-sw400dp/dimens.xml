@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="fastmemo_arrow_margin_horizontal">29.0dip</dimen>
+    <dimen name="fastmemo_camera_memo_margin_bottom">245.0dip</dimen>
+    <dimen name="fastmemo_camera_memo_margin_bottom_expanded">277.0dip</dimen>
+    <dimen name="fastmemo_memo_icon_size">27.0dip</dimen>
+    <dimen name="fastmemo_memo_info_margin_top">410.0dip</dimen>
+    <dimen name="fastmemo_memo_info_text_size">18.0dip</dimen>
+    <dimen name="fastmemo_memo_margin_expanded">65.0dip</dimen>
+    <dimen name="fastmemo_memo_present_margin_top">450.0dip</dimen>
+    <dimen name="fastmemo_memo_present_size">81.0dip</dimen>
+    <dimen name="fastmemo_side_bar_height">108.0dip</dimen>
+    <dimen name="fastmemo_side_bar_margin_bottom">178.0dip</dimen>
+    <dimen name="fastmemo_side_bar_width">3.0dip</dimen>
+    <dimen name="fastmemo_text_memo_margin_bottom">191.0dip</dimen>
+    <dimen name="fastmemo_text_memo_margin_bottom_expanded">160.0dip</dimen>
+    <dimen name="fastmemo_voice_memo_margin_bottom">218.0dip</dimen>
+    <dimen name="fastmemo_voice_memo_margin_horizontal">70.0dip</dimen>
+    <dimen name="ffl_circle_launcher_center_circle_size">15.0dip</dimen>
+    <dimen name="ffl_circle_launcher_icon_margin">46.0dip</dimen>
+    <dimen name="ffl_circle_launcher_icon_size">58.0dip</dimen>
+    <dimen name="ffl_circle_launcher_inner_radius">65.32999dip</dimen>
+    <dimen name="ffl_circle_launcher_margin_top">372.0dip</dimen>
+    <dimen name="ffl_circle_launcher_outer_radius">228.0dip</dimen>
+    <dimen name="ffl_circle_launcher_size">262.0dip</dimen>
+    <dimen name="ffl_toast_margin_bottom">67.0dip</dimen>
+    <dimen name="ffl_toast_padding">12.0dip</dimen>
+    <dimen name="navigation_side_padding">50.0dip</dimen>
+    <dimen name="presentation_clock_text_size">170.0dip</dimen>
+    <dimen name="screen_pinning_request_side_width">44.0dip</dimen>
+</resources>

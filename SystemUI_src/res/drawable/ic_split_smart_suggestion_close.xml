@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:height="40.0dip"
+    android:width="40.0dip"
+    android:viewportWidth="40.0"
+    android:viewportHeight="40.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@color/split_smart_suggestion_close_icon_fill_color"
+        android:pathData="M26.364,12.222L27.778,13.636L21.414,20L27.778,26.364L26.364,27.778L20,21.414L13.636,27.778L12.222,26.364L18.586,20L12.222,13.636L13.636,12.222L20,18.586L26.364,12.222Z"
+        android:fillType="evenOdd" />
+</vector>

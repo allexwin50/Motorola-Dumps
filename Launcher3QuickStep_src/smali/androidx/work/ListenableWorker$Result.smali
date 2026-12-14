@@ -1,0 +1,36 @@
+.class public abstract Landroidx/work/ListenableWorker$Result;
+.super Ljava/lang/Object;
+.source "ListenableWorker.java"
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    .line 430
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static retry()Landroidx/work/ListenableWorker$Result;
+    .locals 1
+
+    .line 390
+    new-instance v0, Landroidx/work/ListenableWorker$Result$Retry;
+
+    invoke-direct {v0}, Landroidx/work/ListenableWorker$Result$Retry;-><init>()V
+
+    return-object v0
+.end method
+
+.method public static success()Landroidx/work/ListenableWorker$Result;
+    .locals 1
+
+    .line 366
+    new-instance v0, Landroidx/work/ListenableWorker$Result$Success;
+
+    invoke-direct {v0}, Landroidx/work/ListenableWorker$Result$Success;-><init>()V
+
+    return-object v0
+.end method

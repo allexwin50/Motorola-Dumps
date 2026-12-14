@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:left="@dimen/m_2dp"
+        android:right="@dimen/m_2dp">
+        <shape
+            android:shape="rectangle">
+            <corners
+                android:radius="@dimen/m_16dp" />
+            <solid
+                android:color="@color/theme_input_edit_bg_color" />
+        </shape>
+    </item>
+    <item>
+        <shape
+            android:shape="rectangle">
+            <corners
+                android:radius="@dimen/m_16dp" />
+            <solid
+                android:color="@color/input_edit_bg_color" />
+            <stroke
+                android:width="@dimen/m_2dp"
+                android:color="@color/input_edit_stroke_color" />
+        </shape>
+    </item>
+</layer-list>

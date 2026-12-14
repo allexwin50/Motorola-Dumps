@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:tag="layout/layout_panel_color_0"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/color_rv"
+        android:background="@null"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_marginTop="@dimen/m_70dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.motorola.personalize.app.color.Color2WheelView
+        android:id="@id/spectrum_view"
+        android:layout_width="@dimen/m_256dp"
+        android:layout_height="@dimen/m_256dp"
+        android:layout_marginTop="@dimen/m_24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@id/bt_container"
+        android:layout_width="0.0dip"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+        <com.google.android.material.button.MaterialButton
+            android:theme="@style/Widget.Material3.Button.ElevatedButton"
+            android:textStyle="bold"
+            android:textColor="@color/material_dynamic_neutral100"
+            android:id="@id/bt_cancel"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:text="@string/dialog_negative_text"
+            android:layout_weight="1.0"
+            android:textAllCaps="false"
+            android:backgroundTint="#32fbf9f7"
+            android:layout_marginHorizontal="@dimen/dp_8" />
+        <com.google.android.material.button.MaterialButton
+            android:theme="@style/Widget.Material3.Button.TextButton"
+            android:textStyle="bold"
+            android:textColor="@color/material_dynamic_neutral100"
+            android:id="@id/bt_add"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:text="@string/button_text_add_color"
+            android:layout_weight="1.0"
+            android:textAllCaps="false"
+            android:backgroundTint="#32fbf9f7"
+            android:layout_marginHorizontal="@dimen/dp_8" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.Group
+        android:id="@id/group"
+        android:visibility="visible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:constraint_referenced_ids="spectrum_view,bt_container" />
+</androidx.constraintlayout.widget.ConstraintLayout>

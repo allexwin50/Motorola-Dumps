@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.workprofile.PersonalWorkSlidingTabStrip
+    android:layout_gravity="center_horizontal"
+    android:orientation="horizontal"
+    android:id="@id/tabs"
+    android:background="@drawable/taskbar_all_apps_tabs_bg"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/all_apps_header_pill_height"
+    android:layout_marginTop="@dimen/taskbar_all_apps_tabs_margin_top"
+    android:layout_marginHorizontal="@dimen/taskbar_all_apps_tabs_margin_horizontal"
+    launcher:alignOnIcon="true"
+    style="@style/TextHeadline"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:launcher="http://schemas.android.com/apk/res-auto">
+    <Button
+        android:textSize="14.0sp"
+        android:textStyle="bold"
+        android:textColor="@color/taskbar_all_apps_personal_work_tab_text"
+        android:id="@id/tab_personal"
+        android:background="@drawable/taskbar_all_apps_tabs_background"
+        android:layout_width="0.0dip"
+        android:layout_height="fill_parent"
+        android:text="@string/all_apps_personal_tab"
+        android:layout_weight="1.0"
+        android:layout_marginEnd="@dimen/all_apps_tabs_button_horizontal_padding"
+        style="?android:borderlessButtonStyle" />
+    <Button
+        android:textSize="14.0sp"
+        android:textStyle="bold"
+        android:textColor="@color/taskbar_all_apps_personal_work_tab_text"
+        android:id="@id/tab_work"
+        android:background="@drawable/taskbar_all_apps_tabs_background"
+        android:layout_width="0.0dip"
+        android:layout_height="fill_parent"
+        android:text="@string/all_apps_work_tab"
+        android:layout_weight="1.0"
+        android:layout_marginStart="@dimen/all_apps_tabs_button_horizontal_padding"
+        style="?android:borderlessButtonStyle" />
+</com.android.launcher3.workprofile.PersonalWorkSlidingTabStrip>

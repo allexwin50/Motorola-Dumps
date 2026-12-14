@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:gravity="center_horizontal"
+    android:tag="layout/ls_cf_item_0"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.card.MaterialCardView
+        android:theme="@style/Theme.MaterialComponents.DayNight"
+        android:id="@id/selected_card"
+        android:clickable="false"
+        android:layout_width="@dimen/m_140dp"
+        android:layout_height="@dimen/m_140dp"
+        android:layout_margin="@dimen/m_8dp"
+        android:layout_centerInParent="true"
+        app:cardBackgroundColor="@color/control_panel_bg_color"
+        app:cardCornerRadius="@dimen/m_20dp"
+        app:cardElevation="0.0dip"
+        app:cardPreventCornerOverlap="false"
+        app:strokeWidth="@dimen/m_2dp">
+        <FrameLayout
+            android:id="@id/content"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent">
+            <com.google.android.material.imageview.ShapeableImageView
+                android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+                android:layout_gravity="center"
+                android:id="@id/image_bg"
+                android:clickable="false"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent"
+                android:foreground="@drawable/cf_mask_16"
+                app:shapeAppearanceOverlay="@style/ClockFaceBig" />
+            <ImageView
+                android:layout_gravity="center"
+                android:id="@id/image"
+                android:clickable="false"
+                android:layout_width="fill_parent"
+                android:layout_height="fill_parent" />
+        </FrameLayout>
+    </com.google.android.material.card.MaterialCardView>
+</FrameLayout>

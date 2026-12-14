@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple
+    android:color="?android:colorControlHighlight"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@android:id/mask">
+        <shape
+            xmlns:android="http://schemas.android.com/apk/res/android">
+            <solid
+                android:color="?android:colorControlHighlight" />
+            <corners
+                android:radius="@dimen/volume_dialog_panel_width_half" />
+        </shape>
+    </item>
+</ripple>

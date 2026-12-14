@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:id="@id/background"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:background="@drawable/zz_moto_global_freeform_menu_background"
+        android:padding="@dimen/zz_moto_global_freeform_menu_padding"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/zz_moto_global_freeform_menu_margin"
+        android:elevation="4.0dip">
+        <TextView
+            android:id="@id/maximize_window"
+            android:duplicateParentState="true"
+            android:text="@string/zz_moto_fullscreen_text"
+            android:contentDescription="@string/zz_moto_fullscreen_text"
+            android:drawableStart="@drawable/zz_moto_global_freeform_menu_maximize_button"
+            style="@style/MotoFreeformCaptionHandleMenuStyle" />
+        <TextView
+            android:id="@id/split_screen_button"
+            android:duplicateParentState="true"
+            android:text="@string/zz_moto_split_text"
+            android:contentDescription="@string/zz_moto_split_text"
+            android:drawableStart="@drawable/zz_moto_global_freeform_menu_splitscreen_button_large"
+            style="@style/MotoFreeformCaptionHandleMenuStyle" />
+        <TextView
+            android:id="@id/minimize_window"
+            android:duplicateParentState="true"
+            android:text="@string/zz_moto_minimize_text"
+            android:contentDescription="@string/zz_moto_minimize_text"
+            android:drawableStart="@drawable/zz_moto_global_freeform_menu_minimize_button"
+            style="@style/MotoFreeformCaptionHandleMenuStyle" />
+        <TextView
+            android:id="@id/close_window"
+            android:duplicateParentState="true"
+            android:text="@string/zz_moto_close_text"
+            android:contentDescription="@string/zz_moto_close_text"
+            android:drawableStart="@drawable/zz_moto_global_freeform_menu_close_button"
+            style="@style/MotoFreeformCaptionHandleMenuStyle" />
+    </LinearLayout>
+</LinearLayout>

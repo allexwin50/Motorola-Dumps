@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">Vor %d Tagen</item>
+        <item quantity="one">Vor %d Tag</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">Vor %d Min.</item>
+        <item quantity="one">Vor %d Min.</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">Vor %d Jahren</item>
+        <item quantity="one">Vor %d Jahr</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Falsche PIN der SIM-Karte %1$s. Du hast noch %2$d Versuche.</item>
+        <item quantity="one">Falsche PIN der SIM-Karte %1$s Du hast noch %2$d Versuche, bevor du die PUK für die SIM-Karte eingeben musst, um das Gerät zu entsperren.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@id/theme_container"
+    android:tag="layout/fragment_ui_mode_0"
+    android:background="@color/fragment_bg_color"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include
+        android:id="@id/toolbar_container"
+        layout="@layout/feature_top_bar"
+        style="@style/FeatureTopBarStyle" />
+    <ScrollView
+        android:id="@id/content_scroll_view"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:layout_marginBottom="@dimen/m_24dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@id/theme_save_button"
+        app:layout_constraintTop_toBottomOf="@id/toolbar_container">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatTextView
+                android:textSize="@dimen/m_14sp"
+                android:textColor="@color/option_item_text"
+                android:gravity="center_horizontal"
+                android:id="@id/theme_mode_description"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/m_40dp"
+                android:minHeight="@dimen/m_60dp"
+                android:textAlignment="center"
+                android:layout_marginHorizontal="@dimen/m_40dp"
+                android:textFontWeight="500"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+            <FrameLayout
+                android:id="@id/theme_preview_container"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/m_274dp"
+                android:layout_marginTop="@dimen/m_8dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/theme_mode_description">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@id/light_preview"
+                    android:layout_width="fill_parent"
+                    android:layout_height="fill_parent"
+                    android:src="@drawable/pic_light_theme_preview" />
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@id/dark_preview"
+                    android:layout_width="fill_parent"
+                    android:layout_height="fill_parent"
+                    android:src="@drawable/pic_dark_theme_preview" />
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@id/transition_preview"
+                    android:layout_width="fill_parent"
+                    android:layout_height="fill_parent"
+                    app:lottie_autoPlay="true"
+                    app:lottie_loop="true" />
+            </FrameLayout>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/theme_options_list"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/m_24dp"
+                android:overScrollMode="never"
+                android:layout_marginHorizontal="@dimen/m_12dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/theme_preview_container" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+    <TextView
+        android:textStyle="bold"
+        android:textColor="@color/sensi_inverse_on_surface"
+        android:gravity="center"
+        android:id="@id/theme_save_button"
+        android:background="@drawable/ripple_bg_back"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/m_48dp"
+        android:text="@string/button_text_save"
+        android:textAllCaps="false"
+        android:layout_marginHorizontal="@dimen/m_24dp"
+        android:layout_marginVertical="@dimen/m_16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

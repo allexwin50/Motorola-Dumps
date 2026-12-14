@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.secondarydisplay.SecondaryLauncherRootView
+    android:fitsSystemWindows="true"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.launcher3.secondarydisplay.SecondaryDragLayer
+        android:id="@id/drag_layer"
+        android:padding="@dimen/sdl_dynamic_grid_edge_margin"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <com.android.launcher3.secondarydisplay.SecondaryWorkspace
+            android:theme="@style/HomeScreenElementTheme"
+            android:scrollbarStyle="insideOverlay"
+            android:id="@id/workspace_grid"
+            android:background="@color/transparent_bg"
+            android:focusableInTouchMode="true"
+            android:scrollbars="horizontal"
+            android:descendantFocusability="beforeDescendants"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            android:layout_margin="@dimen/sdl_dynamic_grid_edge_margin"
+            android:fadeScrollbars="true" />
+        <ImageButton
+            android:layout_gravity="start|bottom|center"
+            android:id="@id/all_apps_button"
+            android:background="@drawable/bg_all_apps_button"
+            android:layout_width="80.0px"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="-40.0px"
+            android:src="@drawable/ic_apps"
+            android:onClick="onAppsButtonClicked"
+            android:contentDescription="@string/all_apps_button_label"
+            android:layout_marginStart="-40.0px" />
+        <LinearLayout
+            android:id="@id/rl_bg_blur"
+            android:visibility="invisible"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+        <LinearLayout
+            android:id="@id/ll_alpha"
+            android:background="@drawable/dm_bg_all_apps"
+            android:visibility="invisible"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent" />
+        <com.android.launcher3.allapps.ActivityAllAppsContainerView
+            android:layout_gravity="center"
+            android:id="@id/apps_view"
+            android:focusable="false"
+            android:visibility="invisible"
+            android:saveEnabled="false"
+            android:clipChildren="true"
+            android:clipToPadding="false"
+            android:layout_width="wrap_content"
+            android:layout_height="fill_parent"
+            android:elevation="2.0dip">
+            <include
+                android:visibility="gone"
+                layout="@layout/all_apps_bottom_sheet_background" />
+            <include
+                android:visibility="gone"
+                layout="@layout/dm_search_results_rv_layout" />
+            <include
+                android:visibility="gone"
+                layout="@layout/dm_all_apps_rv_layout" />
+            <com.android.launcher3.allapps.search.AppsSearchContainerLayout
+                android:textSize="16.0sp"
+                android:textColor="@color/dm_fast_scroll_background"
+                android:textColorHint="@drawable/all_apps_search_hint"
+                android:gravity="center"
+                android:layout_gravity="center|top"
+                android:id="@id/search_container_all_apps"
+                android:background="@drawable/dm_bg_search_container"
+                android:padding="8.0dip"
+                android:focusableInTouchMode="true"
+                android:saveEnabled="false"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/dm_search_container_height"
+                android:hint="@string/all_apps_search_bar_hint"
+                android:maxLines="1"
+                android:scrollHorizontally="true"
+                android:singleLine="true"
+                android:layout_centerHorizontal="true"
+                android:inputType="textCapWords|textNoSuggestions"
+                android:imeOptions="actionSearch|flagNoExtractUi"
+                android:textCursorDrawable="@null"
+                android:elevation="1.0dip"
+                android:importantForAutofill="no" />
+            <LinearLayout
+                android:gravity="center_horizontal"
+                android:orientation="horizontal"
+                android:id="@id/suggest_view_container"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/dm_all_apps_suggest_layout_margin_top"
+                android:layout_below="@id/search_container_all_apps" />
+            <include
+                layout="@layout/dm_all_apps_fast_scroller" />
+            <com.android.launcher3.allapps.FloatingHeaderView
+                android:orientation="vertical"
+                android:id="@id/all_apps_header"
+                android:paddingTop="@dimen/all_apps_header_top_padding"
+                android:clipToPadding="false"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/suggest_view_container">
+                <com.android.launcher3.workprofile.PersonalWorkSlidingTabStrip
+                    android:layout_gravity="center_horizontal"
+                    android:orientation="horizontal"
+                    android:id="@id/tabs"
+                    android:layout_width="fill_parent"
+                    android:layout_height="@dimen/all_apps_header_pill_height"
+                    style="@style/TextHeadline">
+                    <Button
+                        android:textSize="20.0sp"
+                        android:textColor="@color/dm_all_apps_tab_text"
+                        android:id="@id/tab_personal"
+                        android:background="?android:selectableItemBackground"
+                        android:layout_width="0.0dip"
+                        android:layout_height="fill_parent"
+                        android:text="@string/all_apps_personal_tab"
+                        android:layout_weight="1.0"
+                        android:textAllCaps="true" />
+                    <Button
+                        android:textSize="20.0sp"
+                        android:textColor="@color/dm_all_apps_tab_text"
+                        android:id="@id/tab_work"
+                        android:background="?android:selectableItemBackground"
+                        android:layout_width="0.0dip"
+                        android:layout_height="fill_parent"
+                        android:text="@string/all_apps_work_tab"
+                        android:layout_weight="1.0"
+                        android:textAllCaps="true" />
+                </com.android.launcher3.workprofile.PersonalWorkSlidingTabStrip>
+            </com.android.launcher3.allapps.FloatingHeaderView>
+        </com.android.launcher3.allapps.ActivityAllAppsContainerView>
+    </com.android.launcher3.secondarydisplay.SecondaryDragLayer>
+</com.android.launcher3.secondarydisplay.SecondaryLauncherRootView>

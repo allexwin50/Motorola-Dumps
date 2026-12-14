@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout
+        android:layout_gravity="center"
+        android:layout_width="@dimen/m_72dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="@dimen/m_5dp">
+        <ImageView
+            android:padding="@dimen/m_4dp"
+            android:clickable="false"
+            android:layout_width="@dimen/m_70dp"
+            android:layout_height="@dimen/m_70dp"
+            android:src="@drawable/ic_widget_circle_bg" />
+        <ImageView
+            android:id="@id/widget_icon_bg"
+            android:padding="@dimen/m_4dp"
+            android:clickable="false"
+            android:layout_width="@dimen/m_70dp"
+            android:layout_height="@dimen/m_70dp"
+            android:alpha="0.3" />
+        <ImageView
+            android:id="@id/widget_icon_shadow"
+            android:padding="@dimen/m_4dp"
+            android:clickable="false"
+            android:layout_width="@dimen/m_70dp"
+            android:layout_height="@dimen/m_70dp"
+            android:layout_marginTop="@dimen/m_1dp"
+            android:layout_marginStart="0.5px" />
+        <ImageView
+            android:id="@id/widget_icon"
+            android:padding="@dimen/m_4dp"
+            android:clickable="false"
+            android:layout_width="@dimen/m_70dp"
+            android:layout_height="@dimen/m_70dp" />
+        <ImageView
+            android:layout_gravity="end"
+            android:id="@id/img_delete"
+            android:paddingBottom="@dimen/m_12dp"
+            android:layout_width="@dimen/m_36dp"
+            android:layout_height="@dimen/m_36dp"
+            android:src="@drawable/ic_cf_widget_delete"
+            android:paddingStart="@dimen/m_12dp" />
+    </FrameLayout>
+</FrameLayout>

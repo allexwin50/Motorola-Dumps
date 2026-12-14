@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.statusbar.CliPhoneStatusBarView
+    android:id="@id/cli_status_bar"
+    android:focusable="false"
+    android:descendantFocusability="afterDescendants"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/cli_status_bar_height"
+    android:accessibilityPaneTitle="@string/status_bar"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:systemui="http://schemas.android.com/apk/res/com.android.systemui">
+    <include
+        layout="@layout/cli_system_icons" />
+</com.motorola.systemui.cli.statusbar.CliPhoneStatusBarView>

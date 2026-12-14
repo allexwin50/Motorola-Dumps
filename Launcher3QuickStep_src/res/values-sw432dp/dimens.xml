@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="setting_option_arrangement_preview_height">307.1953dip</dimen>
+    <dimen name="setting_option_gap">21.599976dip</dimen>
+    <dimen name="setting_option_preview_item_padding_bottom">28.799988dip</dimen>
+    <dimen name="setting_option_preview_item_padding_top">28.799988dip</dimen>
+</resources>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.systemui.charging.cli.CliWiredSuperChargingLayout
+    android:id="@id/super_charging_layout"
+    android:visibility="invisible"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.systemui.charging.DrawFrameSurfaceView
+        android:id="@id/frame_charging_diffusing_image"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="h,1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.android.systemui.charging.DrawFrameSurfaceView
+        android:id="@id/frame_charging_bg_image"
+        android:layout_width="fill_parent"
+        android:layout_height="0.0dip"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="h,1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:id="@id/fast_charging_center_layout"
+        android:background="@android:color/transparent"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent">
+                <TextView
+                    android:textSize="@dimen/cli_charging_fast_level_text_size"
+                    android:id="@id/fast_level"
+                    android:visibility="invisible"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintTop_toTopOf="parent"
+                    style="@style/ChargingText" />
+                <TextView
+                    android:textSize="@dimen/cli_charging_fast_point_text_size"
+                    android:id="@id/point"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/charging_decimal_point"
+                    android:alpha="0.0"
+                    app:layout_constraintBaseline_toBaselineOf="@id/fast_level"
+                    app:layout_constraintLeft_toRightOf="@id/fast_level"
+                    app:layout_constraintTop_toTopOf="parent"
+                    style="@style/ChargingText" />
+                <TextView
+                    android:textSize="@dimen/cli_charging_fast_decimal_text_size"
+                    android:id="@id/decimal"
+                    android:layout_width="@dimen/charging_fast_decimal_text_width"
+                    android:layout_height="wrap_content"
+                    android:alpha="0.0"
+                    app:layout_constraintBaseline_toBaselineOf="@id/fast_level"
+                    app:layout_constraintLeft_toRightOf="@id/point"
+                    app:layout_constraintTop_toTopOf="parent"
+                    style="@style/ChargingText" />
+                <TextView
+                    android:textSize="@dimen/cli_charging_fast_percent_text_size"
+                    android:id="@id/fast_percent"
+                    android:visibility="invisible"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/charging_decimal_percent"
+                    app:layout_constraintBaseline_toBaselineOf="@id/fast_level"
+                    app:layout_constraintLeft_toRightOf="@id/decimal"
+                    app:layout_constraintTop_toTopOf="parent"
+                    style="@style/ChargingText" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <TextView
+                android:textSize="@dimen/cli_charging_fast_level_text_size"
+                android:id="@id/temp_level"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                style="@style/ChargingText" />
+            <TextView
+                android:textSize="@dimen/cli_charging_fast_percent_text_size"
+                android:id="@id/temp_percent"
+                android:visibility="invisible"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/charging_decimal_percent"
+                app:layout_constraintBaseline_toBaselineOf="@id/temp_level"
+                app:layout_constraintLeft_toRightOf="@id/temp_level"
+                style="@style/ChargingText" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView
+            android:textSize="@dimen/cli_wired_charging_power_text_size"
+            android:textStyle="bold"
+            android:gravity="center_vertical"
+            android:id="@id/power_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/charging_power_68w"
+            android:alpha="0.0"
+            style="@style/ChargingText" />
+    </LinearLayout>
+    <TextView
+        android:textSize="@dimen/cli_charging_level_text_size"
+        android:id="@id/animation_level"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        style="@style/ChargingText" />
+    <TextView
+        android:textSize="@dimen/cli_charging_level_percent_size"
+        android:id="@id/animation_percent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/cli_charging_percent_margin_top"
+        android:text="@string/charging_decimal_percent"
+        app:layout_constraintLeft_toRightOf="@id/animation_level"
+        app:layout_constraintTop_toTopOf="@id/animation_level"
+        style="@style/ChargingText" />
+</com.android.systemui.charging.cli.CliWiredSuperChargingLayout>

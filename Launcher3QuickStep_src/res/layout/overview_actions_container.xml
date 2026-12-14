@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.quickstep.views.OverviewActionsView
+    android:layout_gravity="bottom|center"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout
+        android:layout_gravity="center_horizontal"
+        android:id="@id/action_buttons"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <LinearLayout
+            android:gravity="center"
+            android:layout_gravity="top"
+            android:orientation="horizontal"
+            android:id="@id/action_buttons_top"
+            android:layout_width="fill_parent"
+            android:layout_height="@dimen/overview_actions_clear_all_btn_layout_height"
+            android:paddingStart="@dimen/action_button_padding_horizon"
+            android:paddingEnd="@dimen/action_button_padding_horizon">
+            <Space
+                android:id="@id/ready_for_space"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="1.0dip"
+                android:layout_weight="1.0" />
+            <ImageButton
+                android:id="@id/action_ready_for"
+                android:background="@drawable/overview_btn_circle_bg"
+                android:visibility="gone"
+                android:layout_width="@dimen/overview_actions_btn_height"
+                android:layout_height="@dimen/overview_actions_btn_height"
+                android:src="@drawable/ic_overview_smart_connection"
+                android:contentDescription="@string/accessibility_readyFor" />
+            <Space
+                android:id="@id/freeform_space"
+                android:visibility="gone"
+                android:layout_width="0.0dip"
+                android:layout_height="1.0dip"
+                android:layout_weight="1.0" />
+            <ImageButton
+                android:id="@id/action_freeform"
+                android:background="@drawable/overview_btn_circle_bg"
+                android:visibility="gone"
+                android:layout_width="@dimen/overview_actions_btn_height"
+                android:layout_height="@dimen/overview_actions_btn_height"
+                android:src="@drawable/ic_overview_freeform"
+                android:contentDescription="@string/accessibility_freeform" />
+            <Space
+                android:id="@id/screenshot_space"
+                android:layout_width="0.0dip"
+                android:layout_height="1.0dip"
+                android:layout_weight="1.0" />
+            <ImageButton
+                android:id="@id/action_screenshot"
+                android:background="@drawable/overview_btn_circle_bg"
+                android:layout_width="@dimen/overview_actions_btn_height"
+                android:layout_height="@dimen/overview_actions_btn_height"
+                android:src="@drawable/ic_screenshot"
+                android:contentDescription="@string/accessibility_screenshot" />
+            <Space
+                android:id="@id/action_split_space"
+                android:visibility="gone"
+                android:layout_width="@dimen/overview_actions_button_spacing"
+                android:layout_height="1.0dip" />
+            <Button
+                android:theme="@style/ThemeControlHighlightWorkspaceColor"
+                android:id="@id/action_split"
+                android:visibility="gone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/action_split"
+                style="@style/OverviewActionButton" />
+            <Space
+                android:id="@id/lock_space"
+                android:layout_width="0.0dip"
+                android:layout_height="1.0dip"
+                android:layout_weight="1.0" />
+            <ImageButton
+                android:id="@id/action_lock"
+                android:background="@drawable/overview_unlocked_bg"
+                android:layout_width="@dimen/overview_actions_btn_height"
+                android:layout_height="@dimen/overview_actions_btn_height"
+                android:src="@drawable/ic_app_unlocked"
+                android:contentDescription="@string/accessibility_lock_task" />
+            <Space
+                android:id="@id/final_space"
+                android:layout_width="0.0dip"
+                android:layout_height="1.0dip"
+                android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout
+            android:gravity="bottom"
+            android:layout_gravity="bottom|center"
+            android:orientation="vertical"
+            android:id="@id/container_clear_all"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content">
+            <com.android.quickstep.views.MarqueeTextView
+                android:textSize="12.0sp"
+                android:textColor="?android:textColorPrimary"
+                android:ellipsize="marquee"
+                android:gravity="bottom|center"
+                android:layout_gravity="center_horizontal"
+                android:id="@id/lock_hint"
+                android:layout_width="fill_parent"
+                android:layout_height="32.0dip"
+                android:scrollHorizontally="true"
+                android:singleLine="true"
+                android:marqueeRepeatLimit="1"
+                android:layout_marginStart="32.0dip"
+                android:layout_marginEnd="32.0dip"
+                android:lineHeight="16.0dip"
+                android:textFontWeight="400" />
+            <LinearLayout
+                android:orientation="horizontal"
+                android:id="@id/action_clear_all_layout"
+                android:layout_width="fill_parent"
+                android:layout_height="@dimen/overview_actions_btn_height">
+                <ImageButton
+                    android:id="@id/action_lock_landscape"
+                    android:background="@drawable/overview_unlocked_bg"
+                    android:visibility="gone"
+                    android:layout_width="@dimen/overview_actions_btn_height"
+                    android:layout_height="@dimen/overview_actions_btn_height"
+                    android:src="@drawable/ic_app_unlocked"
+                    android:contentDescription="@string/accessibility_lock_task"
+                    android:layout_marginEnd="@dimen/overview_actions_horizontal_margin" />
+                <Button
+                    android:theme="@style/ThemeControlHighlightWorkspaceColor"
+                    android:textSize="14.0sp"
+                    android:layout_gravity="center_vertical"
+                    android:id="@id/action_clear_all"
+                    android:layout_width="@dimen/overview_actions_clear_all_btn_width"
+                    android:layout_height="@dimen/overview_actions_clear_all_btn_height"
+                    android:text="@string/recents_clear_all"
+                    android:fontFamily="roboto-medium"
+                    android:lineHeight="20.0dip"
+                    android:textFontWeight="700"
+                    style="@style/OverviewClearAllButtonBottom" />
+                <ImageButton
+                    android:id="@id/action_screenshot_landscape"
+                    android:background="@drawable/overview_btn_circle_bg"
+                    android:visibility="gone"
+                    android:layout_width="@dimen/overview_actions_btn_height"
+                    android:layout_height="@dimen/overview_actions_btn_height"
+                    android:src="@drawable/ic_screenshot"
+                    android:contentDescription="@string/accessibility_screenshot"
+                    android:layout_marginStart="@dimen/overview_actions_horizontal_margin" />
+            </LinearLayout>
+        </LinearLayout>
+        <Button
+            android:theme="@style/ThemeControlHighlightWorkspaceColor"
+            android:layout_gravity="bottom|center"
+            android:id="@id/action_save_app_pair"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/action_save_app_pair"
+            style="@style/OverviewActionButton" />
+    </FrameLayout>
+</com.android.quickstep.views.OverviewActionsView>

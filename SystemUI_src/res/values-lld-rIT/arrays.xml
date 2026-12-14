@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="battery_options">
+        <item>Mostra dagnora la porcentuala</item>
+        <item>Mostra la porcentuala canche al é tl laur da se ciarié sö (standard)</item>
+        <item>No plü mostré chësta icona</item>
+    </string-array>
+    <string-array name="clock_options">
+        <item>Mostra ores, menüc y secunc</item>
+        <item>Mostra ores y menüc (standard)</item>
+        <item>No plü mostré chësta icona</item>
+    </string-array>
+    <string-array name="hearing_device_input_routing_options">
+        <item>Microfon dl aparat da aldí</item>
+        <item>Le microfon de chësc telefon</item>
+    </string-array>
+    <string-array name="nav_bar_buttons">
+        <item>Apunc</item>
+        <item>Codesc tle</item>
+        <item>Confermëia la rotaziun, comutadú dla tastadöra</item>
+        <item>Degügn</item>
+    </string-array>
+    <string-array name="nav_bar_layouts">
+        <item>Normal</item>
+        <item>Compat</item>
+        <item>Alinié a man ciampa</item>
+        <item>Alinié a man dërta</item>
+    </string-array>
+    <string-array name="tile_states_airplane">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_alarm">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_battery">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_bt">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_cameratoggle">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_cast">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_cell">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_color_correction">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_controls">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_dark">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_desktopeffects">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impiá</item>
+    </string-array>
+    <string-array name="tile_states_dnd">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_flashlight">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_font_scaling">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_hearing_devices">
+        <item>Nia a desposiziun</item>
+        <item>Destodá</item>
+        <item>Impiá</item>
+    </string-array>
+    <string-array name="tile_states_hotspot">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_internet">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_inversion">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_location">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_mictoggle">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_modes_dnd">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impiá</item>
+    </string-array>
+    <string-array name="tile_states_night">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_notes">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_onehanded">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_qr_code_scanner">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_record_issue">
+        <item>Nia a desposiziun</item>
+        <item>Destodá</item>
+        <item>Impiá</item>
+    </string-array>
+    <string-array name="tile_states_reduce_brightness">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_reverse">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_rotation">
+        <item>Nia a desposiziun</item>
+        <item>Destodada</item>
+        <item>Impiada</item>
+    </string-array>
+    <string-array name="tile_states_saver">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_screenrecord">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_wallet">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_wifi">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="tile_states_work">
+        <item>Nia a desposiziun</item>
+        <item>Destodé</item>
+        <item>Impié</item>
+    </string-array>
+    <string-array name="wifitrackerlib_wifi_status">
+        <item></item>
+        <item>Archirida…</item>
+        <item>Tl laur da se colié…</item>
+        <item>Tl laur da autentiché…</item>
+        <item>"Tl laur da surantó l'adressa IP…"</item>
+        <item>Colié</item>
+        <item>Conesciun architada</item>
+        <item>Tl laur da se descolié…</item>
+        <item>Descolié</item>
+        <item>Operaziun nia jüda a bun fin</item>
+        <item>Bloché</item>
+        <item>Por le momënt vëgnel evité i coliamënc debli</item>
+    </string-array>
+</resources>

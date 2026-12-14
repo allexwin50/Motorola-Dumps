@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+        android:layout_gravity="center"
+        android:layout_width="@dimen/m_82dp"
+        android:layout_height="@dimen/m_82dp"
+        app:contentPadding="@dimen/m_1dp" />
+</FrameLayout>

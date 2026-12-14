@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:layout_gravity="bottom|center"
+        android:orientation="vertical"
+        android:id="@id/taskbar_setting_dialog_root"
+        android:background="@drawable/taskbar_setting_dialog_bg"
+        android:padding="24.0dip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true">
+        <TextView
+            android:textSize="@dimen/taskbar_settings_dialog_title_text_size"
+            android:textColor="@color/taskbar_settings_dialog_title_color"
+            android:id="@id/dialog_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/navigation_button_location_setting_title"
+            android:lineHeight="32.0dip"
+            android:textFontWeight="700" />
+        <Space
+            android:layout_width="0.0dip"
+            android:layout_height="29.0dip" />
+        <LinearLayout
+            android:gravity="center_vertical"
+            android:id="@id/radio_check1_container"
+            android:paddingBottom="20.0dip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <RadioButton
+                android:id="@id/radio_check1"
+                android:background="@null"
+                android:clickable="false"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:drawableStart="@drawable/home_style_radio_btn" />
+            <TextView
+                android:textSize="@dimen/taskbar_settings_dialog_choice_text_size"
+                android:textColor="@color/taskbar_settings_dialog_title_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/navigation_button_location_setting_default"
+                android:layout_marginStart="10.0dip"
+                android:lineHeight="22.0dip"
+                android:textFontWeight="500" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@id/radio_check2_container"
+            android:paddingBottom="20.0dip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <RadioButton
+                android:id="@id/radio_check2"
+                android:background="@null"
+                android:clickable="false"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:button="@null"
+                android:drawableStart="@drawable/home_style_radio_btn" />
+            <TextView
+                android:textSize="@dimen/taskbar_settings_dialog_choice_text_size"
+                android:textColor="@color/taskbar_settings_dialog_title_color"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/navigation_button_location_setting_reverse"
+                android:layout_marginStart="10.0dip"
+                android:lineHeight="22.0dip"
+                android:textFontWeight="500" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

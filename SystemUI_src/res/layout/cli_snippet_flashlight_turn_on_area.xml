@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:id="@id/cli_snippet_flashlight_turn_on_area"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/cli_snippet_height"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:androidprv="http://schemas.android.com/apk/res-auto">
+    <Button
+        android:textSize="14.0sp"
+        android:textColor="@color/cli_flashlight_tutorial_button_text_color"
+        android:ellipsize="marquee"
+        android:layout_gravity="center"
+        android:id="@id/turn_on_button"
+        android:background="@drawable/zz_moto_cli_ripple_flashlight_tutorial_button"
+        android:paddingLeft="16.0dip"
+        android:paddingRight="16.0dip"
+        android:focusable="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="178.0dip"
+        android:minHeight="56.0dip"
+        android:text="@string/cli_flashlight_turn_on_text"
+        android:singleLine="true"
+        android:layout_marginStart="16.0dip"
+        android:layout_marginEnd="16.0dip"
+        android:textFontWeight="700" />
+</FrameLayout>

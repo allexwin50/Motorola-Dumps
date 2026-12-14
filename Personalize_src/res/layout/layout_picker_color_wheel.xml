@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    android:id="@id/color_wheel_container"
+    android:tag="layout/layout_picker_color_wheel_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/m_16dp"
+    app:cardBackgroundColor="@color/transparent"
+    app:cardCornerRadius="@dimen/m_24dp"
+    app:cardElevation="0.0dip"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/color_container_title"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <TextView
+            android:textSize="@dimen/m_20dp"
+            android:textColor="@color/ls_tab_layout_text_unselected_color"
+            android:id="@id/spectrum_description"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_16dp"
+            android:text="@string/color_wheel_title"
+            android:layout_marginStart="@dimen/m_32dp"
+            android:layout_marginEnd="@dimen/m_12dp"
+            android:textFontWeight="500"
+            app:layout_constraintEnd_toStartOf="@id/dark_preview"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <TextView
+            android:textSize="@dimen/m_14dp"
+            android:textColor="@color/text_color_wheel_summary"
+            android:id="@id/spectrum_summary"
+            android:layout_width="0.0dip"
+            android:layout_height="wrap_content"
+            android:text="@string/color_wheel_summary"
+            android:layout_marginStart="@dimen/m_32dp"
+            android:layout_marginEnd="@dimen/m_12dp"
+            android:textFontWeight="400"
+            app:layout_constraintEnd_toStartOf="@id/dark_preview"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/spectrum_description" />
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@id/dark_preview"
+            android:layout_width="@dimen/m_36dp"
+            android:layout_height="@dimen/m_36dp"
+            android:layout_marginTop="@dimen/m_26dp"
+            android:src="@drawable/ic_color_light_preview"
+            android:layout_marginEnd="@dimen/m_8dp"
+            app:contentPadding="@dimen/m_9dp"
+            app:layout_constraintEnd_toStartOf="@id/light_preview"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/highlighterIconSmall"
+            app:tint="#ffffffff" />
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@id/light_preview"
+            android:layout_width="@dimen/m_36dp"
+            android:layout_height="@dimen/m_36dp"
+            android:layout_marginTop="@dimen/m_26dp"
+            android:src="@drawable/ic_dark_mode_preview"
+            android:layout_marginEnd="@dimen/m_24dp"
+            app:contentPadding="@dimen/m_9dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/highlighterIconSmall"
+            app:tint="#ff000000" />
+        <com.motorola.personalize.app.color.ColorWheelView
+            android:layout_gravity="center_horizontal"
+            android:id="@id/color_wheel_view"
+            android:layout_width="@dimen/m_256dp"
+            android:layout_height="@dimen/m_256dp"
+            android:layout_marginTop="@dimen/m_12dp"
+            android:layout_marginBottom="@dimen/m_24dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/spectrum_summary" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.android.launcher3.pageindicators.SearchView
+    android:theme="@style/HomeScreenElementTheme"
+    android:gravity="center"
+    android:layout_gravity="bottom"
+    android:orientation="horizontal"
+    android:id="@id/search_view"
+    android:background="@android:color/transparent"
+    android:visibility="invisible"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@id/search_iv"
+        android:layout_width="@dimen/workspace_global_search_icon_size"
+        android:layout_height="@dimen/workspace_global_search_icon_size"
+        android:src="@drawable/search_ai"
+        android:layout_marginStart="@dimen/workspace_global_search_start_padding" />
+    <com.android.launcher3.views.DoubleShadowBubbleTextView
+        android:textSize="@dimen/workspace_global_search_text_size"
+        android:id="@id/search_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/global_search_preference_category"
+        android:layout_marginStart="@dimen/workspace_global_search_gap"
+        android:layout_marginEnd="@dimen/workspace_global_search_end_padding"
+        android:paddingHorizontal="@dimen/workspace_global_search_text_padding_horizontal"
+        style="@style/BaseIcon.Workspace" />
+</com.android.launcher3.pageindicators.SearchView>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="control_list_vertical_spacing">16.0dip</dimen>
+    <dimen name="controls_content_margin_horizontal">40.0dip</dimen>
+    <dimen name="controls_content_padding">32.0dip</dimen>
+    <dimen name="controls_header_horizontal_padding">28.0dip</dimen>
+    <item type="dimen" name="custom_keyguard_media_host_padding">@dimen/notification_side_paddings_single</item>
+    <dimen name="large_screen_shade_header_height">56.0dip</dimen>
+    <dimen name="modern_brightness_seekbar_radius">18.0dip</dimen>
+    <dimen name="modern_brightness_seekbar_width">55.0dip</dimen>
+    <dimen name="modern_qs_corner_radius">17.0dip</dimen>
+    <dimen name="modern_qs_media_progress_bar_width">130.0dip</dimen>
+    <dimen name="ongoing_activity_chip_max_text_width">98.0dip</dimen>
+    <dimen name="status_bar_icon_horizontal_margin">1.0sp</dimen>
+    <dimen name="widget_big_font_size">100.0dip</dimen>
+    <dimen name="zz_moto_keyguard_custom_button_horizontal_offset">200.0dip</dimen>
+    <dimen name="zz_moto_modern_fixed_panel_bg_corner_radius">20.0dip</dimen>
+    <dimen name="zz_moto_modern_fixed_tile_panel_margin_horizontal">7.0dip</dimen>
+    <dimen name="zz_moto_qs_modern_tile_horizontal_padding">6.0dip</dimen>
+    <dimen name="zz_moto_qs_tile_margin_horizontal">7.0dip</dimen>
+</resources>

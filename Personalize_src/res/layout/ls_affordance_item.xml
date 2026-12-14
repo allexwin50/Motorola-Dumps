@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:tag="layout/ls_affordance_item_0"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.imageview.ShapeableImageView
+        android:layout_gravity="center"
+        android:id="@id/affordance_icon"
+        android:clickable="false"
+        android:layout_width="@dimen/m_70dp"
+        android:layout_height="@dimen/m_70dp"
+        android:layout_marginVertical="@dimen/m_8dp"
+        app:contentPadding="@dimen/m_20dp"
+        app:shapeAppearance="@style/RoundCorner24" />
+</FrameLayout>

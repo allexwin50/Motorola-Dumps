@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">%d dagar sedan</item>
+        <item quantity="one">%d dag sedan</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">%d min sedan</item>
+        <item quantity="one">%d min sedan</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">%d år sedan</item>
+        <item quantity="one">%d år sedan</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">Du angav fel PIN-kod för SIM-kortet %1$s. %2$d försök återstår.</item>
+        <item quantity="one">Fel PIN-kod för SIM %1$s-kortet. %2$d försök återstår innan du måste ange PUK-koden för SIM-kortet för att låsa upp enheten.</item>
+    </plurals>
+</resources>

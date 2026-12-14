@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.motorola.systemui.cli.statusbar.CliStatusbarLinearLayout
+    android:gravity="center"
+    android:id="@id/cli_system_icons"
+    android:layout_width="fill_parent"
+    android:layout_height="@dimen/cli_status_bar_height"
+    android:paddingStart="14.0dip"
+    android:paddingEnd="14.0dip"
+    android_layout_gravity="top"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:systemui="http://schemas.android.com/apk/res-auto">
+    <com.android.keyguard.AlphaOptimizedLinearLayout
+        android:gravity="center_vertical"
+        android:id="@id/cli_status_bar_contents_left"
+        android:visibility="gone"
+        android:layout_width="0.0dip"
+        android:layout_height="fill_parent"
+        android:layout_weight="1.0">
+        <com.android.keyguard.CarrierText
+            android:textAppearance="@style/TextAppearance.StatusBar.Default"
+            android:ellipsize="marquee"
+            android:id="@id/cli_keyguard_carrier_text"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true"
+            android:textDirection="locale"
+            systemui:showAirplaneMode="true"
+            systemui:showMissingSim="true" />
+        <com.android.systemui.statusbar.policy.Clock
+            android:textAppearance="@style/TextAppearance.StatusBar.Default"
+            android:id="@id/cli_left_clock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:singleLine="true" />
+    </com.android.keyguard.AlphaOptimizedLinearLayout>
+    <com.android.keyguard.AlphaOptimizedLinearLayout
+        android:gravity="center_vertical"
+        android:id="@id/cli_system_icon_area"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent">
+        <com.motorola.systemui.cli.statusbar.CliLockIcon
+            android:id="@id/cli_locked"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/cli_stat_sys_lock"
+            android:scaleType="center" />
+        <com.android.systemui.statusbar.phone.StatusIconContainer
+            android:orientation="horizontal"
+            android:id="@id/cli_statusIcons"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingEnd="@dimen/signal_cluster_battery_padding" />
+        <com.motorola.systemui.cli.statusbar.CliBatteryMeterView
+            android:textAppearance="@style/TextAppearance.StatusBar.Default"
+            android:id="@id/cli_battery"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </com.android.keyguard.AlphaOptimizedLinearLayout>
+</com.motorola.systemui.cli.statusbar.CliStatusbarLinearLayout>

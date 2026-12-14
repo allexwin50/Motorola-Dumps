@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector
+    android:tint="@color/settingslib_materialColorOnSurfaceVariant"
+    android:height="22.0dip"
+    android:width="22.0dip"
+    android:autoMirrored="true"
+    android:viewportWidth="22.0"
+    android:viewportHeight="22.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M9.165,16.517L13.385,12.297C14.101,11.581 14.101,10.42 13.385,9.705L9.165,5.485L7.869,6.781L12.088,11.001L7.869,15.22L9.165,16.517Z"
+        android:fillType="evenOdd" />
+</vector>

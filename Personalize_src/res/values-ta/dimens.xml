@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="expanded_title_margin_bottom">@dimen/m_58dp</item>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout
+        android:id="@id/gaze_animation_container"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent">
+        <com.motorola.systemui.cli.looktalk.RainbowBorderFrameLayout
+            android:id="@id/rainbow_gaze_animation"
+            android:visibility="gone"
+            android:layout_width="fill_parent"
+            android:layout_height="fill_parent"
+            app:animationDuration="@integer/cli_gaze_animation_duration"
+            app:bottomCornerRadius="@dimen/cli_gaze_animation_bottom_corner_radius"
+            app:gradientColors="@array/rainbow_colors"
+            app:strokeWidth="@dimen/cli_gaze_animation_stroke_width"
+            app:topCornerRadius="@dimen/cli_gaze_animation_top_corner_radius" />
+    </FrameLayout>
+</FrameLayout>

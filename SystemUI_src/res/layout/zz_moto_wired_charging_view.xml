@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.systemui.charging.ChargingBackgroundSurfaceView
+        android:id="@id/background_surface_view"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" />
+    <include
+        android:visibility="invisible"
+        layout="@layout/zz_moto_normal_charging" />
+    <include
+        layout="@layout/zz_moto_wired_turbo_charging" />
+    <include
+        layout="@layout/zz_moto_wired_super_charging" />
+    <ImageView
+        android:layout_gravity="bottom"
+        android:id="@id/charging_line"
+        android:layout_width="fill_parent"
+        android:layout_height="@dimen/wired_charging_line_height"
+        android:scaleType="fitCenter" />
+    <LinearLayout
+        android:layout_gravity="bottom|center"
+        android:orientation="horizontal"
+        android:id="@id/logo_container"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/wired_turbo_logo_margin_bottom"
+        android:alpha="0.0">
+        <ImageView
+            android:id="@id/turbo_logo"
+            android:layout_width="@dimen/wired_turbo_power_logo_width"
+            android:layout_height="@dimen/wired_turbo_power_logo_height"
+            android:src="@drawable/zz_moto_ic_turbo_charging"
+            android:scaleType="fitCenter" />
+        <TextView
+            android:textSize="@dimen/wired_charging_power_text_size"
+            android:textStyle="bold"
+            android:gravity="center_vertical"
+            android:layout_gravity="center_vertical"
+            android:id="@id/tv_power"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/wireless_power_text_margin_start"
+            style="@style/ChargingText" />
+    </LinearLayout>
+</merge>

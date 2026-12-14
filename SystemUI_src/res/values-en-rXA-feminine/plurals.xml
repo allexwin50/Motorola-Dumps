@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="other">(F)[%d ðåýš åĝö one two]</item>
+        <item quantity="one">(F)[%d ðåý åĝö one two]</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="other">(F)[%d ḿîñ åĝö one two]</item>
+        <item quantity="one">(F)[%d ḿîñ åĝö one two]</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="other">(F)[%d ýŕ åĝö one two]</item>
+        <item quantity="one">(F)[%d ýŕ åĝö one two]</item>
+    </plurals>
+    <plurals name="kg_password_wrong_pin_code_with_sim_id">
+        <item quantity="other">(F)[Îñçöŕŕéçţ ŠÎḾ %1$s ÞÎÑ çöðé, ýöû ĥåVé %2$d ŕéḿåîñîñĝ åţţéḿþţš. one two three four five six seven]</item>
+        <item quantity="one">(F)[Îñçöŕŕéçţ ŠÎḾ %1$s ÞÎÑ çöðé, ýöû ĥåVé %2$d ŕéḿåîñîñĝ åţţéḿþţ ɓéƒöŕé ýöû ḿûšţ îñþûţ ŠÎḾ ÞÛĶ çöðé ţö ûñļöçķ ýöûŕ ðéVîçé. one two three four five six seven eight nine ten eleven twelve]</item>
+    </plurals>
+    <plurals name="notification_rules_from_items">
+        <item quantity="other">(F)[ ƒŕöḿ ^1 +^2 more one two]</item>
+        <item quantity="one">(F)[ ƒŕöḿ ^1 one two]</item>
+    </plurals>
+    <plurals name="notification_rules_keyword_items">
+        <item quantity="other">(F)[ ţĥåţ çöñţåîñ “^1” +^2 more one two three]</item>
+        <item quantity="one">(F)[ ţĥåţ çöñţåîñ “^1” one two three]</item>
+    </plurals>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:background="@drawable/dm_suggest_item_bg"
+    android:clickable="true"
+    android:layout_width="@dimen/dm_all_apps_suggest_layout_width"
+    android:layout_height="@dimen/dm_all_apps_suggest_layout_height"
+    android:paddingStart="@dimen/dm_all_apps_suggest_text_left_padding"
+    android:paddingEnd="@dimen/dm_all_apps_suggest_text_right_padding"
+    android:layout_marginStart="@dimen/dm_all_apps_suggest_layout_margin_right"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView
+        android:id="@id/suggestIcon"
+        android:layout_width="@dimen/dm_all_apps_suggest_icon_width"
+        android:layout_height="@dimen/dm_all_apps_suggest_icon_height" />
+    <TextView
+        android:textSize="@dimen/dm_all_apps_suggest_text_size"
+        android:textColor="@android:color/white"
+        android:id="@id/suggestName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:singleLine="true"
+        android:paddingStart="@dimen/dm_all_apps_suggest_text_left_padding" />
+</LinearLayout>

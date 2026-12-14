@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="dimen" name="modern_qs_horizontal_margin">@dimen/qs_horizontal_margin</item>
+    <dimen name="zz_moto_modern_media_tile_panel_topMargin">65.0dip</dimen>
+</resources>
